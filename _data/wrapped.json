@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "year_label": "2026",
  "all": {
-  "total": 227868,
-  "total_fmt": "227,868",
+  "total": 227969,
+  "total_fmt": "227,969",
   "uniq_art": 7521,
   "uniq_art_fmt": "7,521",
-  "uniq_trk": 31975,
-  "uniq_trk_fmt": "31,975",
+  "uniq_trk": 31977,
+  "uniq_trk_fmt": "31,977",
   "start": "2018-03-06",
-  "end": "2026-11-27",
+  "end": "2026-11-28",
   "top_art": [
    {
     "artist": "chilldspot",
@@ -267,8 +267,8 @@
    },
    {
     "year": "2026",
-    "plays": 44781,
-    "plays_fmt": "44,781",
+    "plays": 44882,
+    "plays_fmt": "44,882",
     "pct": 83
    }
   ],
@@ -330,12 +330,12 @@
   ]
  },
  "year": {
-  "total": 44781,
-  "total_fmt": "44,781",
+  "total": 44882,
+  "total_fmt": "44,882",
   "uniq_art": 3044,
   "uniq_art_fmt": "3,044",
-  "uniq_trk": 9214,
-  "uniq_trk_fmt": "9,214",
+  "uniq_trk": 9216,
+  "uniq_trk_fmt": "9,216",
   "top_art": [
    {
     "artist": "Ramblamp",
@@ -381,8 +381,8 @@
    },
    {
     "artist": "uyuu",
-    "plays": 233,
-    "plays_fmt": "233",
+    "plays": 234,
+    "plays_fmt": "234",
     "img": "https://i.scdn.co/image/ab67616d0000b27381582c0fb8f5908a6aee7f3e",
     "pct": 79
    },
@@ -605,26 +605,26 @@
    },
    {
     "month": "11",
-    "plays": 3565,
-    "plays_fmt": "3,565",
-    "pct": 65
+    "plays": 3666,
+    "plays_fmt": "3,666",
+    "pct": 67
    }
   ]
  },
  "week": {
-  "total": 1176,
-  "total_fmt": "1,176",
-  "uniq_art": 577,
-  "uniq_art_fmt": "577",
-  "uniq_trk": 883,
-  "uniq_trk_fmt": "883",
-  "start": "11/21",
-  "end": "11/27",
+  "total": 1140,
+  "total_fmt": "1,140",
+  "uniq_art": 568,
+  "uniq_art_fmt": "568",
+  "uniq_trk": 860,
+  "uniq_trk_fmt": "860",
+  "start": "11/22",
+  "end": "11/28",
   "top_art": [
    {
     "artist": "Akasick",
-    "plays": 27,
-    "plays_fmt": "27",
+    "plays": 28,
+    "plays_fmt": "28",
     "img": "https://i.scdn.co/image/ab6761610000e5ebeabebf63461efce2a3530004",
     "pct": 100
    },
@@ -633,71 +633,71 @@
     "plays": 14,
     "plays_fmt": "14",
     "img": null,
-    "pct": 52
+    "pct": 50
    },
    {
     "artist": "リハビリたち",
     "plays": 14,
     "plays_fmt": "14",
     "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
-    "pct": 52
-   },
-   {
-    "artist": "plasticpoolside",
-    "plays": 13,
-    "plays_fmt": "13",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb1547c629d5008e4a50d9a321",
-    "pct": 48
+    "pct": 50
    },
    {
     "artist": "LUVPOLIS",
-    "plays": 12,
-    "plays_fmt": "12",
+    "plays": 13,
+    "plays_fmt": "13",
     "img": "https://i.scdn.co/image/ab6761610000e5eb11ea7627bcefc7a8386fc017",
-    "pct": 44
+    "pct": 46
    },
    {
-    "artist": "Sala",
-    "plays": 9,
-    "plays_fmt": "9",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb44ed1c527d916765a6b0331a",
-    "pct": 33
+    "artist": "plasticpoolside",
+    "plays": 12,
+    "plays_fmt": "12",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb1547c629d5008e4a50d9a321",
+    "pct": 43
    },
    {
     "artist": "Suiheisen",
     "plays": 9,
     "plays_fmt": "9",
     "img": "https://i.scdn.co/image/ab6761610000e5eb75d19d9213b57b0ea8bcf8fe",
-    "pct": 33
+    "pct": 32
    },
    {
     "artist": "Trooper Salute",
     "plays": 9,
     "plays_fmt": "9",
     "img": "https://i.scdn.co/image/ab6761610000e5eb97cd03d0a41316350c7679ae",
-    "pct": 33
+    "pct": 32
    },
    {
     "artist": "アマイワナ",
     "plays": 9,
     "plays_fmt": "9",
     "img": "https://i.scdn.co/image/ab6761610000e5eb9fb815c98bc985868e689806",
-    "pct": 33
+    "pct": 32
    },
    {
     "artist": "ミーマイナー",
     "plays": 9,
     "plays_fmt": "9",
     "img": "https://i.scdn.co/image/ab6761610000e5ebcd7de4d6a907ec3cf511403b",
-    "pct": 33
+    "pct": 32
+   },
+   {
+    "artist": "the BL00M",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebef3e3db7985d48474c47a516",
+    "pct": 29
    }
   ],
   "top_alb": [
    {
     "album": "DOPA",
     "artist": "Akasick",
-    "plays": 27,
-    "plays_fmt": "27",
+    "plays": 28,
+    "plays_fmt": "28",
     "img": "https://i.scdn.co/image/ab6761610000e5ebeabebf63461efce2a3530004"
    },
    {
@@ -708,11 +708,11 @@
     "img": null
    },
    {
-    "album": "plasticpoolside",
-    "artist": "plasticpoolside",
+    "album": "TEST PILOT 01",
+    "artist": "LUVPOLIS",
     "plays": 13,
     "plays_fmt": "13",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb1547c629d5008e4a50d9a321"
+    "img": "https://i.scdn.co/image/ab6761610000e5eb11ea7627bcefc7a8386fc017"
    },
    {
     "album": "自殺衝動の天使",
@@ -722,11 +722,11 @@
     "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a"
    },
    {
-    "album": "TEST PILOT 01",
-    "artist": "LUVPOLIS",
+    "album": "plasticpoolside",
+    "artist": "plasticpoolside",
     "plays": 12,
     "plays_fmt": "12",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb11ea7627bcefc7a8386fc017"
+    "img": "https://i.scdn.co/image/ab6761610000e5eb1547c629d5008e4a50d9a321"
    },
    {
     "album": "Buffet",
@@ -743,25 +743,25 @@
     "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f41863c4c9146f2e2158cda8db761dbf.jpg"
    },
    {
-    "album": "Low Tide",
-    "artist": "Sala",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2f5fb130e479f0d944e19d297426922d.jpg"
-   },
-   {
-    "album": "Rooom",
-    "artist": "AoOo",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/da74e0f56cc6364849b7ac888d3492d5.jpg"
-   },
-   {
     "album": "希望の匂い (Reprise)",
     "artist": "Suiheisen",
     "plays": 8,
     "plays_fmt": "8",
     "img": "https://i.scdn.co/image/ab6761610000e5eb75d19d9213b57b0ea8bcf8fe"
+   },
+   {
+    "album": "I Have a Dream",
+    "artist": "the BL00M",
+    "plays": 7,
+    "plays_fmt": "7",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebef3e3db7985d48474c47a516"
+   },
+   {
+    "album": "Moonlight Carousel",
+    "artist": "Anshelly",
+    "plays": 7,
+    "plays_fmt": "7",
+    "img": null
    }
   ],
   "top_trk": [
@@ -790,12 +790,6 @@
     "plays_fmt": "5"
    },
    {
-    "track": "Black Swan",
-    "artist": "eskamila",
-    "plays": 4,
-    "plays_fmt": "4"
-   },
-   {
     "track": "My Kind Of Woman",
     "artist": "türk bluez",
     "plays": 4,
@@ -808,8 +802,8 @@
     "plays_fmt": "4"
    },
    {
-    "track": "Peak",
-    "artist": "Sala",
+    "track": "libra",
+    "artist": "LUVPOLIS",
     "plays": 4,
     "plays_fmt": "4"
    },
@@ -824,15 +818,15 @@
     "artist": "THE CHARM PARK",
     "plays": 3,
     "plays_fmt": "3"
+   },
+   {
+    "track": "Airplane Letter",
+    "artist": "Sala",
+    "plays": 3,
+    "plays_fmt": "3"
    }
   ],
   "by_day": [
-   {
-    "day": "11/21",
-    "plays": 137,
-    "plays_fmt": "137",
-    "pct": 58
-   },
    {
     "day": "11/22",
     "plays": 225,
@@ -865,9 +859,15 @@
    },
    {
     "day": "11/27",
-    "plays": 177,
-    "plays_fmt": "177",
-    "pct": 75
+    "plays": 192,
+    "plays_fmt": "192",
+    "pct": 81
+   },
+   {
+    "day": "11/28",
+    "plays": 86,
+    "plays_fmt": "86",
+    "pct": 36
    }
   ]
  }

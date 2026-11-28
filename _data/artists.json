@@ -90,8 +90,8 @@
   },
   {
    "name": "kobore",
-   "plays": 678,
-   "plays_fmt": "678",
+   "plays": 680,
+   "plays_fmt": "680",
    "img": "https://i.scdn.co/image/ab6761610000e5ebd069894bd124f8ffb27e9c24"
   },
   {
@@ -378,8 +378,8 @@
   },
   {
    "name": "sucola",
-   "plays": 386,
-   "plays_fmt": "386",
+   "plays": 387,
+   "plays_fmt": "387",
    "img": "https://i.scdn.co/image/ab6761610000e5eb7fdd8f90022d1fb6f09ce3c9"
   },
   {
@@ -425,6 +425,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eba28745b1de7f1ad1d41514f6"
   },
   {
+   "name": "miida",
+   "plays": 373,
+   "plays_fmt": "373",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a10aefa900ad4a60773bd28e"
+  },
+  {
    "name": "えんぷてい",
    "plays": 373,
    "plays_fmt": "373",
@@ -435,12 +441,6 @@
    "plays": 372,
    "plays_fmt": "372",
    "img": "https://i.scdn.co/image/ab6761610000e5eb3f7ea5d6336f02de0539f2be"
-  },
-  {
-   "name": "miida",
-   "plays": 372,
-   "plays_fmt": "372",
-   "img": "https://i.scdn.co/image/ab67616d0000b273a10aefa900ad4a60773bd28e"
   },
   {
    "name": "akuruyo-sheep",
@@ -659,6 +659,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb2c25588070d843e68a41d6f4"
   },
   {
+   "name": "Have a nice day!",
+   "plays": 304,
+   "plays_fmt": "304",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
+  },
+  {
    "name": "omeme tenten",
    "plays": 304,
    "plays_fmt": "304",
@@ -675,12 +681,6 @@
    "plays": 303,
    "plays_fmt": "303",
    "img": "https://i.scdn.co/image/ab6761610000e5eba1c51edef1575cb474ffdb9a"
-  },
-  {
-   "name": "Have a nice day!",
-   "plays": 303,
-   "plays_fmt": "303",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
   },
   {
    "name": "hitorie",
@@ -756,8 +756,8 @@
   },
   {
    "name": "魚韻",
-   "plays": 285,
-   "plays_fmt": "285",
+   "plays": 286,
+   "plays_fmt": "286",
    "img": null
   },
   {
