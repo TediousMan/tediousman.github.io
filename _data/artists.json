@@ -1,7 +1,7 @@
 {
  "count": 150,
- "total_artists": 7521,
- "total_artists_fmt": "7,521",
+ "total_artists": 7522,
+ "total_artists_fmt": "7,522",
  "missing_img": 8,
  "artists": [
   {
@@ -90,8 +90,8 @@
   },
   {
    "name": "kobore",
-   "plays": 680,
-   "plays_fmt": "680",
+   "plays": 681,
+   "plays_fmt": "681",
    "img": "https://i.scdn.co/image/ab6761610000e5ebd069894bd124f8ffb27e9c24"
   },
   {
@@ -222,8 +222,8 @@
   },
   {
    "name": "She Her Her Hers",
-   "plays": 499,
-   "plays_fmt": "499",
+   "plays": 500,
+   "plays_fmt": "500",
    "img": "https://i.scdn.co/image/ab6761610000e5eb5fe5ee6bd8fd6210eb70004b"
   },
   {
@@ -252,8 +252,8 @@
   },
   {
    "name": "レイラ",
-   "plays": 476,
-   "plays_fmt": "476",
+   "plays": 477,
+   "plays_fmt": "477",
    "img": "https://i.scdn.co/image/ab6761610000e5eb5a7ae7ae77a6230eb4107638"
   },
   {
@@ -281,16 +281,16 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eba3f038b0d76a49de0bd33221"
   },
   {
+   "name": "WANIMA",
+   "plays": 452,
+   "plays_fmt": "452",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb37c85e7d09ce8668eab4a480"
+  },
+  {
    "name": "Village Man's Store",
    "plays": 451,
    "plays_fmt": "451",
    "img": "https://i.scdn.co/image/ab6761610000e5eb23b7dc7381cb8ed0d433ff12"
-  },
-  {
-   "name": "WANIMA",
-   "plays": 451,
-   "plays_fmt": "451",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb37c85e7d09ce8668eab4a480"
   },
   {
    "name": "the cibo",
@@ -366,8 +366,8 @@
   },
   {
    "name": "Ivy to Fraudulent Game",
-   "plays": 390,
-   "plays_fmt": "390",
+   "plays": 391,
+   "plays_fmt": "391",
    "img": "https://i.scdn.co/image/ab6761610000e5eb7f8973aeb4176e61b0cec158"
   },
   {
@@ -426,8 +426,8 @@
   },
   {
    "name": "miida",
-   "plays": 373,
-   "plays_fmt": "373",
+   "plays": 374,
+   "plays_fmt": "374",
    "img": "https://i.scdn.co/image/ab67616d0000b273a10aefa900ad4a60773bd28e"
   },
   {
@@ -462,8 +462,8 @@
   },
   {
    "name": "Furui Riho",
-   "plays": 353,
-   "plays_fmt": "353",
+   "plays": 354,
+   "plays_fmt": "354",
    "img": "https://i.scdn.co/image/ab6761610000e5ebff647d0f64da73922aad0cd5"
   },
   {
@@ -527,16 +527,16 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb12c0882bf65989e9bd0edc67"
   },
   {
+   "name": "Polkadot Stingray",
+   "plays": 327,
+   "plays_fmt": "327",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb24dd03d4f0a965b78a0bf2f9"
+  },
+  {
    "name": "Nagakumo",
    "plays": 326,
    "plays_fmt": "326",
    "img": "https://i.scdn.co/image/ab6761610000e5eb9247cd4ef50307e4425b4bf8"
-  },
-  {
-   "name": "Polkadot Stingray",
-   "plays": 326,
-   "plays_fmt": "326",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb24dd03d4f0a965b78a0bf2f9"
   },
   {
    "name": "星期三的康帕內拉",
@@ -641,28 +641,28 @@
    "img": "https://i.scdn.co/image/ab6761610000e5ebe6274dae98c66d06ae7382c9"
   },
   {
+   "name": "Nigami 17th birthday!!",
+   "plays": 308,
+   "plays_fmt": "308",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebad1458fe213f198f7b11d1d4"
+  },
+  {
    "name": "Stereogirl",
    "plays": 308,
    "plays_fmt": "308",
    "img": "https://i.scdn.co/image/ab67616d0000b27372bbe0606a583b1d66ddd16f"
   },
   {
-   "name": "Nigami 17th birthday!!",
-   "plays": 307,
-   "plays_fmt": "307",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebad1458fe213f198f7b11d1d4"
+   "name": "Have a nice day!",
+   "plays": 305,
+   "plays_fmt": "305",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
   },
   {
    "name": "Haruy",
    "plays": 304,
    "plays_fmt": "304",
    "img": "https://i.scdn.co/image/ab6761610000e5eb2c25588070d843e68a41d6f4"
-  },
-  {
-   "name": "Have a nice day!",
-   "plays": 304,
-   "plays_fmt": "304",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
   },
   {
    "name": "omeme tenten",
@@ -695,28 +695,28 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb6b91739a5b0e997957fff733"
   },
   {
+   "name": "the Wulongs",
+   "plays": 297,
+   "plays_fmt": "297",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc"
+  },
+  {
    "name": "Ramblamp",
    "plays": 296,
    "plays_fmt": "296",
    "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf"
   },
   {
+   "name": "Haruno",
+   "plays": 294,
+   "plays_fmt": "294",
+   "img": "https://i.scdn.co/image/ab67616d0000b2731494a1e1507f8dbfbce8f2df"
+  },
+  {
    "name": "mukeikaku",
    "plays": 294,
    "plays_fmt": "294",
    "img": "https://i.scdn.co/image/ab6761610000e5eb1c7ce3df2cce3afef74566cb"
-  },
-  {
-   "name": "the Wulongs",
-   "plays": 294,
-   "plays_fmt": "294",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc"
-  },
-  {
-   "name": "Haruno",
-   "plays": 293,
-   "plays_fmt": "293",
-   "img": "https://i.scdn.co/image/ab67616d0000b2731494a1e1507f8dbfbce8f2df"
   },
   {
    "name": "Hammer Head Shark",

@@ -2,12 +2,12 @@
  "generated": "2026-11-29",
  "year_label": "2026",
  "all": {
-  "total": 227982,
-  "total_fmt": "227,982",
-  "uniq_art": 7521,
-  "uniq_art_fmt": "7,521",
-  "uniq_trk": 31980,
-  "uniq_trk_fmt": "31,980",
+  "total": 228120,
+  "total_fmt": "228,120",
+  "uniq_art": 7522,
+  "uniq_art_fmt": "7,522",
+  "uniq_trk": 31982,
+  "uniq_trk_fmt": "31,982",
   "start": "2018-03-06",
   "end": "2026-11-29",
   "top_art": [
@@ -267,8 +267,8 @@
    },
    {
     "year": "2026",
-    "plays": 44895,
-    "plays_fmt": "44,895",
+    "plays": 45033,
+    "plays_fmt": "45,033",
     "pct": 83
    }
   ],
@@ -323,19 +323,19 @@
    },
    {
     "year": "2026",
-    "count": 1152,
-    "count_fmt": "1,152",
+    "count": 1153,
+    "count_fmt": "1,153",
     "pct": 48
    }
   ]
  },
  "year": {
-  "total": 44895,
-  "total_fmt": "44,895",
-  "uniq_art": 3044,
-  "uniq_art_fmt": "3,044",
-  "uniq_trk": 9219,
-  "uniq_trk_fmt": "9,219",
+  "total": 45033,
+  "total_fmt": "45,033",
+  "uniq_art": 3045,
+  "uniq_art_fmt": "3,045",
+  "uniq_trk": 9221,
+  "uniq_trk_fmt": "9,221",
   "top_art": [
    {
     "artist": "Ramblamp",
@@ -360,17 +360,17 @@
    },
    {
     "artist": "bedgravity",
-    "plays": 250,
-    "plays_fmt": "250",
+    "plays": 251,
+    "plays_fmt": "251",
     "img": "https://i.scdn.co/image/ab67616d0000b273d29467756d06ae5882d98238",
-    "pct": 84
+    "pct": 85
    },
    {
     "artist": "the Wulongs",
-    "plays": 246,
-    "plays_fmt": "246",
+    "plays": 249,
+    "plays_fmt": "249",
     "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc",
-    "pct": 83
+    "pct": 84
    },
    {
     "artist": "Home",
@@ -381,8 +381,8 @@
    },
    {
     "artist": "uyuu",
-    "plays": 234,
-    "plays_fmt": "234",
+    "plays": 235,
+    "plays_fmt": "235",
     "img": "https://i.scdn.co/image/ab67616d0000b27381582c0fb8f5908a6aee7f3e",
     "pct": 79
    },
@@ -395,8 +395,8 @@
    },
    {
     "artist": "wanbed",
-    "plays": 204,
-    "plays_fmt": "204",
+    "plays": 205,
+    "plays_fmt": "205",
     "img": "https://i.scdn.co/image/ab6761610000e5eb015e59262813fcf812ddf659",
     "pct": 69
    },
@@ -419,8 +419,8 @@
    {
     "album": "Unmet Needs",
     "artist": "bedgravity",
-    "plays": 250,
-    "plays_fmt": "250",
+    "plays": 251,
+    "plays_fmt": "251",
     "img": "https://lastfm.freetls.fastly.net/i/u/300x300/d49e1932df6d076c99051c1c7fe957a4.jpg"
    },
    {
@@ -459,6 +459,13 @@
     "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e1329057e61539992783778432e3056a.jpg"
    },
    {
+    "album": "135",
+    "artist": "wanbed",
+    "plays": 183,
+    "plays_fmt": "183",
+    "img": "https://lastfm.freetls.fastly.net/i/u/300x300/8f67506eb69e1457aed72a3f1273f862.jpg"
+   },
+   {
     "album": "日々、折り返すごとに",
     "artist": "爛漫天国",
     "plays": 183,
@@ -466,17 +473,10 @@
     "img": "https://i.scdn.co/image/ab6761610000e5eb59ee187da2de942d5f50e0e0"
    },
    {
-    "album": "135",
-    "artist": "wanbed",
-    "plays": 182,
-    "plays_fmt": "182",
-    "img": "https://lastfm.freetls.fastly.net/i/u/300x300/8f67506eb69e1457aed72a3f1273f862.jpg"
-   },
-   {
     "album": "Landscapes Entwined",
     "artist": "ue",
-    "plays": 177,
-    "plays_fmt": "177",
+    "plays": 179,
+    "plays_fmt": "179",
     "img": "https://lastfm.freetls.fastly.net/i/u/300x300/f2b935a3f4b57eaa918ebd81e5490650.jpg"
    }
   ],
@@ -605,19 +605,19 @@
    },
    {
     "month": "11",
-    "plays": 3679,
-    "plays_fmt": "3,679",
-    "pct": 68
+    "plays": 3817,
+    "plays_fmt": "3,817",
+    "pct": 70
    }
   ]
  },
  "week": {
-  "total": 928,
-  "total_fmt": "928",
-  "uniq_art": 496,
-  "uniq_art_fmt": "496",
-  "uniq_trk": 692,
-  "uniq_trk_fmt": "692",
+  "total": 1066,
+  "total_fmt": "1,066",
+  "uniq_art": 549,
+  "uniq_art_fmt": "549",
+  "uniq_trk": 780,
+  "uniq_trk_fmt": "780",
   "start": "11/23",
   "end": "11/29",
   "top_art": [
@@ -636,11 +636,25 @@
     "pct": 93
    },
    {
+    "artist": "the Wulongs",
+    "plays": 10,
+    "plays_fmt": "10",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc",
+    "pct": 71
+   },
+   {
     "artist": "Suiheisen",
     "plays": 9,
     "plays_fmt": "9",
     "img": "https://i.scdn.co/image/ab6761610000e5eb75d19d9213b57b0ea8bcf8fe",
     "pct": 64
+   },
+   {
+    "artist": "Acle",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
+    "pct": 57
    },
    {
     "artist": "Trooper Salute",
@@ -657,10 +671,10 @@
     "pct": 57
    },
    {
-    "artist": "Acle",
+    "artist": "AoOo",
     "plays": 7,
     "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb6b83976886f493f6789bb911",
     "pct": 50
    },
    {
@@ -671,24 +685,10 @@
     "pct": 50
    },
    {
-    "artist": "the Wulongs",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc",
-    "pct": 50
-   },
-   {
     "artist": "99",
     "plays": 6,
     "plays_fmt": "6",
     "img": null,
-    "pct": 43
-   },
-   {
-    "artist": "AoOo",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb6b83976886f493f6789bb911",
     "pct": 43
    }
   ],
@@ -722,6 +722,13 @@
     "img": "https://i.scdn.co/image/ab6761610000e5eb75d19d9213b57b0ea8bcf8fe"
    },
    {
+    "album": "Rooom",
+    "artist": "AoOo",
+    "plays": 7,
+    "plays_fmt": "7",
+    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/da74e0f56cc6364849b7ac888d3492d5.jpg"
+   },
+   {
     "album": "TEST PILOT 01",
     "artist": "LUVPOLIS",
     "plays": 7,
@@ -729,39 +736,32 @@
     "img": "https://i.scdn.co/image/ab6761610000e5eb11ea7627bcefc7a8386fc017"
    },
    {
-    "album": "Rooom",
-    "artist": "AoOo",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/da74e0f56cc6364849b7ac888d3492d5.jpg"
-   },
-   {
-    "album": "丸山純奈",
-    "artist": "丸山純奈",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebc059c7f7502df46d9cd81238"
-   },
-   {
     "album": "DOPA",
     "artist": "Akasick",
-    "plays": 5,
-    "plays_fmt": "5",
+    "plays": 6,
+    "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab6761610000e5ebeabebf63461efce2a3530004"
    },
    {
-    "album": "Polyphonia",
-    "artist": "Nazca",
-    "plays": 5,
-    "plays_fmt": "5",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb7d7c513c4a2bf31435ee30ab"
+    "album": "Landscapes Entwined",
+    "artist": "ue",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f2b935a3f4b57eaa918ebd81e5490650.jpg"
    },
    {
     "album": "SKIRT",
     "artist": "the Wulongs",
-    "plays": 5,
-    "plays_fmt": "5",
+    "plays": 6,
+    "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc"
+   },
+   {
+    "album": "Town in Mind",
+    "artist": "Acle",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7ce9707bcbff63303d56c4348ae4d809.jpg"
    }
   ],
   "top_trk": [
@@ -802,26 +802,26 @@
     "plays_fmt": "4"
    },
    {
+    "track": "Patagonia",
+    "artist": "COME FROM TINY",
+    "plays": 4,
+    "plays_fmt": "4"
+   },
+   {
     "track": "1998",
     "artist": "ue",
     "plays": 3,
     "plays_fmt": "3"
    },
    {
+    "track": "800",
+    "artist": "the Wulongs",
+    "plays": 3,
+    "plays_fmt": "3"
+   },
+   {
     "track": "Airplane Letter",
     "artist": "Sala",
-    "plays": 3,
-    "plays_fmt": "3"
-   },
-   {
-    "track": "Black Swan",
-    "artist": "eskamila",
-    "plays": 3,
-    "plays_fmt": "3"
-   },
-   {
-    "track": "Kokusho",
-    "artist": "yusraume",
     "plays": 3,
     "plays_fmt": "3"
    }
@@ -865,9 +865,9 @@
    },
    {
     "day": "11/29",
-    "plays": 3,
-    "plays_fmt": "3",
-    "pct": 4
+    "plays": 141,
+    "plays_fmt": "141",
+    "pct": 59
    }
   ]
  }
