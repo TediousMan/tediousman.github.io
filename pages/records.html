@@ -12,9 +12,10 @@ description: 想留下來的日本獨立樂團作品，一張一張收好
 <style>
   .wide-content { max-width: 1040px; margin: 0 auto; width: 100%; }
 
-  .rc { --rc-accent:#7c93b0; --rc-accent2:#9db2cc; --rc-head:#f0f0f0; --rc-text:#c8c8c8;
+  /* 面板和飛行封面是掛在 body 底下，所以顏色要定義在 body，不能只放 .rc */
+  body { --rc-accent:#7c93b0; --rc-accent2:#9db2cc; --rc-head:#f0f0f0; --rc-text:#c8c8c8;
         --rc-dim:#858590; --rc-border:#333; --rc-chip:#202020; --rc-panel:#1f1f1f; }
-  .rc *{ box-sizing:border-box; min-width:0; }
+  .rc *, .rc-sheet, .rc-sheet *{ box-sizing:border-box; min-width:0; }
 
   /* 頁首 */
   .rc-hero{ display:grid; grid-template-columns:minmax(0,1fr) auto; gap:16px 32px; align-items:end;
@@ -113,7 +114,7 @@ description: 想留下來的日本獨立樂團作品，一張一張收好
   </div>
 
   <div class="rc-ctrl">
-    <label class="rc-search"><input id="rcQ" type="search" placeholder="搜尋歌手或作品名（日文假名不分平片）" autocomplete="off" aria-label="搜尋歌手或作品名"></label>
+    <label class="rc-search"><input id="rcQ" type="search" placeholder="搜尋歌手或作品名" autocomplete="off" aria-label="搜尋歌手或作品名"></label>
     <div class="rc-chips" id="rcSort" role="group" aria-label="排序"></div>
     <div class="rc-chips" id="rcYears" role="group" aria-label="年份"></div>
     <div class="rc-chips" id="rcFmts" role="group" aria-label="類型"></div>
