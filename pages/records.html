@@ -1,0 +1,313 @@
+---
+layout: default
+title: 唱片簿
+permalink: /records/
+wide: true
+sitemap: false
+description: 想留下來的日本獨立樂團作品，一張一張收好
+---
+
+<meta name="robots" content="noindex, nofollow">
+
+<style>
+  .wide-content { max-width: 1040px; margin: 0 auto; width: 100%; }
+
+  .rc { --rc-accent:#7c93b0; --rc-accent2:#9db2cc; --rc-head:#f0f0f0; --rc-text:#c8c8c8;
+        --rc-dim:#858590; --rc-border:#333; --rc-chip:#202020; --rc-panel:#1f1f1f; }
+  .rc *{ box-sizing:border-box; min-width:0; }
+
+  /* 頁首 */
+  .rc-hero{ display:grid; grid-template-columns:minmax(0,1fr) auto; gap:16px 32px; align-items:end;
+    padding:10px 0 24px; border-bottom:1px solid var(--rc-border); }
+  .rc-eyebrow{ font-size:.8rem; letter-spacing:.26em; color:var(--rc-accent); margin-bottom:10px; }
+  .rc-hero h1{ font-size:clamp(1.9rem,5.5vw,2.6rem); color:var(--rc-head); margin:0; line-height:1.2; }
+  .rc-lede{ color:var(--rc-dim); font-size:.9rem; margin:10px 0 0; line-height:1.7; }
+  .rc-stats{ display:flex; gap:26px; }
+  .rc-stat{ text-align:right; }
+  .rc-stat strong{ display:block; font-size:1.9rem; line-height:1; color:var(--rc-head); font-variant-numeric:tabular-nums; }
+  .rc-stat span{ font-size:.78rem; color:var(--rc-dim); }
+
+  /* 搜尋與篩選 */
+  .rc-ctrl{ display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:20px 0 8px; }
+  .rc-search{ flex:1 1 220px; }
+  .rc-search input{ width:100%; height:42px; border:1px solid var(--rc-border); background:var(--rc-chip); border-radius:10px;
+    padding:0 14px; font:inherit; font-size:16px; color:var(--rc-head); }
+  .rc-search input:focus{ outline:2px solid var(--rc-accent); outline-offset:1px; }
+  .rc-chips{ display:flex; flex-wrap:wrap; gap:6px; }
+  .rc-chip{ height:34px; padding:0 14px; border-radius:17px; border:1px solid var(--rc-border); background:transparent;
+    color:var(--rc-dim); font:inherit; font-size:.85rem; cursor:pointer; transition:color .15s, background .15s; }
+  .rc-chip:hover{ color:var(--rc-head); }
+  .rc-chip[aria-pressed=true]{ background:var(--rc-accent); border-color:var(--rc-accent); color:#10171f; font-weight:600; }
+  .rc-chip:focus-visible, .rc-card:focus-visible, .rc-btn:focus-visible, .rc-x:focus-visible{ outline:2px solid var(--rc-accent2); outline-offset:2px; }
+
+  /* 封面牆 */
+  .rc-yr{ display:flex; align-items:baseline; gap:12px; margin:28px 0 14px; padding-bottom:6px; border-bottom:1px solid var(--rc-border); }
+  .rc-yr h2{ margin:0; font-size:1.6rem; color:var(--rc-head); }
+  .rc-yr span{ color:var(--rc-dim); font-size:.82rem; }
+  .rc-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:24px 18px; }
+  .rc-card{ display:block; width:100%; text-align:left; background:none; border:0; padding:0; color:inherit; font:inherit; cursor:pointer; border-radius:6px; }
+  .rc-cv{ position:relative; aspect-ratio:1; border-radius:4px; overflow:hidden; background:#262626; box-shadow:0 8px 18px -10px rgba(0,0,0,.7); }
+  .rc-cv img{ display:block; width:100%; height:100%; object-fit:cover; }
+  .rc-card .rc-cv{ transition:transform .22s ease, box-shadow .22s ease; }
+  .rc-card:hover .rc-cv{ transform:translateY(-4px); box-shadow:0 14px 24px -12px rgba(0,0,0,.8); }
+  .rc-badge{ position:absolute; top:7px; left:7px; background:rgba(16,23,31,.82); color:var(--rc-accent2); font-size:.7rem; font-weight:600;
+    padding:3px 7px; border-radius:3px; letter-spacing:.05em; }
+  .rc-mark{ position:absolute; right:7px; bottom:7px; background:var(--rc-accent); color:#10171f; font-size:.7rem; font-weight:600; padding:2px 8px; border-radius:10px; }
+  .rc-rank{ position:absolute; left:0; bottom:0; background:rgba(0,0,0,.75); color:var(--rc-head); font-size:.8rem; font-weight:700; padding:3px 9px; border-top-right-radius:6px; font-variant-numeric:tabular-nums; }
+  .rc-ar{ margin-top:9px; font-size:.8rem; color:var(--rc-dim); line-height:1.4; }
+  .rc-ti{ color:var(--rc-head); font-weight:600; line-height:1.35; font-size:.95rem; }
+  .rc-dt{ font-size:.76rem; color:var(--rc-dim); font-variant-numeric:tabular-nums; margin-top:2px; }
+  .rc-dt b{ color:var(--rc-accent2); font-weight:600; }
+  .rc-empty{ padding:48px 0; color:var(--rc-dim); text-align:center; }
+  .rc-note{ font-size:.8rem; color:var(--rc-dim); border-top:1px solid var(--rc-border); padding-top:14px; margin-top:36px; line-height:1.7; }
+
+  /* 感想面板 */
+  .rc-scrim{ position:fixed; inset:0; background:rgba(0,0,0,.68); z-index:1000; opacity:0; transition:opacity .25s; }
+  .rc-scrim.on{ opacity:1; }
+  .rc-sheet{ position:fixed; z-index:1001; left:50%; top:50%; width:min(560px,calc(100% - 32px)); max-height:calc(100% - 48px); overflow:auto;
+    background:var(--rc-panel); border:1px solid var(--rc-border); border-radius:14px; transform:translate(-50%,-46%); opacity:0;
+    transition:transform .3s cubic-bezier(.2,.8,.2,1), opacity .25s; padding:14px 24px 26px; color:var(--rc-text); }
+  .rc-sheet.on{ transform:translate(-50%,-50%); opacity:1; }
+  .rc-sbar{ display:flex; justify-content:flex-end; position:sticky; top:-14px; z-index:1; }
+  .rc-x{ width:40px; height:40px; border-radius:20px; border:1px solid var(--rc-border); background:var(--rc-panel); color:var(--rc-text); font-size:16px; cursor:pointer; }
+  .rc-hero-cv{ width:min(300px,72%); margin:-18px auto 18px; }
+  .rc-sheet h3{ margin:0; font-size:1.6rem; line-height:1.2; color:var(--rc-head); }
+  .rc-meta{ display:flex; flex-wrap:wrap; gap:4px 14px; color:var(--rc-dim); font-size:.85rem; margin:6px 0 14px; }
+  .rc-listen{ display:flex; gap:22px; background:rgba(124,147,176,.1); border-radius:8px; padding:10px 14px; margin-bottom:16px; }
+  .rc-listen div{ font-size:.78rem; color:var(--rc-dim); }
+  .rc-listen strong{ display:block; font-size:1.15rem; color:var(--rc-head); font-variant-numeric:tabular-nums; }
+  .rc-listen.none{ display:block; font-size:.82rem; color:var(--rc-dim); }
+  .rc-rv{ border-left:3px solid var(--rc-accent); padding:2px 0 2px 14px; margin:0 0 18px; line-height:1.85; }
+  .rc-rv p{ margin:0 0 .8em; }
+  .rc-rv small{ color:var(--rc-dim); }
+  .rc-links{ display:flex; flex-wrap:wrap; gap:8px; }
+  .rc-btn{ display:inline-flex; align-items:center; height:42px; padding:0 16px; border-radius:21px; border:1px solid var(--rc-border);
+    color:var(--rc-text); text-decoration:none; font-size:.9rem; }
+  .rc-btn:hover{ border-color:var(--rc-accent); color:var(--rc-head); }
+  .rc-btn.sp{ background:var(--rc-accent); border-color:var(--rc-accent); color:#10171f; font-weight:600; }
+  .rc-more{ margin-top:22px; }
+  .rc-more h4{ margin:0 0 10px; font-size:.82rem; color:var(--rc-dim); font-weight:500; }
+  .rc-mini{ display:grid; grid-template-columns:repeat(auto-fill,minmax(92px,1fr)); gap:12px; }
+  .rc-mini .rc-ti{ font-size:.8rem; margin-top:6px; }
+  .rc-fly{ position:fixed; z-index:1002; pointer-events:none; border-radius:4px; overflow:hidden; }
+  .rc-fly img{ display:block; width:100%; height:100%; object-fit:cover; }
+
+  @media (max-width:600px){
+    .rc-hero{ grid-template-columns:minmax(0,1fr); }
+    .rc-stats{ justify-content:flex-start; } .rc-stat{ text-align:left; }
+    .rc-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 14px; }
+    .rc-sheet{ left:0; right:0; top:auto; bottom:0; width:100%; max-height:88%; transform:translateY(24px); border-radius:16px 16px 0 0; }
+    .rc-sheet.on{ transform:none; }
+  }
+  @media (prefers-reduced-motion:reduce){ .rc-card .rc-cv, .rc-scrim, .rc-sheet{ transition:none; } .rc-card:hover .rc-cv{ transform:none; } }
+</style>
+
+<div class="rc">
+  <div class="rc-hero">
+    <div>
+      <div class="rc-eyebrow">RECORDS</div>
+      <h1>唱片簿</h1>
+      <p class="rc-lede">想留下來的日本獨立樂團作品，一張一張收好。<br>點封面看感想、聽歌次數和串流連結。</p>
+    </div>
+    <div class="rc-stats" id="rcStats"></div>
+  </div>
+
+  <div class="rc-ctrl">
+    <label class="rc-search"><input id="rcQ" type="search" placeholder="搜尋歌手或作品名（日文假名不分平片）" autocomplete="off" aria-label="搜尋歌手或作品名"></label>
+    <div class="rc-chips" id="rcSort" role="group" aria-label="排序"></div>
+    <div class="rc-chips" id="rcYears" role="group" aria-label="年份"></div>
+    <div class="rc-chips" id="rcFmts" role="group" aria-label="類型"></div>
+  </div>
+
+  <div id="rcList"></div>
+
+  <p class="rc-note">示意頁：10 張作品、發行日與封面是真實資料，聽歌次數來自 Last.fm 紀錄；感想是範例文字，正式版會換成你自己寫的。</p>
+</div>
+
+<script>
+(function () {
+  var ITEMS = {{ site.data.records | jsonify }};
+  var FMT = { AL: '專輯', EP: 'EP', SG: '單曲' };
+  var SORTS = { date: '依發行日', plays: '我最常聽' };
+  var state = { q: '', yr: '全部', fmt: '全部', sort: 'date' };
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s) { return document.querySelector(s); };
+
+  ITEMS.forEach(function (it) { it.yr = it.date.slice(0, 4); });
+  ITEMS.sort(function (a, b) { return b.date.localeCompare(a.date); });
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  // 搜尋正規化：全形半形、大小寫一致，片假名轉平假名，去掉空白與標點
+  function norm(s) { return s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 96); }).replace(/[\s'’.,!?・]/g, ''); }
+  function dot(d) { return d.replace(/-/g, '.'); }
+  function num(n) { return n.toLocaleString('en-US'); }
+  function spUrl(it) { return it.spotify ? 'https://open.spotify.com/album/' + it.spotify : 'https://open.spotify.com/search/' + encodeURIComponent(it.artist + ' ' + it.title); }
+  function apUrl(it) { return 'https://music.apple.com/tw/search?term=' + encodeURIComponent(it.artist + ' ' + it.title); }
+  function img(src, lazy) { return '<img src="' + esc(src) + '" alt=""' + (lazy ? ' loading="lazy"' : '') + ' decoding="async">'; }
+
+  function chips(el, opts, key, label) {
+    el.innerHTML = opts.map(function (o) {
+      return '<button class="rc-chip" type="button" data-v="' + esc(o) + '" aria-pressed="' + (state[key] === o) + '">' + esc(label ? label[o] || o : o) + '</button>';
+    }).join('');
+    el.onclick = function (e) {
+      var b = e.target.closest('.rc-chip'); if (!b) return;
+      state[key] = b.dataset.v; chips(el, opts, key, label); render();
+    };
+  }
+
+  function visible() {
+    var q = norm(state.q);
+    return ITEMS.filter(function (it) {
+      return (state.yr === '全部' || it.yr === state.yr) && (state.fmt === '全部' || it.fmt === state.fmt) && (!q || norm(it.artist + it.title).indexOf(q) > -1);
+    });
+  }
+
+  function card(it, rank) {
+    return '<button class="rc-card" type="button" data-id="' + esc(it.slug) + '" aria-label="' + esc(it.artist + '《' + it.title + '》') + '">' +
+      '<div class="rc-cv">' + img(it.cover, true) + '<span class="rc-badge">' + FMT[it.fmt] + '</span>' +
+      (it.review ? '<span class="rc-mark">感想</span>' : '') + (rank ? '<span class="rc-rank">' + rank + '</span>' : '') + '</div>' +
+      '<div class="rc-ar">' + esc(it.artist) + '</div><div class="rc-ti">' + esc(it.title) + '</div>' +
+      '<div class="rc-dt">' + dot(it.date) + (it.plays ? ' · 聽過 <b>' + num(it.plays) + '</b> 次' : '') + '</div></button>';
+  }
+
+  function render() {
+    var v = visible(), html;
+    if (!v.length) html = '<p class="rc-empty">找不到符合的作品，換個關鍵字或篩選條件試試。</p>';
+    else if (state.sort === 'plays') {
+      v = v.slice().sort(function (a, b) { return b.plays - a.plays || b.date.localeCompare(a.date); });
+      html = '<div class="rc-yr"><h2>我最常聽</h2><span>依 Last.fm 播放次數</span></div><div class="rc-grid">' +
+        v.map(function (it, i) { return card(it, it.plays ? i + 1 : 0); }).join('') + '</div>';
+    } else {
+      var yrs = [];
+      v.forEach(function (x) { if (yrs.indexOf(x.yr) < 0) yrs.push(x.yr); });
+      html = yrs.map(function (y) {
+        var g = v.filter(function (x) { return x.yr === y; });
+        return '<section><div class="rc-yr"><h2>' + y + '</h2><span>' + g.length + ' 張</span></div><div class="rc-grid">' + g.map(function (it) { return card(it); }).join('') + '</div></section>';
+      }).join('');
+    }
+    $('#rcList').innerHTML = html;
+  }
+
+  function stats() {
+    var total = ITEMS.reduce(function (s, x) { return s + (x.plays || 0); }, 0);
+    $('#rcStats').innerHTML = [[ITEMS.length, '收錄'], [ITEMS.filter(function (x) { return x.review; }).length, '篇感想'], [num(total), '次播放']]
+      .map(function (s) { return '<div class="rc-stat"><strong>' + s[0] + '</strong><span>' + s[1] + '</span></div>'; }).join('');
+  }
+
+  // ---- 感想面板 ----
+  var open = null, pushed = false;
+
+  function openSheet(it, src) {
+    closeSheet(true);
+    var scrim = document.createElement('div'); scrim.className = 'rc-scrim';
+    var sh = document.createElement('div'); sh.className = 'rc-sheet';
+    sh.setAttribute('role', 'dialog'); sh.setAttribute('aria-modal', 'true'); sh.setAttribute('aria-label', it.title);
+    var others = ITEMS.filter(function (x) { return x.artist === it.artist && x !== it; });
+    var rv = it.review
+      ? '<div class="rc-rv">' + it.review.split(/\n+/).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>'
+      : '<div class="rc-rv"><small>還沒有寫感想。</small></div>';
+    var listen = it.plays
+      ? '<div class="rc-listen"><div><strong>' + num(it.plays) + ' 次</strong>我聽過</div><div><strong>' + dot(it.first) + '</strong>第一次聽</div></div>'
+      : '<div class="rc-listen none">Last.fm 上還沒有這張的聽歌紀錄。</div>';
+    sh.innerHTML = '<div class="rc-sbar"><button class="rc-x" type="button" aria-label="關閉">✕</button></div>' +
+      '<div class="rc-hero-cv"><div class="rc-cv">' + img(it.cover_l || it.cover) + '</div></div>' +
+      '<div class="rc-ar">' + esc(it.artist) + '</div><h3>' + esc(it.title) + '</h3>' +
+      '<div class="rc-meta"><span>' + FMT[it.fmt] + '</span><span>' + dot(it.date) + ' 發行</span></div>' + listen + rv +
+      '<div class="rc-links"><a class="rc-btn sp" href="' + spUrl(it) + '" target="_blank" rel="noopener">在 Spotify 聽</a>' +
+      '<a class="rc-btn" href="' + apUrl(it) + '" target="_blank" rel="noopener">在 Apple Music 找</a></div>' +
+      (others.length ? '<div class="rc-more"><h4>同一組樂團的其他作品</h4><div class="rc-mini">' + others.map(function (o) {
+        return '<button class="rc-card" type="button" data-id="' + esc(o.slug) + '"><div class="rc-cv">' + img(o.cover, true) + '</div><div class="rc-ti">' + esc(o.title) + '</div><div class="rc-dt">' + o.yr + '</div></button>';
+      }).join('') + '</div></div>' : '');
+    document.body.appendChild(scrim); document.body.appendChild(sh);
+    document.body.style.overflow = 'hidden';
+    open = { it: it, src: src, scrim: scrim, sh: sh };
+    scrim.onclick = function () { closeByUser(); };
+    sh.querySelector('.rc-x').onclick = function () { closeByUser(); };
+    var more = sh.querySelector('.rc-more');
+    if (more) more.addEventListener('click', function (e) {
+      var b = e.target.closest('.rc-card'); if (!b) return;
+      // 換一張：取代目前網址，不多堆一層「上一頁」
+      history.replaceState(null, '', '#' + b.dataset.id); route();
+    });
+    swipe(sh);
+    requestAnimationFrame(function () { scrim.classList.add('on'); sh.classList.add('on'); });
+    if (src && !reduce) fly(src.querySelector('.rc-cv'), sh.querySelector('.rc-hero-cv .rc-cv'), 380);
+    sh.querySelector('.rc-x').focus({ preventScroll: true });
+  }
+
+  function fly(from, to, ms) {
+    if (!from || !to) return;
+    var a = from.getBoundingClientRect();
+    if (a.bottom < 0 || a.top > innerHeight) return;
+    to.style.visibility = 'hidden';
+    requestAnimationFrame(function () {
+      var b = to.getBoundingClientRect(), f = document.createElement('div');
+      f.className = 'rc-fly'; f.innerHTML = from.querySelector('img').outerHTML;
+      Object.assign(f.style, { left: b.left + 'px', top: b.top + 'px', width: b.width + 'px', height: b.height + 'px' });
+      document.body.appendChild(f);
+      var an = f.animate([{ transform: 'translate(' + (a.left - b.left) + 'px,' + (a.top - b.top) + 'px) scale(' + a.width / b.width + ')', transformOrigin: '0 0' },
+        { transform: 'none', transformOrigin: '0 0' }], { duration: ms, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      an.onfinish = function () { to.style.visibility = ''; f.remove(); };
+    });
+  }
+
+  // 使用者按 ✕／背景／Esc／下滑：若面板是點卡片打開的，就退回上一頁（讓瀏覽器的「上一頁」保持正常）
+  function closeByUser() {
+    if (!open) return;
+    if (pushed) { pushed = false; history.back(); }
+    else { history.replaceState(null, '', location.pathname + location.search); closeSheet(); }
+  }
+
+  function closeSheet(instant) {
+    if (!open) return;
+    var o = open; open = null;
+    document.body.style.overflow = '';
+    if (instant) { o.scrim.remove(); o.sh.remove(); return; }
+    if (o.src && o.src.isConnected && !reduce) {
+      var hero = o.sh.querySelector('.rc-hero-cv .rc-cv'), a = hero.getBoundingClientRect(), b = o.src.querySelector('.rc-cv').getBoundingClientRect();
+      var f = document.createElement('div'); f.className = 'rc-fly'; f.innerHTML = o.src.querySelector('.rc-cv img').outerHTML;
+      Object.assign(f.style, { left: b.left + 'px', top: b.top + 'px', width: b.width + 'px', height: b.height + 'px' });
+      document.body.appendChild(f); hero.style.visibility = 'hidden';
+      f.animate([{ transform: 'translate(' + (a.left - b.left) + 'px,' + (a.top - b.top) + 'px) scale(' + a.width / b.width + ')', transformOrigin: '0 0' },
+        { transform: 'none', transformOrigin: '0 0' }], { duration: 300, easing: 'cubic-bezier(.4,0,.2,1)' }).onfinish = function () { f.remove(); };
+      o.src.focus({ preventScroll: true });
+    }
+    o.scrim.classList.remove('on'); o.sh.classList.remove('on');
+    setTimeout(function () { o.scrim.remove(); o.sh.remove(); }, reduce ? 0 : 300);
+  }
+
+  function swipe(sh) {
+    var y0 = null, x0 = null;
+    sh.addEventListener('touchstart', function (e) { if (sh.scrollTop <= 0) { y0 = e.touches[0].clientY; x0 = e.touches[0].clientX; } }, { passive: true });
+    sh.addEventListener('touchend', function (e) {
+      if (y0 === null) return;
+      var t = e.changedTouches[0];
+      if (t.clientY - y0 > 90 || t.clientX - x0 > 110) closeByUser();
+      y0 = null;
+    }, { passive: true });
+  }
+
+  function route() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    var it = ITEMS.find(function (x) { return x.slug === id; });
+    if (it) openSheet(it, document.querySelector('#rcList .rc-card[data-id="' + CSS.escape(id) + '"]'));
+    else if (open) { pushed = false; closeSheet(); }
+  }
+
+  var years = ['全部']; ITEMS.forEach(function (x) { if (years.indexOf(x.yr) < 0) years.push(x.yr); });
+  var fmts = ['全部']; ['AL', 'EP', 'SG'].forEach(function (f) { if (ITEMS.some(function (x) { return x.fmt === f; })) fmts.push(f); });
+  chips($('#rcSort'), ['date', 'plays'], 'sort', SORTS);
+  chips($('#rcYears'), years, 'yr', { '全部': '全部年份' });
+  chips($('#rcFmts'), fmts, 'fmt', Object.assign({ '全部': '全部類型' }, FMT));
+  stats(); render();
+
+  $('#rcQ').addEventListener('input', function (e) { state.q = e.target.value; render(); });
+  $('#rcList').addEventListener('click', function (e) {
+    var b = e.target.closest('.rc-card'); if (!b) return;
+    pushed = true; location.hash = b.dataset.id;
+  });
+  addEventListener('hashchange', route);
+  addEventListener('keydown', function (e) { if (e.key === 'Escape' && open) closeByUser(); });
+  route();
+})();
+</script>
