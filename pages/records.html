@@ -4,7 +4,7 @@ title: 唱片簿
 permalink: /records/
 wide: true
 sitemap: false
-description: 想留下來的日本獨立樂團作品，一張一張收好
+description: 想推薦給你的日本獨立樂團作品，一張一張收好
 ---
 
 <meta name="robots" content="noindex, nofollow">
@@ -42,10 +42,10 @@ description: 想留下來的日本獨立樂團作品，一張一張收好
   .rc-chip:focus-visible, .rc-card:focus-visible, .rc-btn:focus-visible, .rc-x:focus-visible{ outline:2px solid var(--rc-accent2); outline-offset:2px; }
 
   /* 封面牆 */
-  .rc-yr{ display:flex; align-items:baseline; gap:12px; margin:28px 0 14px; padding-bottom:6px; border-bottom:1px solid var(--rc-border); }
-  .rc-yr h2{ margin:0; font-size:1.6rem; color:var(--rc-head); }
-  .rc-yr span{ color:var(--rc-dim); font-size:.82rem; }
-  .rc-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:24px 18px; }
+  .rc-head{ display:flex; align-items:baseline; gap:12px; margin:26px 0 14px; padding-bottom:6px; border-bottom:1px solid var(--rc-border); }
+  .rc-head h2{ margin:0; font-size:1.4rem; color:var(--rc-head); }
+  .rc-head span{ color:var(--rc-dim); font-size:.82rem; }
+  .rc-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:26px 18px; }
   .rc-card{ display:block; width:100%; text-align:left; background:none; border:0; padding:0; color:inherit; font:inherit; cursor:pointer; border-radius:6px; }
   .rc-cv{ position:relative; aspect-ratio:1; border-radius:4px; overflow:hidden; background:#262626; box-shadow:0 8px 18px -10px rgba(0,0,0,.7); }
   .rc-cv img{ display:block; width:100%; height:100%; object-fit:cover; }
@@ -54,15 +54,18 @@ description: 想留下來的日本獨立樂團作品，一張一張收好
   .rc-badge{ position:absolute; top:7px; left:7px; background:rgba(16,23,31,.82); color:var(--rc-accent2); font-size:.7rem; font-weight:600;
     padding:3px 7px; border-radius:3px; letter-spacing:.05em; }
   .rc-mark{ position:absolute; right:7px; bottom:7px; background:var(--rc-accent); color:#10171f; font-size:.7rem; font-weight:600; padding:2px 8px; border-radius:10px; }
-  .rc-rank{ position:absolute; left:0; bottom:0; background:rgba(0,0,0,.75); color:var(--rc-head); font-size:.8rem; font-weight:700; padding:3px 9px; border-top-right-radius:6px; font-variant-numeric:tabular-nums; }
   .rc-ar{ margin-top:9px; font-size:.8rem; color:var(--rc-dim); line-height:1.4; }
   .rc-ti{ color:var(--rc-head); font-weight:600; line-height:1.35; font-size:.95rem; }
-  .rc-dt{ font-size:.76rem; color:var(--rc-dim); font-variant-numeric:tabular-nums; margin-top:2px; }
-  .rc-dt b{ color:var(--rc-accent2); font-weight:600; }
+  .rc-pitch{ margin-top:5px; font-size:.8rem; color:var(--rc-accent2); line-height:1.55;
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .rc-dt{ font-size:.76rem; color:var(--rc-dim); font-variant-numeric:tabular-nums; margin-top:3px; }
   .rc-empty{ padding:48px 0; color:var(--rc-dim); text-align:center; }
-  .rc-note{ font-size:.8rem; color:var(--rc-dim); border-top:1px solid var(--rc-border); padding-top:14px; margin-top:36px; line-height:1.7; }
+  .rc-wrapped{ margin-top:40px; text-align:center; color:var(--rc-dim); font-size:.88rem; }
+  .rc-wrapped a{ color:var(--rc-accent2); text-decoration:none; margin-left:6px; }
+  .rc-wrapped a:hover{ text-decoration:underline; }
+  .rc-note{ font-size:.8rem; color:var(--rc-dim); border-top:1px solid var(--rc-border); padding-top:14px; margin-top:20px; line-height:1.7; }
 
-  /* 感想面板 */
+  /* 推薦面板 */
   .rc-scrim{ position:fixed; inset:0; background:rgba(0,0,0,.68); z-index:1000; opacity:0; transition:opacity .25s; }
   .rc-scrim.on{ opacity:1; }
   .rc-sheet{ position:fixed; z-index:1001; left:50%; top:50%; width:min(560px,calc(100% - 32px)); max-height:calc(100% - 48px); overflow:auto;
@@ -73,11 +76,13 @@ description: 想留下來的日本獨立樂團作品，一張一張收好
   .rc-x{ width:40px; height:40px; border-radius:20px; border:1px solid var(--rc-border); background:var(--rc-panel); color:var(--rc-text); font-size:16px; cursor:pointer; }
   .rc-hero-cv{ width:min(300px,72%); margin:-18px auto 18px; }
   .rc-sheet h3{ margin:0; font-size:1.6rem; line-height:1.2; color:var(--rc-head); }
-  .rc-meta{ display:flex; flex-wrap:wrap; gap:4px 14px; color:var(--rc-dim); font-size:.85rem; margin:6px 0 14px; }
-  .rc-listen{ display:flex; gap:22px; background:rgba(124,147,176,.1); border-radius:8px; padding:10px 14px; margin-bottom:16px; }
-  .rc-listen div{ font-size:.78rem; color:var(--rc-dim); }
-  .rc-listen strong{ display:block; font-size:1.15rem; color:var(--rc-head); font-variant-numeric:tabular-nums; }
-  .rc-listen.none{ display:block; font-size:.82rem; color:var(--rc-dim); }
+  .rc-meta{ display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; color:var(--rc-dim); font-size:.85rem; margin:6px 0 14px; }
+  .rc-tag{ font-size:.75rem; color:var(--rc-accent2); border:1px solid rgba(124,147,176,.4); border-radius:10px; padding:1px 8px; }
+  .rc-sheet .rc-pitch{ display:block; -webkit-line-clamp:unset; font-size:1.02rem; color:var(--rc-head); margin:0 0 16px; line-height:1.7; }
+  .rc-start{ margin:0 0 18px; }
+  .rc-start p{ margin:0 0 6px; font-size:.8rem; color:var(--rc-dim); }
+  .rc-start p b{ color:var(--rc-text); font-weight:600; }
+  .rc-start iframe{ display:block; width:100%; height:80px; border:0; border-radius:12px; background:#282828; }
   .rc-rv{ border-left:3px solid var(--rc-accent); padding:2px 0 2px 14px; margin:0 0 18px; line-height:1.85; }
   .rc-rv p{ margin:0 0 .8em; }
   .rc-rv small{ color:var(--rc-dim); }
@@ -96,7 +101,7 @@ description: 想留下來的日本獨立樂團作品，一張一張收好
   @media (max-width:600px){
     .rc-hero{ grid-template-columns:minmax(0,1fr); }
     .rc-stats{ justify-content:flex-start; } .rc-stat{ text-align:left; }
-    .rc-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 14px; }
+    .rc-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 14px; }
     .rc-sheet{ left:0; right:0; top:auto; bottom:0; width:100%; max-height:88%; transform:translateY(24px); border-radius:16px 16px 0 0; }
     .rc-sheet.on{ transform:none; }
   }
@@ -108,47 +113,48 @@ description: 想留下來的日本獨立樂團作品，一張一張收好
     <div>
       <div class="rc-eyebrow">RECORDS</div>
       <h1>唱片簿</h1>
-      <p class="rc-lede">想留下來的日本獨立樂團作品，一張一張收好。<br>點封面看感想、聽歌次數和串流連結。</p>
+      <p class="rc-lede">想推薦給你的日本獨立樂團作品，一張一張收好。<br>點封面看推薦、試聽和串流連結。</p>
     </div>
     <div class="rc-stats" id="rcStats"></div>
   </div>
 
   <div class="rc-ctrl">
     <label class="rc-search"><input id="rcQ" type="search" placeholder="搜尋歌手或作品名" autocomplete="off" aria-label="搜尋歌手或作品名"></label>
-    <div class="rc-chips" id="rcSort" role="group" aria-label="排序"></div>
-    <div class="rc-chips" id="rcYears" role="group" aria-label="年份"></div>
-    <div class="rc-chips" id="rcFmts" role="group" aria-label="類型"></div>
+    <div class="rc-chips" id="rcTags" role="group" aria-label="風格"></div>
+    <div class="rc-chips" id="rcYears" role="group" aria-label="發行年份"></div>
   </div>
 
   <div id="rcList"></div>
 
-  <p class="rc-note">示意頁：10 張作品、發行日與封面是真實資料，聽歌次數來自 Last.fm 紀錄；感想是範例文字，正式版會換成你自己寫的。</p>
+  <p class="rc-wrapped">想知道我平常都在聽什麼？<a href="{{ '/wrapped/' | relative_url }}">看聽歌回顧 →</a></p>
+
+  <p class="rc-note">示意頁：10 張作品的發行日、封面是真實資料，風格標籤取自 Last.fm；推薦語和感想是範例文字，正式版會換成你自己寫的。</p>
 </div>
 
 <script>
 (function () {
   var ITEMS = {{ site.data.records | jsonify }};
   var FMT = { AL: '專輯', EP: 'EP', SG: '單曲' };
-  var SORTS = { date: '依發行日', plays: '我最常聽' };
-  var state = { q: '', yr: '全部', fmt: '全部', sort: 'date' };
+  var state = { q: '', yr: '全部', tag: '全部' };
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function (s) { return document.querySelector(s); };
 
-  ITEMS.forEach(function (it) { it.yr = it.date.slice(0, 4); });
-  ITEMS.sort(function (a, b) { return b.date.localeCompare(a.date); });
+  ITEMS.forEach(function (it) { it.yr = it.date.slice(0, 4); it.tags = it.tags || []; });
+  // 最新推薦在前；同一天加入的，依發行日新到舊
+  ITEMS.sort(function (a, b) { return (b.added || '').localeCompare(a.added || '') || b.date.localeCompare(a.date); });
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   // 搜尋正規化：全形半形、大小寫一致，片假名轉平假名，去掉空白與標點
   function norm(s) { return s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 96); }).replace(/[\s'’.,!?・]/g, ''); }
   function dot(d) { return d.replace(/-/g, '.'); }
-  function num(n) { return n.toLocaleString('en-US'); }
   function spUrl(it) { return it.spotify ? 'https://open.spotify.com/album/' + it.spotify : 'https://open.spotify.com/search/' + encodeURIComponent(it.artist + ' ' + it.title); }
   function apUrl(it) { return 'https://music.apple.com/tw/search?term=' + encodeURIComponent(it.artist + ' ' + it.title); }
   function img(src, lazy) { return '<img src="' + esc(src) + '" alt=""' + (lazy ? ' loading="lazy"' : '') + ' decoding="async">'; }
+  function uniq(arr) { var o = []; arr.forEach(function (x) { if (o.indexOf(x) < 0) o.push(x); }); return o; }
 
   function chips(el, opts, key, label) {
     el.innerHTML = opts.map(function (o) {
-      return '<button class="rc-chip" type="button" data-v="' + esc(o) + '" aria-pressed="' + (state[key] === o) + '">' + esc(label ? label[o] || o : o) + '</button>';
+      return '<button class="rc-chip" type="button" data-v="' + esc(o) + '" aria-pressed="' + (state[key] === o) + '">' + esc(label && label[o] || o) + '</button>';
     }).join('');
     el.onclick = function (e) {
       var b = e.target.closest('.rc-chip'); if (!b) return;
@@ -159,43 +165,34 @@ description: 想留下來的日本獨立樂團作品，一張一張收好
   function visible() {
     var q = norm(state.q);
     return ITEMS.filter(function (it) {
-      return (state.yr === '全部' || it.yr === state.yr) && (state.fmt === '全部' || it.fmt === state.fmt) && (!q || norm(it.artist + it.title).indexOf(q) > -1);
+      return (state.yr === '全部' || it.yr === state.yr) && (state.tag === '全部' || it.tags.indexOf(state.tag) > -1) &&
+        (!q || norm(it.artist + it.title).indexOf(q) > -1);
     });
   }
 
-  function card(it, rank) {
+  function card(it) {
     return '<button class="rc-card" type="button" data-id="' + esc(it.slug) + '" aria-label="' + esc(it.artist + '《' + it.title + '》') + '">' +
       '<div class="rc-cv">' + img(it.cover, true) + '<span class="rc-badge">' + FMT[it.fmt] + '</span>' +
-      (it.review ? '<span class="rc-mark">感想</span>' : '') + (rank ? '<span class="rc-rank">' + rank + '</span>' : '') + '</div>' +
+      (it.review ? '<span class="rc-mark">感想</span>' : '') + '</div>' +
       '<div class="rc-ar">' + esc(it.artist) + '</div><div class="rc-ti">' + esc(it.title) + '</div>' +
-      '<div class="rc-dt">' + dot(it.date) + (it.plays ? ' · 聽過 <b>' + num(it.plays) + '</b> 次' : '') + '</div></button>';
+      (it.pitch ? '<div class="rc-pitch">' + esc(it.pitch) + '</div>' : '') +
+      '<div class="rc-dt">' + dot(it.date) + '</div></button>';
   }
 
   function render() {
-    var v = visible(), html;
-    if (!v.length) html = '<p class="rc-empty">找不到符合的作品，換個關鍵字或篩選條件試試。</p>';
-    else if (state.sort === 'plays') {
-      v = v.slice().sort(function (a, b) { return b.plays - a.plays || b.date.localeCompare(a.date); });
-      html = '<div class="rc-yr"><h2>我最常聽</h2><span>依 Last.fm 播放次數</span></div><div class="rc-grid">' +
-        v.map(function (it, i) { return card(it, it.plays ? i + 1 : 0); }).join('') + '</div>';
-    } else {
-      var yrs = [];
-      v.forEach(function (x) { if (yrs.indexOf(x.yr) < 0) yrs.push(x.yr); });
-      html = yrs.map(function (y) {
-        var g = v.filter(function (x) { return x.yr === y; });
-        return '<section><div class="rc-yr"><h2>' + y + '</h2><span>' + g.length + ' 張</span></div><div class="rc-grid">' + g.map(function (it) { return card(it); }).join('') + '</div></section>';
-      }).join('');
-    }
-    $('#rcList').innerHTML = html;
+    var v = visible();
+    var filtered = state.q || state.yr !== '全部' || state.tag !== '全部';
+    $('#rcList').innerHTML = v.length
+      ? '<div class="rc-head"><h2>' + (filtered ? '篩選結果' : '最新推薦') + '</h2><span>' + v.length + ' 張</span></div><div class="rc-grid">' + v.map(card).join('') + '</div>'
+      : '<p class="rc-empty">找不到符合的作品，換個關鍵字或篩選條件試試。</p>';
   }
 
   function stats() {
-    var total = ITEMS.reduce(function (s, x) { return s + (x.plays || 0); }, 0);
-    $('#rcStats').innerHTML = [[ITEMS.length, '收錄'], [ITEMS.filter(function (x) { return x.review; }).length, '篇感想'], [num(total), '次播放']]
+    $('#rcStats').innerHTML = [[ITEMS.length, '張推薦'], [uniq(ITEMS.map(function (x) { return x.artist; })).length, '組樂團'], [ITEMS.filter(function (x) { return x.review; }).length, '篇感想']]
       .map(function (s) { return '<div class="rc-stat"><strong>' + s[0] + '</strong><span>' + s[1] + '</span></div>'; }).join('');
   }
 
-  // ---- 感想面板 ----
+  // ---- 推薦面板 ----
   var open = null, pushed = false;
 
   function openSheet(it, src) {
@@ -206,17 +203,21 @@ description: 想留下來的日本獨立樂團作品，一張一張收好
     var others = ITEMS.filter(function (x) { return x.artist === it.artist && x !== it; });
     var rv = it.review
       ? '<div class="rc-rv">' + it.review.split(/\n+/).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>'
-      : '<div class="rc-rv"><small>還沒有寫感想。</small></div>';
-    var listen = it.plays
-      ? '<div class="rc-listen"><div><strong>' + num(it.plays) + ' 次</strong>我聽過</div><div><strong>' + dot(it.first) + '</strong>第一次聽</div></div>'
-      : '<div class="rc-listen none">Last.fm 上還沒有這張的聽歌紀錄。</div>';
+      : (it.pitch ? '' : '<div class="rc-rv"><small>還沒有寫推薦。</small></div>');
+    var start = it.start && it.start.id
+      ? '<div class="rc-start"><p>推薦先聽：<b>' + esc(it.start.name) + '</b></p><iframe src="https://open.spotify.com/embed/track/' + encodeURIComponent(it.start.id) +
+        '?theme=0" title="' + esc(it.start.name) + '" allow="encrypted-media; clipboard-write; fullscreen; picture-in-picture" loading="lazy"></iframe></div>'
+      : '';
     sh.innerHTML = '<div class="rc-sbar"><button class="rc-x" type="button" aria-label="關閉">✕</button></div>' +
       '<div class="rc-hero-cv"><div class="rc-cv">' + img(it.cover_l || it.cover) + '</div></div>' +
       '<div class="rc-ar">' + esc(it.artist) + '</div><h3>' + esc(it.title) + '</h3>' +
-      '<div class="rc-meta"><span>' + FMT[it.fmt] + '</span><span>' + dot(it.date) + ' 發行</span></div>' + listen + rv +
-      '<div class="rc-links"><a class="rc-btn sp" href="' + spUrl(it) + '" target="_blank" rel="noopener">在 Spotify 聽</a>' +
-      '<a class="rc-btn" href="' + apUrl(it) + '" target="_blank" rel="noopener">在 Apple Music 找</a></div>' +
-      (others.length ? '<div class="rc-more"><h4>同一組樂團的其他作品</h4><div class="rc-mini">' + others.map(function (o) {
+      '<div class="rc-meta"><span>' + FMT[it.fmt] + '</span><span>' + dot(it.date) + ' 發行</span>' +
+      it.tags.map(function (t) { return '<span class="rc-tag">' + esc(t) + '</span>'; }).join('') + '</div>' +
+      (it.pitch ? '<p class="rc-pitch">' + esc(it.pitch) + '</p>' : '') + start + rv +
+      '<div class="rc-links"><a class="rc-btn sp" href="' + spUrl(it) + '" target="_blank" rel="noopener">在 Spotify 聽整張</a>' +
+      '<a class="rc-btn" href="' + apUrl(it) + '" target="_blank" rel="noopener">在 Apple Music 找</a>' +
+      (it.post ? '<a class="rc-btn" href="' + esc(it.post) + '">完整文章 →</a>' : '') + '</div>' +
+      (others.length ? '<div class="rc-more"><h4>同一組樂團的其他推薦</h4><div class="rc-mini">' + others.map(function (o) {
         return '<button class="rc-card" type="button" data-id="' + esc(o.slug) + '"><div class="rc-cv">' + img(o.cover, true) + '</div><div class="rc-ti">' + esc(o.title) + '</div><div class="rc-dt">' + o.yr + '</div></button>';
       }).join('') + '</div></div>' : '');
     document.body.appendChild(scrim); document.body.appendChild(sh);
@@ -295,11 +296,13 @@ description: 想留下來的日本獨立樂團作品，一張一張收好
     else if (open) { pushed = false; closeSheet(); }
   }
 
-  var years = ['全部']; ITEMS.forEach(function (x) { if (years.indexOf(x.yr) < 0) years.push(x.yr); });
-  var fmts = ['全部']; ['AL', 'EP', 'SG'].forEach(function (f) { if (ITEMS.some(function (x) { return x.fmt === f; })) fmts.push(f); });
-  chips($('#rcSort'), ['date', 'plays'], 'sort', SORTS);
-  chips($('#rcYears'), years, 'yr', { '全部': '全部年份' });
-  chips($('#rcFmts'), fmts, 'fmt', Object.assign({ '全部': '全部類型' }, FMT));
+  // 風格標籤依出現次數排序，最常見的放前面
+  var tagCount = {};
+  ITEMS.forEach(function (x) { x.tags.forEach(function (t) { tagCount[t] = (tagCount[t] || 0) + 1; }); });
+  var tags = Object.keys(tagCount).sort(function (a, b) { return tagCount[b] - tagCount[a] || a.localeCompare(b); });
+  var years = uniq(ITEMS.map(function (x) { return x.yr; })).sort().reverse();
+  chips($('#rcTags'), ['全部'].concat(tags), 'tag', { '全部': '全部風格' });
+  chips($('#rcYears'), ['全部'].concat(years), 'yr', { '全部': '全部年份' });
   stats(); render();
 
   $('#rcQ').addEventListener('input', function (e) { state.q = e.target.value; render(); });
