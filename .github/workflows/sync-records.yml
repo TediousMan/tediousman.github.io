@@ -1,10 +1,8 @@
 name: Sync records from Google Sheets
 
-# 每 30 分鐘讀一次唱片簿試算表；有變動才 commit，並另外觸發部署
-# （用 GITHUB_TOKEN push 的 commit 不會自動觸發部署，所以要手動派工）
+# 只在手動按「Run workflow」時讀唱片簿試算表（使用者 2026-12-01 選擇不排程）
+# 有變動才 commit，並另外觸發部署（用 GITHUB_TOKEN push 的 commit 不會自動觸發部署）
 on:
-  schedule:
-    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:

@@ -24,7 +24,8 @@ COLS = {'公開': 'pub', '加入日期': 'added', 'Spotify 專輯連結': 'album
 REQUIRED = ('公開', '歌手', '作品名')
 FMT = {'專輯': 'AL', 'al': 'AL', 'ep': 'EP', '單曲': 'SG', 'sg': 'SG', 'single': 'SG'}
 YES = {'是', 'yes', 'y', 'true', 'v', '✓', '✔', '1'}
-TODAY = (datetime.now(timezone.utc) + timedelta(hours=8)).strftime('%Y-%m-%d')
+# 「加入日期」留空時用今天；時區跟使用者電腦一致（git commit 顯示 +0200）
+TODAY = (datetime.now(timezone.utc) + timedelta(hours=2)).strftime('%Y-%m-%d')
 
 warnings = []
 def warn(row, msg): warnings.append(f'第 {row} 列：{msg}')
