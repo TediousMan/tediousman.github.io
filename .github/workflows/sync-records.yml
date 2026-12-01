@@ -1,0 +1,49 @@
+name: Sync records from Google Sheets
+
+# 每 30 分鐘讀一次唱片簿試算表；有變動才 commit，並另外觸發部署
+# （用 GITHUB_TOKEN push 的 commit 不會自動觸發部署，所以要手動派工）
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: sync-records
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Read sheet and update records.json
+        env:
+          PYTHONUTF8: "1"
+        run: python tools/records-sync/sync_records.py
+
+      - name: Commit and deploy if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- _data/records.json; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/records.json
+          git commit -m "Sync records from Google Sheets (auto)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run jekyll.yml --ref main

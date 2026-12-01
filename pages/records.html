@@ -49,6 +49,8 @@ description: 想推薦給你的日本獨立樂團作品，一張一張收好
   .rc-card{ display:block; width:100%; text-align:left; background:none; border:0; padding:0; color:inherit; font:inherit; cursor:pointer; border-radius:6px; }
   .rc-cv{ position:relative; aspect-ratio:1; border-radius:4px; overflow:hidden; background:#262626; box-shadow:0 8px 18px -10px rgba(0,0,0,.7); }
   .rc-cv img{ display:block; width:100%; height:100%; object-fit:cover; }
+  .rc-ph{ display:flex; width:100%; height:100%; align-items:center; justify-content:center; font-size:2.4rem;
+    color:rgba(124,147,176,.45); background:linear-gradient(135deg,#2a2f36,#1e2126); }
   .rc-card .rc-cv{ transition:transform .22s ease, box-shadow .22s ease; }
   .rc-card:hover .rc-cv{ transform:translateY(-4px); box-shadow:0 14px 24px -12px rgba(0,0,0,.8); }
   .rc-badge{ position:absolute; top:7px; left:7px; background:rgba(16,23,31,.82); color:var(--rc-accent2); font-size:.7rem; font-weight:600;
@@ -139,7 +141,7 @@ description: 想推薦給你的日本獨立樂團作品，一張一張收好
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function (s) { return document.querySelector(s); };
 
-  ITEMS.forEach(function (it) { it.yr = it.date.slice(0, 4); it.tags = it.tags || []; });
+  ITEMS.forEach(function (it) { it.date = it.date || ''; it.yr = it.date.slice(0, 4); it.tags = it.tags || []; });
   // 最新推薦在前；同一天加入的，依發行日新到舊
   ITEMS.sort(function (a, b) { return (b.added || '').localeCompare(a.added || '') || b.date.localeCompare(a.date); });
 
@@ -149,7 +151,10 @@ description: 想推薦給你的日本獨立樂團作品，一張一張收好
   function dot(d) { return d.replace(/-/g, '.'); }
   function spUrl(it) { return it.spotify ? 'https://open.spotify.com/album/' + it.spotify : 'https://open.spotify.com/search/' + encodeURIComponent(it.artist + ' ' + it.title); }
   function apUrl(it) { return 'https://music.apple.com/tw/search?term=' + encodeURIComponent(it.artist + ' ' + it.title); }
-  function img(src, lazy) { return '<img src="' + esc(src) + '" alt=""' + (lazy ? ' loading="lazy"' : '') + ' decoding="async">'; }
+  function img(src, lazy) {
+    if (!src) return '<span class="rc-ph" aria-hidden="true">♪</span>';  // 沒有封面時的佔位圖
+    return '<img src="' + esc(src) + '" alt=""' + (lazy ? ' loading="lazy"' : '') + ' decoding="async">';
+  }
   function uniq(arr) { var o = []; arr.forEach(function (x) { if (o.indexOf(x) < 0) o.push(x); }); return o; }
 
   function chips(el, opts, key, label) {
@@ -176,7 +181,7 @@ description: 想推薦給你的日本獨立樂團作品，一張一張收好
       (it.review ? '<span class="rc-mark">感想</span>' : '') + '</div>' +
       '<div class="rc-ar">' + esc(it.artist) + '</div><div class="rc-ti">' + esc(it.title) + '</div>' +
       (it.pitch ? '<div class="rc-pitch">' + esc(it.pitch) + '</div>' : '') +
-      '<div class="rc-dt">' + dot(it.date) + '</div></button>';
+      (it.date ? '<div class="rc-dt">' + dot(it.date) + '</div>' : '') + '</button>';
   }
 
   function render() {
@@ -211,14 +216,14 @@ description: 想推薦給你的日本獨立樂團作品，一張一張收好
     sh.innerHTML = '<div class="rc-sbar"><button class="rc-x" type="button" aria-label="關閉">✕</button></div>' +
       '<div class="rc-hero-cv"><div class="rc-cv">' + img(it.cover_l || it.cover) + '</div></div>' +
       '<div class="rc-ar">' + esc(it.artist) + '</div><h3>' + esc(it.title) + '</h3>' +
-      '<div class="rc-meta"><span>' + FMT[it.fmt] + '</span><span>' + dot(it.date) + ' 發行</span>' +
+      '<div class="rc-meta"><span>' + (FMT[it.fmt] || '') + '</span>' + (it.date ? '<span>' + dot(it.date) + ' 發行</span>' : '') +
       it.tags.map(function (t) { return '<span class="rc-tag">' + esc(t) + '</span>'; }).join('') + '</div>' +
       (it.pitch ? '<p class="rc-pitch">' + esc(it.pitch) + '</p>' : '') + start + rv +
       '<div class="rc-links"><a class="rc-btn sp" href="' + spUrl(it) + '" target="_blank" rel="noopener">在 Spotify 聽整張</a>' +
       '<a class="rc-btn" href="' + apUrl(it) + '" target="_blank" rel="noopener">在 Apple Music 找</a>' +
       (it.post ? '<a class="rc-btn" href="' + esc(it.post) + '">完整文章 →</a>' : '') + '</div>' +
       (others.length ? '<div class="rc-more"><h4>同一組樂團的其他推薦</h4><div class="rc-mini">' + others.map(function (o) {
-        return '<button class="rc-card" type="button" data-id="' + esc(o.slug) + '"><div class="rc-cv">' + img(o.cover, true) + '</div><div class="rc-ti">' + esc(o.title) + '</div><div class="rc-dt">' + o.yr + '</div></button>';
+        return '<button class="rc-card" type="button" data-id="' + esc(o.slug) + '"><div class="rc-cv">' + img(o.cover, true) + '</div><div class="rc-ti">' + esc(o.title) + '</div>' + (o.yr ? '<div class="rc-dt">' + o.yr + '</div>' : '') + '</button>';
       }).join('') + '</div></div>' : '');
     document.body.appendChild(scrim); document.body.appendChild(sh);
     document.body.style.overflow = 'hidden';
@@ -239,6 +244,7 @@ description: 想推薦給你的日本獨立樂團作品，一張一張收好
 
   function fly(from, to, ms) {
     if (!from || !to) return;
+    if (!from.querySelector('img')) return;  // 佔位圖不做飛行動畫
     var a = from.getBoundingClientRect();
     if (a.bottom < 0 || a.top > innerHeight) return;
     to.style.visibility = 'hidden';
@@ -265,7 +271,7 @@ description: 想推薦給你的日本獨立樂團作品，一張一張收好
     var o = open; open = null;
     document.body.style.overflow = '';
     if (instant) { o.scrim.remove(); o.sh.remove(); return; }
-    if (o.src && o.src.isConnected && !reduce) {
+    if (o.src && o.src.isConnected && !reduce && o.src.querySelector('.rc-cv img')) {
       var hero = o.sh.querySelector('.rc-hero-cv .rc-cv'), a = hero.getBoundingClientRect(), b = o.src.querySelector('.rc-cv').getBoundingClientRect();
       var f = document.createElement('div'); f.className = 'rc-fly'; f.innerHTML = o.src.querySelector('.rc-cv img').outerHTML;
       Object.assign(f.style, { left: b.left + 'px', top: b.top + 'px', width: b.width + 'px', height: b.height + 'px' });
@@ -300,7 +306,7 @@ description: 想推薦給你的日本獨立樂團作品，一張一張收好
   var tagCount = {};
   ITEMS.forEach(function (x) { x.tags.forEach(function (t) { tagCount[t] = (tagCount[t] || 0) + 1; }); });
   var tags = Object.keys(tagCount).sort(function (a, b) { return tagCount[b] - tagCount[a] || a.localeCompare(b); });
-  var years = uniq(ITEMS.map(function (x) { return x.yr; })).sort().reverse();
+  var years = uniq(ITEMS.map(function (x) { return x.yr; }).filter(Boolean)).sort().reverse();
   chips($('#rcTags'), ['全部'].concat(tags), 'tag', { '全部': '全部風格' });
   chips($('#rcYears'), ['全部'].concat(years), 'yr', { '全部': '全部年份' });
   stats(); render();
