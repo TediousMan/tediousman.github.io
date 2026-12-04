@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-04",
  "year_label": "2026",
  "all": {
-  "total": 228450,
-  "total_fmt": "228,450",
-  "uniq_art": 7522,
-  "uniq_art_fmt": "7,522",
-  "uniq_trk": 31985,
-  "uniq_trk_fmt": "31,985",
+  "total": 229086,
+  "total_fmt": "229,086",
+  "uniq_art": 7536,
+  "uniq_art_fmt": "7,536",
+  "uniq_trk": 32047,
+  "uniq_trk_fmt": "32,047",
   "start": "2018-03-06",
-  "end": "2026-11-30",
+  "end": "2026-12-04",
   "top_art": [
    {
     "artist": "chilldspot",
@@ -267,9 +267,9 @@
    },
    {
     "year": "2026",
-    "plays": 45363,
-    "plays_fmt": "45,363",
-    "pct": 84
+    "plays": 45999,
+    "plays_fmt": "45,999",
+    "pct": 85
    }
   ],
   "new_art_by_year": [
@@ -323,66 +323,66 @@
    },
    {
     "year": "2026",
-    "count": 1153,
-    "count_fmt": "1,153",
+    "count": 1167,
+    "count_fmt": "1,167",
     "pct": 48
    }
   ]
  },
  "year": {
-  "total": 45363,
-  "total_fmt": "45,363",
-  "uniq_art": 3046,
-  "uniq_art_fmt": "3,046",
-  "uniq_trk": 9224,
-  "uniq_trk_fmt": "9,224",
+  "total": 45999,
+  "total_fmt": "45,999",
+  "uniq_art": 3062,
+  "uniq_art_fmt": "3,062",
+  "uniq_trk": 9289,
+  "uniq_trk_fmt": "9,289",
   "top_art": [
    {
     "artist": "Ramblamp",
-    "plays": 296,
-    "plays_fmt": "296",
+    "plays": 297,
+    "plays_fmt": "297",
     "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf",
     "pct": 100
    },
    {
     "artist": "Kienai",
-    "plays": 289,
-    "plays_fmt": "289",
+    "plays": 290,
+    "plays_fmt": "290",
     "img": "https://i.scdn.co/image/ab6761610000e5ebbf3b5b448f160ddf3cde6481",
     "pct": 98
    },
    {
     "artist": "BUDOU JUICE",
-    "plays": 269,
-    "plays_fmt": "269",
+    "plays": 273,
+    "plays_fmt": "273",
     "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f",
-    "pct": 91
+    "pct": 92
    },
    {
     "artist": "bedgravity",
-    "plays": 252,
-    "plays_fmt": "252",
+    "plays": 254,
+    "plays_fmt": "254",
     "img": "https://i.scdn.co/image/ab67616d0000b273d29467756d06ae5882d98238",
-    "pct": 85
+    "pct": 86
    },
    {
     "artist": "the Wulongs",
-    "plays": 252,
-    "plays_fmt": "252",
+    "plays": 254,
+    "plays_fmt": "254",
     "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc",
-    "pct": 85
+    "pct": 86
    },
    {
     "artist": "Home",
-    "plays": 245,
-    "plays_fmt": "245",
+    "plays": 248,
+    "plays_fmt": "248",
     "img": "https://i.scdn.co/image/ab6761610000e5ebcd501c1ff854e55bc7fbdf3d",
-    "pct": 83
+    "pct": 84
    },
    {
     "artist": "uyuu",
-    "plays": 236,
-    "plays_fmt": "236",
+    "plays": 239,
+    "plays_fmt": "239",
     "img": "https://i.scdn.co/image/ab67616d0000b27381582c0fb8f5908a6aee7f3e",
     "pct": 80
    },
@@ -391,20 +391,20 @@
     "plays": 233,
     "plays_fmt": "233",
     "img": "https://i.scdn.co/image/ab6761610000e5ebd2f7c1ef036fa7aa58320f44",
-    "pct": 79
+    "pct": 78
    },
    {
     "artist": "wanbed",
-    "plays": 206,
-    "plays_fmt": "206",
+    "plays": 211,
+    "plays_fmt": "211",
     "img": "https://i.scdn.co/image/ab6761610000e5eb015e59262813fcf812ddf659",
-    "pct": 70
+    "pct": 71
    },
    {
-    "artist": "Muque",
-    "plays": 194,
-    "plays_fmt": "194",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb5935d8ce7e18e228d8f4733f",
+    "artist": "リハビリたち",
+    "plays": 196,
+    "plays_fmt": "196",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
     "pct": 66
    }
   ],
@@ -412,22 +412,22 @@
    {
     "album": "sparkleII",
     "artist": "Kienai",
-    "plays": 286,
-    "plays_fmt": "286",
+    "plays": 287,
+    "plays_fmt": "287",
     "img": "https://lastfm.freetls.fastly.net/i/u/300x300/1c6a42ba2640cb0ed267d0c9d6a5f106.jpg"
    },
    {
     "album": "Unmet Needs",
     "artist": "bedgravity",
-    "plays": 252,
-    "plays_fmt": "252",
+    "plays": 254,
+    "plays_fmt": "254",
     "img": "https://lastfm.freetls.fastly.net/i/u/300x300/d49e1932df6d076c99051c1c7fe957a4.jpg"
    },
    {
     "album": "HOME COLLECTION",
     "artist": "Home",
-    "plays": 238,
-    "plays_fmt": "238",
+    "plays": 240,
+    "plays_fmt": "240",
     "img": "https://lastfm.freetls.fastly.net/i/u/300x300/fba348d61a84ffd1694bac70d1a897a4.jpg"
    },
    {
@@ -440,36 +440,36 @@
    {
     "album": "BUDOU JUICE",
     "artist": "BUDOU JUICE",
-    "plays": 201,
-    "plays_fmt": "201",
+    "plays": 205,
+    "plays_fmt": "205",
     "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
    },
    {
     "album": "Nichijogamatakodamasuru",
     "artist": "Ramblamp",
-    "plays": 198,
-    "plays_fmt": "198",
+    "plays": 199,
+    "plays_fmt": "199",
     "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf"
    },
    {
     "album": "bipolar",
     "artist": "Nankyokuten",
-    "plays": 192,
-    "plays_fmt": "192",
+    "plays": 193,
+    "plays_fmt": "193",
     "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e1329057e61539992783778432e3056a.jpg"
    },
    {
     "album": "135",
     "artist": "wanbed",
-    "plays": 184,
-    "plays_fmt": "184",
+    "plays": 188,
+    "plays_fmt": "188",
     "img": "https://lastfm.freetls.fastly.net/i/u/300x300/8f67506eb69e1457aed72a3f1273f862.jpg"
    },
    {
     "album": "日々、折り返すごとに",
     "artist": "爛漫天国",
-    "plays": 184,
-    "plays_fmt": "184",
+    "plays": 185,
+    "plays_fmt": "185",
     "img": "https://i.scdn.co/image/ab6761610000e5eb59ee187da2de942d5f50e0e0"
    },
    {
@@ -502,14 +502,14 @@
    {
     "track": "Anemone",
     "artist": "REVEMERE",
-    "plays": 83,
-    "plays_fmt": "83"
+    "plays": 85,
+    "plays_fmt": "85"
    },
    {
     "track": "Hibernating Summer",
     "artist": "Youth Illustrated",
-    "plays": 82,
-    "plays_fmt": "82"
+    "plays": 83,
+    "plays_fmt": "83"
    },
    {
     "track": "浴槽",
@@ -532,14 +532,14 @@
    {
     "track": "way back",
     "artist": "Kienai",
-    "plays": 66,
-    "plays_fmt": "66"
+    "plays": 67,
+    "plays_fmt": "67"
    },
    {
-    "track": "Panzamast",
-    "artist": "Tattletale",
-    "plays": 63,
-    "plays_fmt": "63"
+    "track": "banka",
+    "artist": "Quw",
+    "plays": 64,
+    "plays_fmt": "64"
    }
   ],
   "by_month": [
@@ -605,211 +605,199 @@
    },
    {
     "month": "11",
-    "plays": 4147,
-    "plays_fmt": "4,147",
-    "pct": 76
+    "plays": 4188,
+    "plays_fmt": "4,188",
+    "pct": 77
+   },
+   {
+    "month": "12",
+    "plays": 595,
+    "plays_fmt": "595",
+    "pct": 11
    }
   ]
  },
  "week": {
-  "total": 1265,
-  "total_fmt": "1,265",
-  "uniq_art": 578,
-  "uniq_art_fmt": "578",
-  "uniq_trk": 832,
-  "uniq_trk_fmt": "832",
-  "start": "11/24",
-  "end": "11/30",
+  "total": 1203,
+  "total_fmt": "1,203",
+  "uniq_art": 592,
+  "uniq_art_fmt": "592",
+  "uniq_trk": 887,
+  "uniq_trk_fmt": "887",
+  "start": "11/28",
+  "end": "12/4",
   "top_art": [
    {
-    "artist": "NANKYOKU DIVE",
-    "plays": 14,
-    "plays_fmt": "14",
-    "img": null,
+    "artist": "もしもしカメよ",
+    "plays": 10,
+    "plays_fmt": "10",
+    "img": "https://i.scdn.co/image/ab67616d0000b273924065caf9de403f104d9bb2",
     "pct": 100
    },
    {
-    "artist": "the Wulongs",
-    "plays": 13,
-    "plays_fmt": "13",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc",
-    "pct": 93
+    "artist": "Acle",
+    "plays": 9,
+    "plays_fmt": "9",
+    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
+    "pct": 90
    },
    {
-    "artist": "リハビリたち",
-    "plays": 11,
-    "plays_fmt": "11",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
-    "pct": 79
+    "artist": "Appi",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb81c4c98ebe33b4d67a2497e3",
+    "pct": 80
+   },
+   {
+    "artist": "Bone Us",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebd41eef9e5ce022087a8356da",
+    "pct": 80
+   },
+   {
+    "artist": "miida",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab67616d0000b273a10aefa900ad4a60773bd28e",
+    "pct": 80
+   },
+   {
+    "artist": "morensoji",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": null,
+    "pct": 80
+   },
+   {
+    "artist": "the Wulongs",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc",
+    "pct": 80
    },
    {
     "artist": "AoOo",
-    "plays": 10,
-    "plays_fmt": "10",
+    "plays": 7,
+    "plays_fmt": "7",
     "img": "https://i.scdn.co/image/ab6761610000e5eb6b83976886f493f6789bb911",
-    "pct": 71
+    "pct": 70
    },
    {
     "artist": "Lucky Kilimanjaro",
-    "plays": 9,
-    "plays_fmt": "9",
+    "plays": 7,
+    "plays_fmt": "7",
     "img": "https://i.scdn.co/image/ab6761610000e5eb0b7ec5785bf94846dcabf3cb",
-    "pct": 64
+    "pct": 70
    },
    {
-    "artist": "Sala",
-    "plays": 9,
-    "plays_fmt": "9",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb44ed1c527d916765a6b0331a",
-    "pct": 64
-   },
-   {
-    "artist": "Suiheisen",
-    "plays": 9,
-    "plays_fmt": "9",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb75d19d9213b57b0ea8bcf8fe",
-    "pct": 64
-   },
-   {
-    "artist": "Acle",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
-    "pct": 57
-   },
-   {
-    "artist": "Tatsuya Kitani",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb47d98389d5bd1c196a287938",
-    "pct": 57
-   },
-   {
-    "artist": "Tide",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebda0a81b8b1846457a3af4bf3",
-    "pct": 57
+    "artist": "REVEMERE",
+    "plays": 7,
+    "plays_fmt": "7",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebd4c049e4beda284383f584f3",
+    "pct": 70
    }
   ],
   "top_alb": [
    {
-    "album": "COMPASS",
-    "artist": "NANKYOKU DIVE",
-    "plays": 14,
-    "plays_fmt": "14",
+    "album": "Town in Mind",
+    "artist": "Acle",
+    "plays": 9,
+    "plays_fmt": "9",
+    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7ce9707bcbff63303d56c4348ae4d809.jpg"
+   },
+   {
+    "album": "Beam",
+    "artist": "Bone Us",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebd41eef9e5ce022087a8356da"
+   },
+   {
+    "album": "Red comb",
+    "artist": "Appi",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f67742a0ddd91a92fd3d813251c82786.jpg"
+   },
+   {
+    "album": "high time",
+    "artist": "morensoji",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0e6860c5fb8f0d5ccb1e429ddec7479c.jpg"
+   },
+   {
+    "album": "Find me",
+    "artist": "TOTOJI",
+    "plays": 7,
+    "plays_fmt": "7",
     "img": null
-   },
-   {
-    "album": "自殺衝動の天使",
-    "artist": "リハビリたち",
-    "plays": 11,
-    "plays_fmt": "11",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a"
-   },
-   {
-    "album": "Rooom",
-    "artist": "AoOo",
-    "plays": 10,
-    "plays_fmt": "10",
-    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/da74e0f56cc6364849b7ac888d3492d5.jpg"
    },
    {
     "album": "ONDO",
     "artist": "Lucky Kilimanjaro",
-    "plays": 9,
-    "plays_fmt": "9",
+    "plays": 7,
+    "plays_fmt": "7",
     "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/088252962291071fd0d14ba7a523d6f8.jpg"
    },
    {
-    "album": "Low Tide",
-    "artist": "Sala",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2f5fb130e479f0d944e19d297426922d.jpg"
-   },
-   {
-    "album": "友達がいました",
-    "artist": "Trooper Salute",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f41863c4c9146f2e2158cda8db761dbf.jpg"
-   },
-   {
-    "album": "希望の匂い (Reprise)",
-    "artist": "Suiheisen",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb75d19d9213b57b0ea8bcf8fe"
-   },
-   {
-    "album": "DOPA",
-    "artist": "Akasick",
+    "album": "Sunny",
+    "artist": "もしもしカメよ",
     "plays": 7,
     "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebeabebf63461efce2a3530004"
+    "img": "https://i.scdn.co/image/ab67616d0000b273924065caf9de403f104d9bb2"
    },
    {
-    "album": "EMBERS",
-    "artist": "kobore",
+    "album": "kudaru",
+    "artist": "hiragi no",
     "plays": 7,
     "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebd069894bd124f8ffb27e9c24"
+    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ddff0fec8b5fe8577b9e4c0e9b39b74c.jpg"
    },
    {
-    "album": "Landscapes Entwined",
-    "artist": "ue",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f2b935a3f4b57eaa918ebd81e5490650.jpg"
+    "album": "135",
+    "artist": "wanbed",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8f67506eb69e1457aed72a3f1273f862.jpg"
+   },
+   {
+    "album": "Chewing!!",
+    "artist": "GAMIGAMI",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f5af684ebecb635542b4f27f2221c0a2.jpg"
    }
   ],
   "top_trk": [
    {
-    "track": "Kaiju and Boy",
-    "artist": "NANKYOKU DIVE",
+    "track": "Knife",
+    "artist": "wanbed",
     "plays": 5,
     "plays_fmt": "5"
    },
    {
-    "track": "Patagonia",
-    "artist": "COME FROM TINY",
+    "track": "Russ",
+    "artist": "Bone Us",
     "plays": 5,
     "plays_fmt": "5"
    },
    {
-    "track": "matomo ni yarareruna",
-    "artist": "NANKYOKU DIVE",
+    "track": "食生活",
+    "artist": "年齢バンド",
     "plays": 5,
     "plays_fmt": "5"
    },
    {
-    "track": "800",
-    "artist": "the Wulongs",
+    "track": "Game of world (apparently)",
+    "artist": "Appi",
     "plays": 4,
     "plays_fmt": "4"
    },
    {
-    "track": "Jirai to Jikai",
-    "artist": "Head Hunt",
-    "plays": 4,
-    "plays_fmt": "4"
-   },
-   {
-    "track": "Molecule",
-    "artist": "TSUMETAI NONNON",
-    "plays": 4,
-    "plays_fmt": "4"
-   },
-   {
-    "track": "NANKYOKU DIVE Theme",
-    "artist": "NANKYOKU DIVE",
-    "plays": 4,
-    "plays_fmt": "4"
-   },
-   {
-    "track": "Pupa",
-    "artist": "Acle",
+    "track": "OurLastWords",
+    "artist": "Minami Satsuki Band Set",
     "plays": 4,
     "plays_fmt": "4"
    },
@@ -820,54 +808,72 @@
     "plays_fmt": "4"
    },
    {
-    "track": "Sedan",
-    "artist": "Vuw",
+    "track": "Stratocaster",
+    "artist": "CASANOVA FISH",
+    "plays": 4,
+    "plays_fmt": "4"
+   },
+   {
+    "track": "Thursday's dinner is curry",
+    "artist": "dogco.",
+    "plays": 4,
+    "plays_fmt": "4"
+   },
+   {
+    "track": "We've Got Nothing",
+    "artist": "Mama Rag",
+    "plays": 4,
+    "plays_fmt": "4"
+   },
+   {
+    "track": "Zanei (feat. Tei Hinoto)",
+    "artist": "hanare",
     "plays": 4,
     "plays_fmt": "4"
    }
   ],
   "by_day": [
    {
-    "day": "11/24",
-    "plays": 98,
-    "plays_fmt": "98",
-    "pct": 30
-   },
-   {
-    "day": "11/25",
-    "plays": 171,
-    "plays_fmt": "171",
-    "pct": 52
-   },
-   {
-    "day": "11/26",
-    "plays": 237,
-    "plays_fmt": "237",
-    "pct": 73
-   },
-   {
-    "day": "11/27",
-    "plays": 192,
-    "plays_fmt": "192",
-    "pct": 59
-   },
-   {
     "day": "11/28",
     "plays": 96,
     "plays_fmt": "96",
-    "pct": 29
+    "pct": 28
    },
    {
     "day": "11/29",
     "plays": 145,
     "plays_fmt": "145",
-    "pct": 44
+    "pct": 43
    },
    {
     "day": "11/30",
-    "plays": 326,
-    "plays_fmt": "326",
+    "plays": 338,
+    "plays_fmt": "338",
     "pct": 100
+   },
+   {
+    "day": "12/1",
+    "plays": 184,
+    "plays_fmt": "184",
+    "pct": 54
+   },
+   {
+    "day": "12/2",
+    "plays": 97,
+    "plays_fmt": "97",
+    "pct": 29
+   },
+   {
+    "day": "12/3",
+    "plays": 307,
+    "plays_fmt": "307",
+    "pct": 91
+   },
+   {
+    "day": "12/4",
+    "plays": 36,
+    "plays_fmt": "36",
+    "pct": 11
    }
   ]
  }
