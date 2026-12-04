@@ -59,23 +59,25 @@
   </style>
 
   <script>
-  // 「正在聽 / 最近聽」— 直接讀 Last.fm 公開 API（唯讀金鑰，最近播放本就公開）
+  // 「正在聽 / 最近聽」— 直接讀 ListenBrainz 公開 API（免金鑰，聽歌紀錄本就公開）
+  // 2026-12 起 Last.fm API 要付費 Pro，改用 ListenBrainz。先問「正在播放」，沒有再拿最近一筆。
   (function() {
-    var API_KEY = '2a5eb9b6f72653b72899d26f79b845c0';
-    var USER = 'TediousMan';
-    var url = 'https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&user=' +
-      encodeURIComponent(USER) + '&api_key=' + API_KEY + '&format=json&limit=1';
+    var BASE = 'https://api.listenbrainz.org/1/user/TediousMan/';
+    function first(d) { return d && d.payload && d.payload.listens && d.payload.listens[0]; }
+    function get(path) { return fetch(BASE + path).then(function(r) { return r.ok ? r.json() : Promise.reject(); }); }
 
-    fetch(url)
-      .then(function(r) { return r.ok ? r.json() : Promise.reject(); })
+    get('playing-now')
       .then(function(d) {
-        var t = d && d.recenttracks && d.recenttracks.track;
-        if (!t) return;
-        if (Array.isArray(t)) t = t[0];
-        if (!t) return;
-        var nowPlaying = t['@attr'] && t['@attr'].nowplaying === 'true';
-        var name = t.name || '';
-        var artist = (t.artist && (t.artist['#text'] || t.artist.name)) || '';
+        var t = first(d);
+        if (t) return { t: t, now: true };
+        return get('listens?count=1').then(function(d2) { var t2 = first(d2); return t2 ? { t: t2, now: false } : null; });
+      })
+      .then(function(res) {
+        if (!res) return;
+        var m = res.t.track_metadata || {};
+        var nowPlaying = res.now;
+        var name = m.track_name || '';
+        var artist = m.artist_name || '';
         if (!name) return;
         document.getElementById('nl-label').textContent = nowPlaying ? '正在聽' : '最近聽';
         document.getElementById('nl-song').textContent = name + (artist ? ' — ' + artist : '');
