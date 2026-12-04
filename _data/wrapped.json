@@ -2,12 +2,12 @@
  "generated": "2026-12-04",
  "year_label": "2026",
  "all": {
-  "total": 229086,
-  "total_fmt": "229,086",
+  "total": 229241,
+  "total_fmt": "229,241",
   "uniq_art": 7536,
   "uniq_art_fmt": "7,536",
-  "uniq_trk": 32047,
-  "uniq_trk_fmt": "32,047",
+  "uniq_trk": 32054,
+  "uniq_trk_fmt": "32,054",
   "start": "2018-03-06",
   "end": "2026-12-04",
   "top_art": [
@@ -267,8 +267,8 @@
    },
    {
     "year": "2026",
-    "plays": 45999,
-    "plays_fmt": "45,999",
+    "plays": 46154,
+    "plays_fmt": "46,154",
     "pct": 85
    }
   ],
@@ -330,17 +330,17 @@
   ]
  },
  "year": {
-  "total": 45999,
-  "total_fmt": "45,999",
+  "total": 46154,
+  "total_fmt": "46,154",
   "uniq_art": 3062,
   "uniq_art_fmt": "3,062",
-  "uniq_trk": 9289,
-  "uniq_trk_fmt": "9,289",
+  "uniq_trk": 9296,
+  "uniq_trk_fmt": "9,296",
   "top_art": [
    {
     "artist": "Ramblamp",
-    "plays": 297,
-    "plays_fmt": "297",
+    "plays": 298,
+    "plays_fmt": "298",
     "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf",
     "pct": 100
    },
@@ -349,12 +349,12 @@
     "plays": 290,
     "plays_fmt": "290",
     "img": "https://i.scdn.co/image/ab6761610000e5ebbf3b5b448f160ddf3cde6481",
-    "pct": 98
+    "pct": 97
    },
    {
     "artist": "BUDOU JUICE",
-    "plays": 273,
-    "plays_fmt": "273",
+    "plays": 274,
+    "plays_fmt": "274",
     "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f",
     "pct": 92
    },
@@ -363,21 +363,21 @@
     "plays": 254,
     "plays_fmt": "254",
     "img": "https://i.scdn.co/image/ab67616d0000b273d29467756d06ae5882d98238",
-    "pct": 86
+    "pct": 85
    },
    {
     "artist": "the Wulongs",
     "plays": 254,
     "plays_fmt": "254",
     "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc",
-    "pct": 86
+    "pct": 85
    },
    {
     "artist": "Home",
     "plays": 248,
     "plays_fmt": "248",
     "img": "https://i.scdn.co/image/ab6761610000e5ebcd501c1ff854e55bc7fbdf3d",
-    "pct": 84
+    "pct": 83
    },
    {
     "artist": "uyuu",
@@ -402,8 +402,8 @@
    },
    {
     "artist": "リハビリたち",
-    "plays": 196,
-    "plays_fmt": "196",
+    "plays": 198,
+    "plays_fmt": "198",
     "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
     "pct": 66
    }
@@ -440,8 +440,8 @@
    {
     "album": "BUDOU JUICE",
     "artist": "BUDOU JUICE",
-    "plays": 205,
-    "plays_fmt": "205",
+    "plays": 206,
+    "plays_fmt": "206",
     "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
    },
    {
@@ -468,8 +468,8 @@
    {
     "album": "日々、折り返すごとに",
     "artist": "爛漫天国",
-    "plays": 185,
-    "plays_fmt": "185",
+    "plays": 186,
+    "plays_fmt": "186",
     "img": "https://i.scdn.co/image/ab6761610000e5eb59ee187da2de942d5f50e0e0"
    },
    {
@@ -494,16 +494,16 @@
     "plays_fmt": "97"
    },
    {
-    "track": "季節が",
-    "artist": "夜標",
+    "track": "Anemone",
+    "artist": "REVEMERE",
     "plays": 86,
     "plays_fmt": "86"
    },
    {
-    "track": "Anemone",
-    "artist": "REVEMERE",
-    "plays": 85,
-    "plays_fmt": "85"
+    "track": "季節が",
+    "artist": "夜標",
+    "plays": 86,
+    "plays_fmt": "86"
    },
    {
     "track": "Hibernating Summer",
@@ -611,19 +611,19 @@
    },
    {
     "month": "12",
-    "plays": 595,
-    "plays_fmt": "595",
-    "pct": 11
+    "plays": 750,
+    "plays_fmt": "750",
+    "pct": 14
    }
   ]
  },
  "week": {
-  "total": 1203,
-  "total_fmt": "1,203",
-  "uniq_art": 592,
-  "uniq_art_fmt": "592",
-  "uniq_trk": 887,
-  "uniq_trk_fmt": "887",
+  "total": 1358,
+  "total_fmt": "1,358",
+  "uniq_art": 638,
+  "uniq_art_fmt": "638",
+  "uniq_trk": 981,
+  "uniq_trk_fmt": "981",
   "start": "11/28",
   "end": "12/4",
   "top_art": [
@@ -643,10 +643,31 @@
    },
    {
     "artist": "Appi",
-    "plays": 8,
-    "plays_fmt": "8",
+    "plays": 9,
+    "plays_fmt": "9",
     "img": "https://i.scdn.co/image/ab6761610000e5eb81c4c98ebe33b4d67a2497e3",
-    "pct": 80
+    "pct": 90
+   },
+   {
+    "artist": "Lucky Kilimanjaro",
+    "plays": 9,
+    "plays_fmt": "9",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb0b7ec5785bf94846dcabf3cb",
+    "pct": 90
+   },
+   {
+    "artist": "REVEMERE",
+    "plays": 9,
+    "plays_fmt": "9",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebd4c049e4beda284383f584f3",
+    "pct": 90
+   },
+   {
+    "artist": "morensoji",
+    "plays": 9,
+    "plays_fmt": "9",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb039275d2df6c62ff7f99c95d",
+    "pct": 90
    },
    {
     "artist": "Bone Us",
@@ -663,13 +684,6 @@
     "pct": 80
    },
    {
-    "artist": "morensoji",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": null,
-    "pct": 80
-   },
-   {
     "artist": "the Wulongs",
     "plays": 8,
     "plays_fmt": "8",
@@ -677,34 +691,34 @@
     "pct": 80
    },
    {
-    "artist": "AoOo",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb6b83976886f493f6789bb911",
-    "pct": 70
-   },
-   {
-    "artist": "Lucky Kilimanjaro",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb0b7ec5785bf94846dcabf3cb",
-    "pct": 70
-   },
-   {
-    "artist": "REVEMERE",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebd4c049e4beda284383f584f3",
-    "pct": 70
+    "artist": "むにゃむにゃプラスチック。",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb56c4750d045c317cde6ac946",
+    "pct": 80
    }
   ],
   "top_alb": [
+   {
+    "album": "ONDO",
+    "artist": "Lucky Kilimanjaro",
+    "plays": 9,
+    "plays_fmt": "9",
+    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/088252962291071fd0d14ba7a523d6f8.jpg"
+   },
    {
     "album": "Town in Mind",
     "artist": "Acle",
     "plays": 9,
     "plays_fmt": "9",
     "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7ce9707bcbff63303d56c4348ae4d809.jpg"
+   },
+   {
+    "album": "high time",
+    "artist": "morensoji",
+    "plays": 9,
+    "plays_fmt": "9",
+    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0e6860c5fb8f0d5ccb1e429ddec7479c.jpg"
    },
    {
     "album": "Beam",
@@ -714,6 +728,13 @@
     "img": "https://i.scdn.co/image/ab6761610000e5ebd41eef9e5ce022087a8356da"
    },
    {
+    "album": "Flowers bloom from the scars",
+    "artist": "REVEMERE",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebd4c049e4beda284383f584f3"
+   },
+   {
     "album": "Red comb",
     "artist": "Appi",
     "plays": 8,
@@ -721,11 +742,11 @@
     "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f67742a0ddd91a92fd3d813251c82786.jpg"
    },
    {
-    "album": "high time",
-    "artist": "morensoji",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0e6860c5fb8f0d5ccb1e429ddec7479c.jpg"
+    "album": "DOPA",
+    "artist": "Akasick",
+    "plays": 7,
+    "plays_fmt": "7",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebeabebf63461efce2a3530004"
    },
    {
     "album": "Find me",
@@ -733,13 +754,6 @@
     "plays": 7,
     "plays_fmt": "7",
     "img": null
-   },
-   {
-    "album": "ONDO",
-    "artist": "Lucky Kilimanjaro",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/088252962291071fd0d14ba7a523d6f8.jpg"
    },
    {
     "album": "Sunny",
@@ -754,20 +768,6 @@
     "plays": 7,
     "plays_fmt": "7",
     "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ddff0fec8b5fe8577b9e4c0e9b39b74c.jpg"
-   },
-   {
-    "album": "135",
-    "artist": "wanbed",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8f67506eb69e1457aed72a3f1273f862.jpg"
-   },
-   {
-    "album": "Chewing!!",
-    "artist": "GAMIGAMI",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f5af684ebecb635542b4f27f2221c0a2.jpg"
    }
   ],
   "top_trk": [
@@ -871,9 +871,9 @@
    },
    {
     "day": "12/4",
-    "plays": 36,
-    "plays_fmt": "36",
-    "pct": 11
+    "plays": 191,
+    "plays_fmt": "191",
+    "pct": 57
    }
   ]
  }
