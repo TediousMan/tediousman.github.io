@@ -1,7 +1,7 @@
 {
  "count": 150,
- "total_artists": 7536,
- "total_artists_fmt": "7,536",
+ "total_artists": 7540,
+ "total_artists_fmt": "7,540",
  "missing_img": 9,
  "artists": [
   {
@@ -84,8 +84,8 @@
   },
   {
    "name": "kobore",
-   "plays": 686,
-   "plays_fmt": "686",
+   "plays": 688,
+   "plays_fmt": "688",
    "img": "https://i.scdn.co/image/ab6761610000e5ebd069894bd124f8ffb27e9c24"
   },
   {
@@ -216,8 +216,8 @@
   },
   {
    "name": "PLUE",
-   "plays": 505,
-   "plays_fmt": "505",
+   "plays": 506,
+   "plays_fmt": "506",
    "img": "https://i.scdn.co/image/ab6761610000e5eb85209c8cac40615200957a58"
   },
   {
@@ -294,8 +294,8 @@
   },
   {
    "name": "Home",
-   "plays": 444,
-   "plays_fmt": "444",
+   "plays": 446,
+   "plays_fmt": "446",
    "img": "https://i.scdn.co/image/ab6761610000e5ebcd501c1ff854e55bc7fbdf3d"
   },
   {
@@ -330,8 +330,8 @@
   },
   {
    "name": "Dansa Med Dig",
-   "plays": 424,
-   "plays_fmt": "424",
+   "plays": 425,
+   "plays_fmt": "425",
    "img": "https://i.scdn.co/image/ab6761610000e5eb590cfa1ad794bf2697150167"
   },
   {
@@ -618,8 +618,8 @@
   },
   {
    "name": "BAND-MAID",
-   "plays": 311,
-   "plays_fmt": "311",
+   "plays": 312,
+   "plays_fmt": "312",
    "img": "https://i.scdn.co/image/ab6761610000e5ebe6274dae98c66d06ae7382c9"
   },
   {
@@ -635,6 +635,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb5d945f1eb86c81e98e97d715"
   },
   {
+   "name": "Have a nice day!",
+   "plays": 309,
+   "plays_fmt": "309",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
+  },
+  {
    "name": "Longman",
    "plays": 309,
    "plays_fmt": "309",
@@ -645,12 +651,6 @@
    "plays": 309,
    "plays_fmt": "309",
    "img": "https://i.scdn.co/image/ab6761610000e5ebad1458fe213f198f7b11d1d4"
-  },
-  {
-   "name": "Have a nice day!",
-   "plays": 308,
-   "plays_fmt": "308",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
   },
   {
    "name": "Stereogirl",
@@ -719,16 +719,16 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb1c7ce3df2cce3afef74566cb"
   },
   {
+   "name": "Hammer Head Shark",
+   "plays": 293,
+   "plays_fmt": "293",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb48ae5ff8e0c12b6f29837851"
+  },
+  {
    "name": "Kienai",
    "plays": 293,
    "plays_fmt": "293",
    "img": "https://i.scdn.co/image/ab6761610000e5ebbf3b5b448f160ddf3cde6481"
-  },
-  {
-   "name": "Hammer Head Shark",
-   "plays": 291,
-   "plays_fmt": "291",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb48ae5ff8e0c12b6f29837851"
   },
   {
    "name": "Kenichiro Nishihara",
@@ -744,14 +744,14 @@
   },
   {
    "name": "Black Boboi",
-   "plays": 289,
-   "plays_fmt": "289",
+   "plays": 290,
+   "plays_fmt": "290",
    "img": "https://i.scdn.co/image/ab6761610000e5eb173cb515bfb6ca8f05dc2aca"
   },
   {
    "name": "36km/h",
-   "plays": 288,
-   "plays_fmt": "288",
+   "plays": 289,
+   "plays_fmt": "289",
    "img": "https://i.scdn.co/image/ab6761610000e5eb8ffe1b4304fc8e392b97c2b7"
   },
   {
