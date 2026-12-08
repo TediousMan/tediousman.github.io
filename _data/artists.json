@@ -234,8 +234,8 @@
   },
   {
    "name": "MAN WITH A MISSION",
-   "plays": 484,
-   "plays_fmt": "484",
+   "plays": 486,
+   "plays_fmt": "486",
    "img": "https://i.scdn.co/image/ab6761610000e5ebe30959e15d3719dc8d9ffe65"
   },
   {
@@ -282,8 +282,8 @@
   },
   {
    "name": "WANIMA",
-   "plays": 453,
-   "plays_fmt": "453",
+   "plays": 454,
+   "plays_fmt": "454",
    "img": "https://i.scdn.co/image/ab6761610000e5eb37c85e7d09ce8668eab4a480"
   },
   {
@@ -708,8 +708,8 @@
   },
   {
    "name": "Haruno",
-   "plays": 295,
-   "plays_fmt": "295",
+   "plays": 297,
+   "plays_fmt": "297",
    "img": "https://i.scdn.co/image/ab67616d0000b2731494a1e1507f8dbfbce8f2df"
   },
   {
@@ -815,6 +815,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5ebf27e76aad8ec44d8e0b38be2"
   },
   {
+   "name": "BUDOU JUICE",
+   "plays": 276,
+   "plays_fmt": "276",
+   "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
+  },
+  {
    "name": "ホピーハイボ",
    "plays": 276,
    "plays_fmt": "276",
@@ -825,12 +831,6 @@
    "plays": 275,
    "plays_fmt": "275",
    "img": "https://i.scdn.co/image/ab6761610000e5eb80403b4ec22b76d2eb4f8931"
-  },
-  {
-   "name": "BUDOU JUICE",
-   "plays": 274,
-   "plays_fmt": "274",
-   "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
   },
   {
    "name": "E.scene",
@@ -869,6 +869,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eba9a5143d6eb3917fbe03ad9b"
   },
   {
+   "name": "Living Rita",
+   "plays": 264,
+   "plays_fmt": "264",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebd88c7b32093b5add57bdfb97"
+  },
+  {
    "name": "レルエ",
    "plays": 264,
    "plays_fmt": "264",
@@ -891,12 +897,6 @@
    "plays": 263,
    "plays_fmt": "263",
    "img": "https://i.scdn.co/image/ab6761610000e5ebd9ac40494bf7ddbcc5c2c692"
-  },
-  {
-   "name": "Living Rita",
-   "plays": 263,
-   "plays_fmt": "263",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebd88c7b32093b5add57bdfb97"
   },
   {
    "name": "The Nuggets",
