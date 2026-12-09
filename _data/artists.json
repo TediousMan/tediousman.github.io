@@ -1,13 +1,13 @@
 {
  "count": 150,
- "total_artists": 7542,
- "total_artists_fmt": "7,542",
+ "total_artists": 7551,
+ "total_artists_fmt": "7,551",
  "missing_img": 9,
  "artists": [
   {
    "name": "chilldspot",
-   "plays": 1055,
-   "plays_fmt": "1,055",
+   "plays": 1056,
+   "plays_fmt": "1,056",
    "img": "https://i.scdn.co/image/ab6761610000e5ebfffcd64678af9f7b7bab7832"
   },
   {
@@ -282,8 +282,8 @@
   },
   {
    "name": "WANIMA",
-   "plays": 454,
-   "plays_fmt": "454",
+   "plays": 456,
+   "plays_fmt": "456",
    "img": "https://i.scdn.co/image/ab6761610000e5eb37c85e7d09ce8668eab4a480"
   },
   {
@@ -474,8 +474,8 @@
   },
   {
    "name": "アマイワナ",
-   "plays": 351,
-   "plays_fmt": "351",
+   "plays": 353,
+   "plays_fmt": "353",
    "img": "https://i.scdn.co/image/ab6761610000e5eb9fb815c98bc985868e689806"
   },
   {
@@ -527,16 +527,16 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb12c0882bf65989e9bd0edc67"
   },
   {
+   "name": "Luby Sparks",
+   "plays": 328,
+   "plays_fmt": "328",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb99833843219af1cdc66223fc"
+  },
+  {
    "name": "Polkadot Stingray",
    "plays": 327,
    "plays_fmt": "327",
    "img": "https://i.scdn.co/image/ab6761610000e5eb24dd03d4f0a965b78a0bf2f9"
-  },
-  {
-   "name": "Luby Sparks",
-   "plays": 326,
-   "plays_fmt": "326",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb99833843219af1cdc66223fc"
   },
   {
    "name": "Nagakumo",
@@ -713,28 +713,28 @@
    "img": "https://i.scdn.co/image/ab67616d0000b2731494a1e1507f8dbfbce8f2df"
   },
   {
+   "name": "Hammer Head Shark",
+   "plays": 296,
+   "plays_fmt": "296",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb48ae5ff8e0c12b6f29837851"
+  },
+  {
    "name": "mukeikaku",
    "plays": 295,
    "plays_fmt": "295",
    "img": "https://i.scdn.co/image/ab6761610000e5eb1c7ce3df2cce3afef74566cb"
   },
   {
-   "name": "Hammer Head Shark",
-   "plays": 294,
-   "plays_fmt": "294",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb48ae5ff8e0c12b6f29837851"
+   "name": "Black Boboi",
+   "plays": 293,
+   "plays_fmt": "293",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb173cb515bfb6ca8f05dc2aca"
   },
   {
    "name": "Kienai",
    "plays": 293,
    "plays_fmt": "293",
    "img": "https://i.scdn.co/image/ab6761610000e5ebbf3b5b448f160ddf3cde6481"
-  },
-  {
-   "name": "Black Boboi",
-   "plays": 291,
-   "plays_fmt": "291",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb173cb515bfb6ca8f05dc2aca"
   },
   {
    "name": "Kenichiro Nishihara",
@@ -839,16 +839,16 @@
    "img": "https://i.scdn.co/image/ab6761610000e5ebf6411427caa1a8d278ebacf0"
   },
   {
+   "name": "tenbin O",
+   "plays": 273,
+   "plays_fmt": "273",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebb146cdd0b2be813c4b411eb2"
+  },
+  {
    "name": "アロワナレコード",
    "plays": 273,
    "plays_fmt": "273",
    "img": "https://i.scdn.co/image/ab6761610000e5eb00e06631e438aa05cbd62f09"
-  },
-  {
-   "name": "tenbin O",
-   "plays": 271,
-   "plays_fmt": "271",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebb146cdd0b2be813c4b411eb2"
   },
   {
    "name": "171",
