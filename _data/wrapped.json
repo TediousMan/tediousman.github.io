@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "year_label": "2026",
  "all": {
-  "total": 230132,
-  "total_fmt": "230,132",
-  "uniq_art": 7558,
-  "uniq_art_fmt": "7,558",
-  "uniq_trk": 32128,
-  "uniq_trk_fmt": "32,128",
+  "total": 230173,
+  "total_fmt": "230,173",
+  "uniq_art": 7560,
+  "uniq_art_fmt": "7,560",
+  "uniq_trk": 32133,
+  "uniq_trk_fmt": "32,133",
   "start": "2018-03-06",
-  "end": "2026-12-11",
+  "end": "2026-12-12",
   "top_art": [
    {
     "artist": "chilldspot",
@@ -267,8 +267,8 @@
    },
    {
     "year": "2026",
-    "plays": 47045,
-    "plays_fmt": "47,045",
+    "plays": 47086,
+    "plays_fmt": "47,086",
     "pct": 87
    }
   ],
@@ -323,19 +323,19 @@
    },
    {
     "year": "2026",
-    "count": 1189,
-    "count_fmt": "1,189",
+    "count": 1191,
+    "count_fmt": "1,191",
     "pct": 49
    }
   ]
  },
  "year": {
-  "total": 47045,
-  "total_fmt": "47,045",
-  "uniq_art": 3089,
-  "uniq_art_fmt": "3,089",
-  "uniq_trk": 9370,
-  "uniq_trk_fmt": "9,370",
+  "total": 47086,
+  "total_fmt": "47,086",
+  "uniq_art": 3091,
+  "uniq_art_fmt": "3,091",
+  "uniq_trk": 9375,
+  "uniq_trk_fmt": "9,375",
   "top_art": [
    {
     "artist": "Ramblamp",
@@ -394,18 +394,18 @@
     "pct": 78
    },
    {
+    "artist": "リハビリたち",
+    "plays": 214,
+    "plays_fmt": "214",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
+    "pct": 71
+   },
+   {
     "artist": "wanbed",
     "plays": 211,
     "plays_fmt": "211",
     "img": "https://i.scdn.co/image/ab6761610000e5eb015e59262813fcf812ddf659",
     "pct": 70
-   },
-   {
-    "artist": "リハビリたち",
-    "plays": 205,
-    "plays_fmt": "205",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
-    "pct": 68
    }
   ],
   "top_alb": [
@@ -611,99 +611,99 @@
    },
    {
     "month": "12",
-    "plays": 1641,
-    "plays_fmt": "1,641",
-    "pct": 30
+    "plays": 1682,
+    "plays_fmt": "1,682",
+    "pct": 31
    }
   ]
  },
  "week": {
-  "total": 838,
-  "total_fmt": "838",
-  "uniq_art": 335,
-  "uniq_art_fmt": "335",
-  "uniq_trk": 437,
-  "uniq_trk_fmt": "437",
-  "start": "12/5",
-  "end": "12/11",
+  "total": 747,
+  "total_fmt": "747",
+  "uniq_art": 311,
+  "uniq_art_fmt": "311",
+  "uniq_trk": 407,
+  "uniq_trk_fmt": "407",
+  "start": "12/6",
+  "end": "12/12",
   "top_art": [
+   {
+    "artist": "Even if she kills me",
+    "plays": 18,
+    "plays_fmt": "18",
+    "img": "https://i.scdn.co/image/ab67616d0000b273aba6eba4003c9de86a2fb4fd",
+    "pct": 100
+   },
    {
     "artist": "2beef",
     "plays": 16,
     "plays_fmt": "16",
     "img": "https://i.scdn.co/image/ab6761610000e5eb21b3836f8b1b7a6d0c5fc171",
-    "pct": 100
+    "pct": 89
    },
    {
-    "artist": "Even if she kills me",
-    "plays": 16,
-    "plays_fmt": "16",
-    "img": "https://i.scdn.co/image/ab67616d0000b273aba6eba4003c9de86a2fb4fd",
-    "pct": 100
+    "artist": "リハビリたち",
+    "plays": 14,
+    "plays_fmt": "14",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
+    "pct": 78
    },
    {
     "artist": "Sad Happy Birthdays",
     "plays": 12,
     "plays_fmt": "12",
     "img": "https://i.scdn.co/image/ab6761610000e5eb348baba50cf7fbdb8c36655a",
-    "pct": 75
+    "pct": 67
    },
    {
     "artist": "Acle",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
-    "pct": 50
-   },
-   {
-    "artist": "Looisbos",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb0df7227b69a114852fd64f9a",
-    "pct": 44
-   },
-   {
-    "artist": "Suiheisen",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb75d19d9213b57b0ea8bcf8fe",
-    "pct": 44
-   },
-   {
-    "artist": "リハビリたち",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
-    "pct": 44
-   },
-   {
-    "artist": "Black Boboi",
     "plays": 6,
     "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb173cb515bfb6ca8f05dc2aca",
-    "pct": 38
+    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
+    "pct": 33
    },
    {
     "artist": "Bone Us",
     "plays": 6,
     "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab6761610000e5ebd41eef9e5ce022087a8356da",
-    "pct": 38
+    "pct": 33
    },
    {
-    "artist": "Brooks",
+    "artist": "BurnQue",
     "plays": 6,
     "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb252bda1b68177b4009bf3561",
-    "pct": 38
+    "img": "https://i.scdn.co/image/ab6761610000e5ebfb9085515b81ecc06b05b158",
+    "pct": 33
+   },
+   {
+    "artist": "Looisbos",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb0df7227b69a114852fd64f9a",
+    "pct": 33
+   },
+   {
+    "artist": "SABOTEMPLE",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebfb20b2255d431a960e106dd3",
+    "pct": 33
+   },
+   {
+    "artist": "Suiheisen",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb75d19d9213b57b0ea8bcf8fe",
+    "pct": 33
    }
   ],
   "top_alb": [
    {
     "album": "In your eyes",
     "artist": "Even if she kills me",
-    "plays": 16,
-    "plays_fmt": "16",
+    "plays": 18,
+    "plays_fmt": "18",
     "img": "https://i.scdn.co/image/ab67616d00001e02aba6eba4003c9de86a2fb4fd"
    },
    {
@@ -714,6 +714,13 @@
     "img": "https://i.scdn.co/image/ab67616d00001e02e5b3b2f492bab5379521be9f"
    },
    {
+    "album": "自殺衝動の天使",
+    "artist": "リハビリたち",
+    "plays": 14,
+    "plays_fmt": "14",
+    "img": "https://i.scdn.co/image/ab67616d00001e02d7726d9f3d641488ce6d1493"
+   },
+   {
     "album": "Soft Girl, Hard Feelings",
     "artist": "Sad Happy Birthdays",
     "plays": 12,
@@ -721,53 +728,46 @@
     "img": "https://i.scdn.co/image/ab67616d00001e0285d172730becca7a511c09ef"
    },
    {
+    "album": "Fushigi na Binsen",
+    "artist": "tenbin O",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://i.scdn.co/image/ab67616d00001e0253753170a71b1ca7ab9f1b4e"
+   },
+   {
     "album": "Town in Mind",
     "artist": "Acle",
-    "plays": 8,
-    "plays_fmt": "8",
+    "plays": 6,
+    "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab67616d00001e0289a86246c81630665c9ef03c"
    },
    {
-    "album": "自殺衝動の天使",
-    "artist": "リハビリたち",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab67616d00001e02d7726d9f3d641488ce6d1493"
-   },
-   {
-    "album": "HomeComing",
-    "artist": "eskamila",
+    "album": "light,right",
+    "artist": "ステエションズ",
     "plays": 6,
     "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e02ea3b07f0d27817d78358a020"
+    "img": "https://i.scdn.co/image/ab67616d00001e02371d9c5a7663c74efc13c35f"
+   },
+   {
+    "album": "Golden One",
+    "artist": "Bone Us",
+    "plays": 5,
+    "plays_fmt": "5",
+    "img": "https://i.scdn.co/image/ab67616d00001e02ef157d507288ebed15d8c3f9"
+   },
+   {
+    "album": "Overthere",
+    "artist": "エスキベル",
+    "plays": 5,
+    "plays_fmt": "5",
+    "img": "https://i.scdn.co/image/ab67616d00001e020600ad327ce3f03327ffa7a3"
    },
    {
     "album": "Sepia",
     "artist": "Black Boboi",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e029f7891a5b71186a6a647654c"
-   },
-   {
-    "album": "bipolar",
-    "artist": "Nankyokuten",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e026a6400df6eef7beedcf5ffed"
-   },
-   {
-    "album": "taiongaagaru",
-    "artist": "googoosuu",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e0222fbcf2ae1780e47b30af4d3"
-   },
-   {
-    "album": "All Tomorrows",
-    "artist": "DYGL",
     "plays": 5,
     "plays_fmt": "5",
-    "img": "https://i.scdn.co/image/ab67616d00001e025cb50d01d966617a44ef54f2"
+    "img": "https://i.scdn.co/image/ab67616d00001e029f7891a5b71186a6a647654c"
    }
   ],
   "top_trk": [
@@ -780,20 +780,8 @@
    {
     "track": "Reminiscence",
     "artist": "Even if she kills me",
-    "plays": 6,
-    "plays_fmt": "6"
-   },
-   {
-    "track": "Night Train",
-    "artist": "greentunnel",
-    "plays": 5,
-    "plays_fmt": "5"
-   },
-   {
-    "track": "Sometimes (Remember My Past Self)",
-    "artist": "Looisbos",
-    "plays": 5,
-    "plays_fmt": "5"
+    "plays": 8,
+    "plays_fmt": "8"
    },
    {
     "track": "Yasashikunai",
@@ -808,12 +796,6 @@
     "plays_fmt": "5"
    },
    {
-    "track": "Alien Love",
-    "artist": "Kawabe Moto",
-    "plays": 4,
-    "plays_fmt": "4"
-   },
-   {
     "track": "Hunter",
     "artist": "The Boring Tapes",
     "plays": 4,
@@ -826,19 +808,31 @@
     "plays_fmt": "4"
    },
    {
+    "track": "Sometimes (Remember My Past Self)",
+    "artist": "Looisbos",
+    "plays": 4,
+    "plays_fmt": "4"
+   },
+   {
     "track": "Token",
     "artist": "2beef",
+    "plays": 4,
+    "plays_fmt": "4"
+   },
+   {
+    "track": "ひかってみえた",
+    "artist": "ステエションズ",
+    "plays": 4,
+    "plays_fmt": "4"
+   },
+   {
+    "track": "タロット・プロット",
+    "artist": "Viewtrade",
     "plays": 4,
     "plays_fmt": "4"
    }
   ],
   "by_day": [
-   {
-    "day": "12/5",
-    "plays": 132,
-    "plays_fmt": "132",
-    "pct": 46
-   },
    {
     "day": "12/6",
     "plays": 151,
@@ -871,9 +865,15 @@
    },
    {
     "day": "12/11",
-    "plays": 51,
-    "plays_fmt": "51",
+    "plays": 52,
+    "plays_fmt": "52",
     "pct": 18
+   },
+   {
+    "day": "12/12",
+    "plays": 40,
+    "plays_fmt": "40",
+    "pct": 14
    }
   ]
  }

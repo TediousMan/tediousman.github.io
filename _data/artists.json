@@ -1,7 +1,7 @@
 {
  "count": 150,
- "total_artists": 7558,
- "total_artists_fmt": "7,558",
+ "total_artists": 7560,
+ "total_artists_fmt": "7,560",
  "missing_img": 9,
  "artists": [
   {
@@ -821,6 +821,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5ebf27e76aad8ec44d8e0b38be2"
   },
   {
+   "name": "tenbin O",
+   "plays": 276,
+   "plays_fmt": "276",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebb146cdd0b2be813c4b411eb2"
+  },
+  {
    "name": "ホピーハイボ",
    "plays": 276,
    "plays_fmt": "276",
@@ -831,12 +837,6 @@
    "plays": 275,
    "plays_fmt": "275",
    "img": "https://i.scdn.co/image/ab6761610000e5eb80403b4ec22b76d2eb4f8931"
-  },
-  {
-   "name": "tenbin O",
-   "plays": 274,
-   "plays_fmt": "274",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebb146cdd0b2be813c4b411eb2"
   },
   {
    "name": "E.scene",
