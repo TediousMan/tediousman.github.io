@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "year_label": "2026",
  "all": {
-  "total": 230173,
-  "total_fmt": "230,173",
+  "total": 230179,
+  "total_fmt": "230,179",
   "uniq_art": 7560,
   "uniq_art_fmt": "7,560",
-  "uniq_trk": 32133,
-  "uniq_trk_fmt": "32,133",
+  "uniq_trk": 32134,
+  "uniq_trk_fmt": "32,134",
   "start": "2018-03-06",
   "end": "2026-12-12",
   "top_art": [
@@ -267,8 +267,8 @@
    },
    {
     "year": "2026",
-    "plays": 47086,
-    "plays_fmt": "47,086",
+    "plays": 47092,
+    "plays_fmt": "47,092",
     "pct": 87
    }
   ],
@@ -330,12 +330,12 @@
   ]
  },
  "year": {
-  "total": 47086,
-  "total_fmt": "47,086",
+  "total": 47092,
+  "total_fmt": "47,092",
   "uniq_art": 3091,
   "uniq_art_fmt": "3,091",
-  "uniq_trk": 9375,
-  "uniq_trk_fmt": "9,375",
+  "uniq_trk": 9376,
+  "uniq_trk_fmt": "9,376",
   "top_art": [
    {
     "artist": "Ramblamp",
@@ -611,26 +611,26 @@
    },
    {
     "month": "12",
-    "plays": 1682,
-    "plays_fmt": "1,682",
+    "plays": 1688,
+    "plays_fmt": "1,688",
     "pct": 31
    }
   ]
  },
  "week": {
-  "total": 747,
-  "total_fmt": "747",
-  "uniq_art": 311,
-  "uniq_art_fmt": "311",
-  "uniq_trk": 407,
-  "uniq_trk_fmt": "407",
-  "start": "12/6",
-  "end": "12/12",
+  "total": 602,
+  "total_fmt": "602",
+  "uniq_art": 250,
+  "uniq_art_fmt": "250",
+  "uniq_trk": 319,
+  "uniq_trk_fmt": "319",
+  "start": "12/7",
+  "end": "12/13",
   "top_art": [
    {
     "artist": "Even if she kills me",
-    "plays": 18,
-    "plays_fmt": "18",
+    "plays": 24,
+    "plays_fmt": "24",
     "img": "https://i.scdn.co/image/ab67616d0000b273aba6eba4003c9de86a2fb4fd",
     "pct": 100
    },
@@ -639,71 +639,71 @@
     "plays": 16,
     "plays_fmt": "16",
     "img": "https://i.scdn.co/image/ab6761610000e5eb21b3836f8b1b7a6d0c5fc171",
-    "pct": 89
-   },
-   {
-    "artist": "リハビリたち",
-    "plays": 14,
-    "plays_fmt": "14",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
-    "pct": 78
+    "pct": 67
    },
    {
     "artist": "Sad Happy Birthdays",
     "plays": 12,
     "plays_fmt": "12",
     "img": "https://i.scdn.co/image/ab6761610000e5eb348baba50cf7fbdb8c36655a",
-    "pct": 67
+    "pct": 50
    },
    {
-    "artist": "Acle",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
-    "pct": 33
+    "artist": "リハビリたち",
+    "plays": 11,
+    "plays_fmt": "11",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
+    "pct": 46
    },
    {
     "artist": "Bone Us",
     "plays": 6,
     "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab6761610000e5ebd41eef9e5ce022087a8356da",
-    "pct": 33
+    "pct": 25
    },
    {
     "artist": "BurnQue",
     "plays": 6,
     "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab6761610000e5ebfb9085515b81ecc06b05b158",
-    "pct": 33
-   },
-   {
-    "artist": "Looisbos",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb0df7227b69a114852fd64f9a",
-    "pct": 33
+    "pct": 25
    },
    {
     "artist": "SABOTEMPLE",
     "plays": 6,
     "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab6761610000e5ebfb20b2255d431a960e106dd3",
-    "pct": 33
+    "pct": 25
    },
    {
-    "artist": "Suiheisen",
+    "artist": "The Boring Tapes",
     "plays": 6,
     "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb75d19d9213b57b0ea8bcf8fe",
-    "pct": 33
+    "img": "https://i.scdn.co/image/ab6761610000e5eb453cae76249491ffcfc8f78a",
+    "pct": 25
+   },
+   {
+    "artist": "tenbin O",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebb146cdd0b2be813c4b411eb2",
+    "pct": 25
+   },
+   {
+    "artist": "ステエションズ",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebccfa1f550bd90e0334a3080b",
+    "pct": 25
    }
   ],
   "top_alb": [
    {
     "album": "In your eyes",
     "artist": "Even if she kills me",
-    "plays": 18,
-    "plays_fmt": "18",
+    "plays": 24,
+    "plays_fmt": "24",
     "img": "https://i.scdn.co/image/ab67616d00001e02aba6eba4003c9de86a2fb4fd"
    },
    {
@@ -714,13 +714,6 @@
     "img": "https://i.scdn.co/image/ab67616d00001e02e5b3b2f492bab5379521be9f"
    },
    {
-    "album": "自殺衝動の天使",
-    "artist": "リハビリたち",
-    "plays": 14,
-    "plays_fmt": "14",
-    "img": "https://i.scdn.co/image/ab67616d00001e02d7726d9f3d641488ce6d1493"
-   },
-   {
     "album": "Soft Girl, Hard Feelings",
     "artist": "Sad Happy Birthdays",
     "plays": 12,
@@ -728,18 +721,18 @@
     "img": "https://i.scdn.co/image/ab67616d00001e0285d172730becca7a511c09ef"
    },
    {
+    "album": "自殺衝動の天使",
+    "artist": "リハビリたち",
+    "plays": 11,
+    "plays_fmt": "11",
+    "img": "https://i.scdn.co/image/ab67616d00001e02d7726d9f3d641488ce6d1493"
+   },
+   {
     "album": "Fushigi na Binsen",
     "artist": "tenbin O",
     "plays": 6,
     "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab67616d00001e0253753170a71b1ca7ab9f1b4e"
-   },
-   {
-    "album": "Town in Mind",
-    "artist": "Acle",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e0289a86246c81630665c9ef03c"
    },
    {
     "album": "light,right",
@@ -763,25 +756,32 @@
     "img": "https://i.scdn.co/image/ab67616d00001e020600ad327ce3f03327ffa7a3"
    },
    {
-    "album": "Sepia",
-    "artist": "Black Boboi",
+    "album": "Town in Mind",
+    "artist": "Acle",
     "plays": 5,
     "plays_fmt": "5",
-    "img": "https://i.scdn.co/image/ab67616d00001e029f7891a5b71186a6a647654c"
+    "img": "https://i.scdn.co/image/ab67616d00001e0289a86246c81630665c9ef03c"
+   },
+   {
+    "album": "Yasashikunai",
+    "artist": "Carlune",
+    "plays": 5,
+    "plays_fmt": "5",
+    "img": "https://i.scdn.co/image/ab67616d00001e024e80738f52f59f1d98bf4c63"
    }
   ],
   "top_trk": [
    {
     "track": "hameln",
     "artist": "Even if she kills me",
-    "plays": 10,
-    "plays_fmt": "10"
+    "plays": 12,
+    "plays_fmt": "12"
    },
    {
     "track": "Reminiscence",
     "artist": "Even if she kills me",
-    "plays": 8,
-    "plays_fmt": "8"
+    "plays": 10,
+    "plays_fmt": "10"
    },
    {
     "track": "Yasashikunai",
@@ -790,26 +790,8 @@
     "plays_fmt": "5"
    },
    {
-    "track": "君の住む街まで",
-    "artist": "skyparker",
-    "plays": 5,
-    "plays_fmt": "5"
-   },
-   {
     "track": "Hunter",
     "artist": "The Boring Tapes",
-    "plays": 4,
-    "plays_fmt": "4"
-   },
-   {
-    "track": "MYOJITSU MIMEI",
-    "artist": "ナキソラ",
-    "plays": 4,
-    "plays_fmt": "4"
-   },
-   {
-    "track": "Sometimes (Remember My Past Self)",
-    "artist": "Looisbos",
     "plays": 4,
     "plays_fmt": "4"
    },
@@ -830,15 +812,27 @@
     "artist": "Viewtrade",
     "plays": 4,
     "plays_fmt": "4"
+   },
+   {
+    "track": "熱帯放浪漫",
+    "artist": "oh!! 真珠s",
+    "plays": 4,
+    "plays_fmt": "4"
+   },
+   {
+    "track": "Aichaku",
+    "artist": "Hammer Head Shark",
+    "plays": 3,
+    "plays_fmt": "3"
+   },
+   {
+    "track": "Black Swan",
+    "artist": "eskamila",
+    "plays": 3,
+    "plays_fmt": "3"
    }
   ],
   "by_day": [
-   {
-    "day": "12/6",
-    "plays": 151,
-    "plays_fmt": "151",
-    "pct": 52
-   },
    {
     "day": "12/7",
     "plays": 61,
@@ -871,9 +865,15 @@
    },
    {
     "day": "12/12",
-    "plays": 40,
-    "plays_fmt": "40",
-    "pct": 14
+    "plays": 46,
+    "plays_fmt": "46",
+    "pct": 16
+   },
+   {
+    "day": "12/13",
+    "plays": 0,
+    "plays_fmt": "0",
+    "pct": 0
    }
   ]
  }
