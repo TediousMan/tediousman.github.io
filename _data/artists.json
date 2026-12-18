@@ -1,7 +1,7 @@
 {
  "count": 150,
- "total_artists": 7562,
- "total_artists_fmt": "7,562",
+ "total_artists": 7573,
+ "total_artists_fmt": "7,573",
  "missing_img": 9,
  "artists": [
   {
@@ -24,8 +24,8 @@
   },
   {
    "name": "No Buses",
-   "plays": 1005,
-   "plays_fmt": "1,005",
+   "plays": 1006,
+   "plays_fmt": "1,006",
    "img": "https://i.scdn.co/image/ab6761610000e5eba1ab78242c288873882867d7"
   },
   {
@@ -84,8 +84,8 @@
   },
   {
    "name": "kobore",
-   "plays": 689,
-   "plays_fmt": "689",
+   "plays": 693,
+   "plays_fmt": "693",
    "img": "https://i.scdn.co/image/ab6761610000e5ebd069894bd124f8ffb27e9c24"
   },
   {
@@ -234,8 +234,8 @@
   },
   {
    "name": "MAN WITH A MISSION",
-   "plays": 486,
-   "plays_fmt": "486",
+   "plays": 488,
+   "plays_fmt": "488",
    "img": "https://i.scdn.co/image/ab6761610000e5ebe30959e15d3719dc8d9ffe65"
   },
   {
@@ -563,6 +563,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5ebeadedb0cf2a489ca33090611"
   },
   {
+   "name": "Youmentbay",
+   "plays": 323,
+   "plays_fmt": "323",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb51d099e01631361e50ce714d"
+  },
+  {
    "name": "Chisa",
    "plays": 322,
    "plays_fmt": "322",
@@ -587,12 +593,6 @@
    "img": "https://i.scdn.co/image/ab67616d0000b273da67bfdd172efa62a5d3470c"
   },
   {
-   "name": "Youmentbay",
-   "plays": 319,
-   "plays_fmt": "319",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb51d099e01631361e50ce714d"
-  },
-  {
    "name": "yahyel",
    "plays": 319,
    "plays_fmt": "319",
@@ -611,6 +611,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb999c4e64ec6180a0810393f3"
   },
   {
+   "name": "Have a nice day!",
+   "plays": 315,
+   "plays_fmt": "315",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
+  },
+  {
    "name": "BAND-MAID",
    "plays": 314,
    "plays_fmt": "314",
@@ -621,12 +627,6 @@
    "plays": 313,
    "plays_fmt": "313",
    "img": "https://i.scdn.co/image/ab6761610000e5ebb37eb231f1029926a95f7cab"
-  },
-  {
-   "name": "Have a nice day!",
-   "plays": 313,
-   "plays_fmt": "313",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
   },
   {
    "name": "Glasgow",
@@ -708,8 +708,8 @@
   },
   {
    "name": "Black Boboi",
-   "plays": 297,
-   "plays_fmt": "297",
+   "plays": 299,
+   "plays_fmt": "299",
    "img": "https://i.scdn.co/image/ab6761610000e5eb173cb515bfb6ca8f05dc2aca"
   },
   {
@@ -791,16 +791,16 @@
    "img": null
   },
   {
+   "name": "BUDOU JUICE",
+   "plays": 280,
+   "plays_fmt": "280",
+   "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
+  },
+  {
    "name": "(yoru to)SAMPO",
    "plays": 279,
    "plays_fmt": "279",
    "img": "https://i.scdn.co/image/ab6761610000e5ebab458bf73950d79c2afe1249"
-  },
-  {
-   "name": "BUDOU JUICE",
-   "plays": 278,
-   "plays_fmt": "278",
-   "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
   },
   {
    "name": "POOL",
