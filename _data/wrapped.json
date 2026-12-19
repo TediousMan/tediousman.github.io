@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "year_label": "2026",
  "all": {
-  "total": 230531,
-  "total_fmt": "230,531",
+  "total": 230894,
+  "total_fmt": "230,894",
   "uniq_art": 7573,
   "uniq_art_fmt": "7,573",
-  "uniq_trk": 32171,
-  "uniq_trk_fmt": "32,171",
+  "uniq_trk": 32176,
+  "uniq_trk_fmt": "32,176",
   "start": "2018-03-06",
-  "end": "2026-12-18",
+  "end": "2026-12-19",
   "top_art": [
    {
     "artist": "chilldspot",
-    "plays": 1056,
-    "plays_fmt": "1,056",
+    "plays": 1058,
+    "plays_fmt": "1,058",
     "img": "https://i.scdn.co/image/ab6761610000e5ebfffcd64678af9f7b7bab7832",
     "pct": 100
    },
@@ -267,9 +267,9 @@
    },
    {
     "year": "2026",
-    "plays": 47444,
-    "plays_fmt": "47,444",
-    "pct": 88
+    "plays": 47807,
+    "plays_fmt": "47,807",
+    "pct": 89
    }
   ],
   "new_art_by_year": [
@@ -330,17 +330,17 @@
   ]
  },
  "year": {
-  "total": 47444,
-  "total_fmt": "47,444",
-  "uniq_art": 3107,
-  "uniq_art_fmt": "3,107",
-  "uniq_trk": 9413,
-  "uniq_trk_fmt": "9,413",
+  "total": 47807,
+  "total_fmt": "47,807",
+  "uniq_art": 3108,
+  "uniq_art_fmt": "3,108",
+  "uniq_trk": 9418,
+  "uniq_trk_fmt": "9,418",
   "top_art": [
    {
     "artist": "Ramblamp",
-    "plays": 302,
-    "plays_fmt": "302",
+    "plays": 304,
+    "plays_fmt": "304",
     "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf",
     "pct": 100
    },
@@ -349,12 +349,12 @@
     "plays": 290,
     "plays_fmt": "290",
     "img": "https://i.scdn.co/image/ab6761610000e5ebbf3b5b448f160ddf3cde6481",
-    "pct": 96
+    "pct": 95
    },
    {
     "artist": "BUDOU JUICE",
-    "plays": 280,
-    "plays_fmt": "280",
+    "plays": 282,
+    "plays_fmt": "282",
     "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f",
     "pct": 93
    },
@@ -366,6 +366,13 @@
     "pct": 85
    },
    {
+    "artist": "Home",
+    "plays": 256,
+    "plays_fmt": "256",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebcd501c1ff854e55bc7fbdf3d",
+    "pct": 84
+   },
+   {
     "artist": "the Wulongs",
     "plays": 255,
     "plays_fmt": "255",
@@ -373,18 +380,11 @@
     "pct": 84
    },
    {
-    "artist": "Home",
-    "plays": 254,
-    "plays_fmt": "254",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebcd501c1ff854e55bc7fbdf3d",
-    "pct": 84
-   },
-   {
     "artist": "uyuu",
-    "plays": 243,
-    "plays_fmt": "243",
+    "plays": 245,
+    "plays_fmt": "245",
     "img": "https://i.scdn.co/image/ab67616d0000b27381582c0fb8f5908a6aee7f3e",
-    "pct": 80
+    "pct": 81
    },
    {
     "artist": "あたまたんさん",
@@ -398,12 +398,12 @@
     "plays": 216,
     "plays_fmt": "216",
     "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
-    "pct": 72
+    "pct": 71
    },
    {
     "artist": "wanbed",
-    "plays": 211,
-    "plays_fmt": "211",
+    "plays": 212,
+    "plays_fmt": "212",
     "img": "https://i.scdn.co/image/ab6761610000e5eb015e59262813fcf812ddf659",
     "pct": 70
    }
@@ -426,8 +426,8 @@
    {
     "album": "HOME COLLECTION",
     "artist": "Home",
-    "plays": 246,
-    "plays_fmt": "246",
+    "plays": 248,
+    "plays_fmt": "248",
     "img": "https://lastfm.freetls.fastly.net/i/u/300x300/fba348d61a84ffd1694bac70d1a897a4.jpg"
    },
    {
@@ -440,15 +440,15 @@
    {
     "album": "BUDOU JUICE",
     "artist": "BUDOU JUICE",
-    "plays": 210,
-    "plays_fmt": "210",
+    "plays": 212,
+    "plays_fmt": "212",
     "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
    },
    {
     "album": "Nichijogamatakodamasuru",
     "artist": "Ramblamp",
-    "plays": 201,
-    "plays_fmt": "201",
+    "plays": 203,
+    "plays_fmt": "203",
     "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf"
    },
    {
@@ -514,8 +514,8 @@
    {
     "track": "浴槽",
     "artist": "夜標",
-    "plays": 76,
-    "plays_fmt": "76"
+    "plays": 78,
+    "plays_fmt": "78"
    },
    {
     "track": "shummin",
@@ -530,16 +530,16 @@
     "plays_fmt": "71"
    },
    {
-    "track": "way back",
-    "artist": "Kienai",
+    "track": "Panzamast",
+    "artist": "Tattletale",
     "plays": 67,
     "plays_fmt": "67"
    },
    {
-    "track": "banka",
-    "artist": "Quw",
-    "plays": 66,
-    "plays_fmt": "66"
+    "track": "way back",
+    "artist": "Kienai",
+    "plays": 67,
+    "plays_fmt": "67"
    }
   ],
   "by_month": [
@@ -611,91 +611,91 @@
    },
    {
     "month": "12",
-    "plays": 2040,
-    "plays_fmt": "2,040",
-    "pct": 37
+    "plays": 2403,
+    "plays_fmt": "2,403",
+    "pct": 44
    }
   ]
  },
  "week": {
-  "total": 398,
-  "total_fmt": "398",
-  "uniq_art": 179,
-  "uniq_art_fmt": "179",
-  "uniq_trk": 221,
-  "uniq_trk_fmt": "221",
-  "start": "12/12",
-  "end": "12/18",
+  "total": 715,
+  "total_fmt": "715",
+  "uniq_art": 324,
+  "uniq_art_fmt": "324",
+  "uniq_trk": 391,
+  "uniq_trk_fmt": "391",
+  "start": "12/13",
+  "end": "12/19",
   "top_art": [
    {
     "artist": "regret records",
-    "plays": 21,
-    "plays_fmt": "21",
+    "plays": 23,
+    "plays_fmt": "23",
     "img": "https://i.scdn.co/image/ab6761610000e5ebaf78028b0cebd375700107a4",
     "pct": 100
    },
    {
-    "artist": "リハビリたち",
-    "plays": 11,
-    "plays_fmt": "11",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
-    "pct": 52
-   },
-   {
     "artist": "niwa",
-    "plays": 10,
-    "plays_fmt": "10",
+    "plays": 15,
+    "plays_fmt": "15",
     "img": "https://i.scdn.co/image/ab67616d0000b273170b7f6a835015fc75ddf6c9",
-    "pct": 48
-   },
-   {
-    "artist": "Even if she kills me",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab67616d0000b273aba6eba4003c9de86a2fb4fd",
-    "pct": 38
+    "pct": 65
    },
    {
     "artist": "やさしいみらい",
-    "plays": 6,
-    "plays_fmt": "6",
+    "plays": 7,
+    "plays_fmt": "7",
     "img": "https://i.scdn.co/image/ab6761610000e5ebcd4eb66126f775a1d9cb1064",
-    "pct": 29
+    "pct": 30
    },
    {
-    "artist": "ステエションズ",
+    "artist": "オレンジスパイニクラブ",
     "plays": 6,
     "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebccfa1f550bd90e0334a3080b",
-    "pct": 29
+    "img": "https://i.scdn.co/image/ab6761610000e5eb79131b6dd6a2b6e9c4df4fb4",
+    "pct": 26
    },
    {
     "artist": "Fall of Tears",
     "plays": 5,
     "plays_fmt": "5",
     "img": "https://i.scdn.co/image/ab6761610000e5ebb1b34784a7410e5bd15edd80",
-    "pct": 24
+    "pct": 22
+   },
+   {
+    "artist": "Muque",
+    "plays": 5,
+    "plays_fmt": "5",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb5935d8ce7e18e228d8f4733f",
+    "pct": 22
+   },
+   {
+    "artist": "kobore",
+    "plays": 5,
+    "plays_fmt": "5",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebd069894bd124f8ffb27e9c24",
+    "pct": 22
    },
    {
     "artist": "ANABANTFULLS",
     "plays": 4,
     "plays_fmt": "4",
     "img": "https://i.scdn.co/image/ab6761610000e5ebcf051efa891c15282d4b4320",
-    "pct": 19
+    "pct": 17
    },
    {
-    "artist": "Black Boboi",
+    "artist": "Acle",
     "plays": 4,
     "plays_fmt": "4",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb173cb515bfb6ca8f05dc2aca",
-    "pct": 19
+    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
+    "pct": 17
    },
    {
-    "artist": "Have a nice day!",
+    "artist": "Appi",
     "plays": 4,
     "plays_fmt": "4",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe",
-    "pct": 19
+    "img": "https://i.scdn.co/image/ab6761610000e5eb81c4c98ebe33b4d67a2497e3",
+    "pct": 17
    }
   ],
   "top_alb": [
@@ -707,32 +707,32 @@
     "img": "https://i.scdn.co/image/ab67616d00001e023885d90620f5d9d7e86119f0"
    },
    {
-    "album": "自殺衝動の天使",
-    "artist": "リハビリたち",
-    "plays": 11,
-    "plays_fmt": "11",
-    "img": "https://i.scdn.co/image/ab67616d00001e02d7726d9f3d641488ce6d1493"
-   },
-   {
-    "album": "In your eyes",
-    "artist": "Even if she kills me",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab67616d00001e02aba6eba4003c9de86a2fb4fd"
-   },
-   {
     "album": "Moonlight On Water, Fever in Bloom.",
+    "artist": "niwa",
+    "plays": 9,
+    "plays_fmt": "9",
+    "img": "https://i.scdn.co/image/ab67616d00001e022315fc76512557be5487c84f"
+   },
+   {
+    "album": "Moonlight on water, fever in bloom.",
     "artist": "niwa",
     "plays": 6,
     "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab67616d00001e022315fc76512557be5487c84f"
    },
    {
-    "album": "light,right",
-    "artist": "ステエションズ",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e02371d9c5a7663c74efc13c35f"
+    "album": "GLHF",
+    "artist": "Muque",
+    "plays": 5,
+    "plays_fmt": "5",
+    "img": "https://i.scdn.co/image/ab67616d00001e02d93b2f706fcfb84e949f0bb6"
+   },
+   {
+    "album": "BUDOU JUICE",
+    "artist": "BUDOU JUICE",
+    "plays": 4,
+    "plays_fmt": "4",
+    "img": "https://i.scdn.co/image/ab67616d00001e0241a52876ab432b89a638827f"
    },
    {
     "album": "CLOUD NINE",
@@ -740,6 +740,13 @@
     "plays": 4,
     "plays_fmt": "4",
     "img": "https://i.scdn.co/image/ab67616d00001e029a4401e57b851a4accb0acd9"
+   },
+   {
+    "album": "Dialogue",
+    "artist": "Tide",
+    "plays": 4,
+    "plays_fmt": "4",
+    "img": "https://i.scdn.co/image/ab67616d00001e02e85c830b2517ba2cf403c7ef"
    },
    {
     "album": "EMBERS",
@@ -756,18 +763,11 @@
     "img": "https://i.scdn.co/image/ab67616d00001e02769206e902a7a3758bf8c17d"
    },
    {
-    "album": "Fushigi na Binsen",
-    "artist": "tenbin O",
+    "album": "Ghost Sequence",
+    "artist": "East of Eden",
     "plays": 4,
     "plays_fmt": "4",
-    "img": "https://i.scdn.co/image/ab67616d00001e0253753170a71b1ca7ab9f1b4e"
-   },
-   {
-    "album": "LIFE NOT BUZZ",
-    "artist": "ANABANTFULLS",
-    "plays": 4,
-    "plays_fmt": "4",
-    "img": "https://i.scdn.co/image/ab67616d00001e02aa062ed2bd9520de9ab285b6"
+    "img": "https://i.scdn.co/image/ab67616d00001e02cefbdeaec92a2454e7b57248"
    }
   ],
   "top_trk": [
@@ -784,61 +784,55 @@
     "plays_fmt": "4"
    },
    {
-    "track": "Reminiscence",
-    "artist": "Even if she kills me",
+    "track": "REM",
+    "artist": "Cry Baby",
     "plays": 4,
     "plays_fmt": "4"
    },
    {
-    "track": "ひかってみえた",
-    "artist": "ステエションズ",
+    "track": "pedal",
+    "artist": "COME FROM TINY",
     "plays": 4,
     "plays_fmt": "4"
    },
    {
-    "track": "kazemakase",
-    "artist": "Dolly Varden",
+    "track": "Alice Blue",
+    "artist": "niwa",
     "plays": 3,
     "plays_fmt": "3"
    },
    {
-    "track": "1989 - feat. GAN (岩田剛典)",
-    "artist": "I Don't Like Mondays.",
-    "plays": 2,
-    "plays_fmt": "2"
+    "track": "MnemophobiaMnemophobia",
+    "artist": "niwa",
+    "plays": 3,
+    "plays_fmt": "3"
    },
    {
-    "track": "52Hz",
-    "artist": "オレンジスパイニクラブ",
-    "plays": 2,
-    "plays_fmt": "2"
+    "track": "Never seen again",
+    "artist": "regret records",
+    "plays": 3,
+    "plays_fmt": "3"
    },
    {
-    "track": "AVERAGE",
-    "artist": "Eevee",
-    "plays": 2,
-    "plays_fmt": "2"
+    "track": "Otononai Seikatsu",
+    "artist": "niwa",
+    "plays": 3,
+    "plays_fmt": "3"
    },
    {
-    "track": "After Story",
-    "artist": "Fall of Tears",
-    "plays": 2,
-    "plays_fmt": "2"
+    "track": "Otononai seikatsu",
+    "artist": "niwa",
+    "plays": 3,
+    "plays_fmt": "3"
    },
    {
-    "track": "August",
-    "artist": "The Right",
-    "plays": 2,
-    "plays_fmt": "2"
+    "track": "PLAYBALL",
+    "artist": "Baka's",
+    "plays": 3,
+    "plays_fmt": "3"
    }
   ],
   "by_day": [
-   {
-    "day": "12/12",
-    "plays": 46,
-    "plays_fmt": "46",
-    "pct": 25
-   },
    {
     "day": "12/13",
     "plays": 0,
@@ -849,31 +843,37 @@
     "day": "12/14",
     "plays": 59,
     "plays_fmt": "59",
-    "pct": 33
+    "pct": 18
    },
    {
     "day": "12/15",
     "plays": 181,
     "plays_fmt": "181",
-    "pct": 100
+    "pct": 57
    },
    {
     "day": "12/16",
     "plays": 36,
     "plays_fmt": "36",
-    "pct": 20
+    "pct": 11
    },
    {
     "day": "12/17",
     "plays": 58,
     "plays_fmt": "58",
-    "pct": 32
+    "pct": 18
    },
    {
     "day": "12/18",
-    "plays": 18,
-    "plays_fmt": "18",
-    "pct": 10
+    "plays": 62,
+    "plays_fmt": "62",
+    "pct": 19
+   },
+   {
+    "day": "12/19",
+    "plays": 319,
+    "plays_fmt": "319",
+    "pct": 100
    }
   ]
  }
