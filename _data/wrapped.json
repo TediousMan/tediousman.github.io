@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "year_label": "2026",
  "all": {
-  "total": 230894,
-  "total_fmt": "230,894",
-  "uniq_art": 7573,
-  "uniq_art_fmt": "7,573",
-  "uniq_trk": 32176,
-  "uniq_trk_fmt": "32,176",
+  "total": 230945,
+  "total_fmt": "230,945",
+  "uniq_art": 7574,
+  "uniq_art_fmt": "7,574",
+  "uniq_trk": 32183,
+  "uniq_trk_fmt": "32,183",
   "start": "2018-03-06",
-  "end": "2026-12-19",
+  "end": "2026-12-20",
   "top_art": [
    {
     "artist": "chilldspot",
@@ -267,8 +267,8 @@
    },
    {
     "year": "2026",
-    "plays": 47807,
-    "plays_fmt": "47,807",
+    "plays": 47858,
+    "plays_fmt": "47,858",
     "pct": 89
    }
   ],
@@ -323,19 +323,19 @@
    },
    {
     "year": "2026",
-    "count": 1204,
-    "count_fmt": "1,204",
+    "count": 1205,
+    "count_fmt": "1,205",
     "pct": 50
    }
   ]
  },
  "year": {
-  "total": 47807,
-  "total_fmt": "47,807",
-  "uniq_art": 3108,
-  "uniq_art_fmt": "3,108",
-  "uniq_trk": 9418,
-  "uniq_trk_fmt": "9,418",
+  "total": 47858,
+  "total_fmt": "47,858",
+  "uniq_art": 3109,
+  "uniq_art_fmt": "3,109",
+  "uniq_trk": 9425,
+  "uniq_trk_fmt": "9,425",
   "top_art": [
    {
     "artist": "Ramblamp",
@@ -360,8 +360,8 @@
    },
    {
     "artist": "bedgravity",
-    "plays": 257,
-    "plays_fmt": "257",
+    "plays": 259,
+    "plays_fmt": "259",
     "img": "https://i.scdn.co/image/ab67616d0000b273d29467756d06ae5882d98238",
     "pct": 85
    },
@@ -419,8 +419,8 @@
    {
     "album": "Unmet Needs",
     "artist": "bedgravity",
-    "plays": 257,
-    "plays_fmt": "257",
+    "plays": 259,
+    "plays_fmt": "259",
     "img": "https://lastfm.freetls.fastly.net/i/u/300x300/d49e1932df6d076c99051c1c7fe957a4.jpg"
    },
    {
@@ -611,21 +611,21 @@
    },
    {
     "month": "12",
-    "plays": 2403,
-    "plays_fmt": "2,403",
-    "pct": 44
+    "plays": 2454,
+    "plays_fmt": "2,454",
+    "pct": 45
    }
   ]
  },
  "week": {
-  "total": 715,
-  "total_fmt": "715",
-  "uniq_art": 324,
-  "uniq_art_fmt": "324",
-  "uniq_trk": 391,
-  "uniq_trk_fmt": "391",
-  "start": "12/13",
-  "end": "12/19",
+  "total": 766,
+  "total_fmt": "766",
+  "uniq_art": 336,
+  "uniq_art_fmt": "336",
+  "uniq_trk": 417,
+  "uniq_trk_fmt": "417",
+  "start": "12/14",
+  "end": "12/20",
   "top_art": [
    {
     "artist": "regret records",
@@ -642,6 +642,13 @@
     "pct": 65
    },
    {
+    "artist": "madokazura",
+    "plays": 13,
+    "plays_fmt": "13",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb4d6d93b916da91f965116c37",
+    "pct": 57
+   },
+   {
     "artist": "やさしいみらい",
     "plays": 7,
     "plays_fmt": "7",
@@ -649,10 +656,24 @@
     "pct": 30
    },
    {
+    "artist": "Appi",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb81c4c98ebe33b4d67a2497e3",
+    "pct": 26
+   },
+   {
     "artist": "オレンジスパイニクラブ",
     "plays": 6,
     "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab6761610000e5eb79131b6dd6a2b6e9c4df4fb4",
+    "pct": 26
+   },
+   {
+    "artist": "コニシソウ",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb8a8d1476138797db277182d8",
     "pct": 26
    },
    {
@@ -675,27 +696,6 @@
     "plays_fmt": "5",
     "img": "https://i.scdn.co/image/ab6761610000e5ebd069894bd124f8ffb27e9c24",
     "pct": 22
-   },
-   {
-    "artist": "ANABANTFULLS",
-    "plays": 4,
-    "plays_fmt": "4",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebcf051efa891c15282d4b4320",
-    "pct": 17
-   },
-   {
-    "artist": "Acle",
-    "plays": 4,
-    "plays_fmt": "4",
-    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
-    "pct": 17
-   },
-   {
-    "artist": "Appi",
-    "plays": 4,
-    "plays_fmt": "4",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb81c4c98ebe33b4d67a2497e3",
-    "pct": 17
    }
   ],
   "top_alb": [
@@ -705,6 +705,13 @@
     "plays": 19,
     "plays_fmt": "19",
     "img": "https://i.scdn.co/image/ab67616d00001e023885d90620f5d9d7e86119f0"
+   },
+   {
+    "album": "last year",
+    "artist": "madokazura",
+    "plays": 13,
+    "plays_fmt": "13",
+    "img": "https://i.scdn.co/image/ab67616d00001e02f24cb5e75d99250392184b5d"
    },
    {
     "album": "Moonlight On Water, Fever in Bloom.",
@@ -719,6 +726,13 @@
     "plays": 6,
     "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab67616d00001e022315fc76512557be5487c84f"
+   },
+   {
+    "album": "コニシスペシャル",
+    "artist": "コニシソウ",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://i.scdn.co/image/ab67616d00001e028749950f07ab389ebfc40fda"
    },
    {
     "album": "GLHF",
@@ -754,20 +768,6 @@
     "plays": 4,
     "plays_fmt": "4",
     "img": "https://i.scdn.co/image/ab67616d00001e02d4e82c503fb282765834462e"
-   },
-   {
-    "album": "Flower Shower",
-    "artist": "Youmentbay",
-    "plays": 4,
-    "plays_fmt": "4",
-    "img": "https://i.scdn.co/image/ab67616d00001e02769206e902a7a3758bf8c17d"
-   },
-   {
-    "album": "Ghost Sequence",
-    "artist": "East of Eden",
-    "plays": 4,
-    "plays_fmt": "4",
-    "img": "https://i.scdn.co/image/ab67616d00001e02cefbdeaec92a2454e7b57248"
    }
   ],
   "top_trk": [
@@ -776,6 +776,18 @@
     "artist": "regret records",
     "plays": 19,
     "plays_fmt": "19"
+   },
+   {
+    "track": "Toumei Summer Bonus",
+    "artist": "madokazura",
+    "plays": 5,
+    "plays_fmt": "5"
+   },
+   {
+    "track": "Fixer",
+    "artist": "Appi",
+    "plays": 4,
+    "plays_fmt": "4"
    },
    {
     "track": "Flower Shower",
@@ -796,6 +808,18 @@
     "plays_fmt": "4"
    },
    {
+    "track": "ぷかぷか",
+    "artist": "コニシソウ",
+    "plays": 4,
+    "plays_fmt": "4"
+   },
+   {
+    "track": "出来損ない",
+    "artist": "もゆら",
+    "plays": 4,
+    "plays_fmt": "4"
+   },
+   {
     "track": "Alice Blue",
     "artist": "niwa",
     "plays": 3,
@@ -806,39 +830,9 @@
     "artist": "niwa",
     "plays": 3,
     "plays_fmt": "3"
-   },
-   {
-    "track": "Never seen again",
-    "artist": "regret records",
-    "plays": 3,
-    "plays_fmt": "3"
-   },
-   {
-    "track": "Otononai Seikatsu",
-    "artist": "niwa",
-    "plays": 3,
-    "plays_fmt": "3"
-   },
-   {
-    "track": "Otononai seikatsu",
-    "artist": "niwa",
-    "plays": 3,
-    "plays_fmt": "3"
-   },
-   {
-    "track": "PLAYBALL",
-    "artist": "Baka's",
-    "plays": 3,
-    "plays_fmt": "3"
    }
   ],
   "by_day": [
-   {
-    "day": "12/13",
-    "plays": 0,
-    "plays_fmt": "0",
-    "pct": 0
-   },
    {
     "day": "12/14",
     "plays": 59,
@@ -874,6 +868,12 @@
     "plays": 319,
     "plays_fmt": "319",
     "pct": 100
+   },
+   {
+    "day": "12/20",
+    "plays": 51,
+    "plays_fmt": "51",
+    "pct": 16
    }
   ]
  }
