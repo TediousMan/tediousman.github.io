@@ -120,14 +120,14 @@
   },
   {
    "name": "にしな",
-   "plays": 621,
-   "plays_fmt": "621",
+   "plays": 623,
+   "plays_fmt": "623",
    "img": "https://i.scdn.co/image/ab6761610000e5eb9c703e5ffc35530b42a70a8e"
   },
   {
    "name": "reGretGirl",
-   "plays": 606,
-   "plays_fmt": "606",
+   "plays": 608,
+   "plays_fmt": "608",
    "img": "https://i.scdn.co/image/ab6761610000e5eb003605944411f68127e75169"
   },
   {
@@ -281,16 +281,16 @@
    "img": "https://i.scdn.co/image/ab67616d0000b273b35a708fb4c4e9ccdbcc897c"
   },
   {
+   "name": "Home",
+   "plays": 456,
+   "plays_fmt": "456",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebcd501c1ff854e55bc7fbdf3d"
+  },
+  {
    "name": "WANIMA",
    "plays": 456,
    "plays_fmt": "456",
    "img": "https://i.scdn.co/image/ab6761610000e5eb37c85e7d09ce8668eab4a480"
-  },
-  {
-   "name": "Home",
-   "plays": 454,
-   "plays_fmt": "454",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebcd501c1ff854e55bc7fbdf3d"
   },
   {
    "name": "Village Man's Store",
@@ -324,8 +324,8 @@
   },
   {
    "name": "Dansa Med Dig",
-   "plays": 429,
-   "plays_fmt": "429",
+   "plays": 431,
+   "plays_fmt": "431",
    "img": "https://i.scdn.co/image/ab6761610000e5eb590cfa1ad794bf2697150167"
   },
   {
@@ -360,8 +360,8 @@
   },
   {
    "name": "GOHOBI",
-   "plays": 398,
-   "plays_fmt": "398",
+   "plays": 400,
+   "plays_fmt": "400",
    "img": "https://i.scdn.co/image/ab6761610000e5eb93311cae2f611f16a5d84e43"
   },
   {
@@ -384,8 +384,8 @@
   },
   {
    "name": "miida",
-   "plays": 384,
-   "plays_fmt": "384",
+   "plays": 386,
+   "plays_fmt": "386",
    "img": "https://i.scdn.co/image/ab67616d0000b273a10aefa900ad4a60773bd28e"
   },
   {
@@ -449,16 +449,16 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb13b71cf0b4e9aca839ca6c72"
   },
   {
+   "name": "アマイワナ",
+   "plays": 359,
+   "plays_fmt": "359",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb9fb815c98bc985868e689806"
+  },
+  {
    "name": "sancrib",
    "plays": 358,
    "plays_fmt": "358",
    "img": "https://i.scdn.co/image/ab6761610000e5eb4a8c57a013ac825eef0fb401"
-  },
-  {
-   "name": "アマイワナ",
-   "plays": 357,
-   "plays_fmt": "357",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb9fb815c98bc985868e689806"
   },
   {
    "name": "Furui Riho",
@@ -485,16 +485,16 @@
    "img": null
   },
   {
+   "name": "coldrain",
+   "plays": 347,
+   "plays_fmt": "347",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb790734bdee501b47713b4afe"
+  },
+  {
    "name": "Peanut Butters",
    "plays": 345,
    "plays_fmt": "345",
    "img": "https://i.scdn.co/image/ab6761610000e5eb015682d84efd18a8d00e8268"
-  },
-  {
-   "name": "coldrain",
-   "plays": 343,
-   "plays_fmt": "343",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb790734bdee501b47713b4afe"
   },
   {
    "name": "Yuinishio",
@@ -504,8 +504,8 @@
   },
   {
    "name": "Luby Sparks",
-   "plays": 334,
-   "plays_fmt": "334",
+   "plays": 336,
+   "plays_fmt": "336",
    "img": "https://i.scdn.co/image/ab6761610000e5eb99833843219af1cdc66223fc"
   },
   {
@@ -563,6 +563,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5ebeadedb0cf2a489ca33090611"
   },
   {
+   "name": "sawamay",
+   "plays": 324,
+   "plays_fmt": "324",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb400868142f0cb858d015c76d"
+  },
+  {
    "name": "Youmentbay",
    "plays": 323,
    "plays_fmt": "323",
@@ -573,12 +579,6 @@
    "plays": 322,
    "plays_fmt": "322",
    "img": "https://i.scdn.co/image/ab6761610000e5ebcc959cd12f18b2c2a2baa2c7"
-  },
-  {
-   "name": "sawamay",
-   "plays": 322,
-   "plays_fmt": "322",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb400868142f0cb858d015c76d"
   },
   {
    "name": "Aivy",
@@ -599,6 +599,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb9ff08ad4abc242feaf105f11"
   },
   {
+   "name": "Have a nice day!",
+   "plays": 317,
+   "plays_fmt": "317",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
+  },
+  {
    "name": "Miu Mau",
    "plays": 317,
    "plays_fmt": "317",
@@ -609,12 +615,6 @@
    "plays": 316,
    "plays_fmt": "316",
    "img": "https://i.scdn.co/image/ab6761610000e5eb999c4e64ec6180a0810393f3"
-  },
-  {
-   "name": "Have a nice day!",
-   "plays": 315,
-   "plays_fmt": "315",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
   },
   {
    "name": "BAND-MAID",
@@ -660,21 +660,21 @@
   },
   {
    "name": "omeme tenten",
+   "plays": 308,
+   "plays_fmt": "308",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb3b770c187b6a716a2eb91f1b"
+  },
+  {
+   "name": "Ramblamp",
    "plays": 306,
    "plays_fmt": "306",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb3b770c187b6a716a2eb91f1b"
+   "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf"
   },
   {
    "name": "Haruy",
    "plays": 304,
    "plays_fmt": "304",
    "img": "https://i.scdn.co/image/ab6761610000e5eb2c25588070d843e68a41d6f4"
-  },
-  {
-   "name": "Ramblamp",
-   "plays": 304,
-   "plays_fmt": "304",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf"
   },
   {
    "name": "the tiva",
@@ -707,21 +707,21 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb6b91739a5b0e997957fff733"
   },
   {
+   "name": "Black Boboi",
+   "plays": 301,
+   "plays_fmt": "301",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb173cb515bfb6ca8f05dc2aca"
+  },
+  {
    "name": "Hammer Head Shark",
    "plays": 300,
    "plays_fmt": "300",
    "img": "https://i.scdn.co/image/ab6761610000e5eb48ae5ff8e0c12b6f29837851"
   },
   {
-   "name": "Black Boboi",
-   "plays": 299,
-   "plays_fmt": "299",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb173cb515bfb6ca8f05dc2aca"
-  },
-  {
    "name": "Haruno",
-   "plays": 297,
-   "plays_fmt": "297",
+   "plays": 298,
+   "plays_fmt": "298",
    "img": "https://i.scdn.co/image/ab67616d0000b2731494a1e1507f8dbfbce8f2df"
   },
   {
@@ -750,8 +750,8 @@
   },
   {
    "name": "36km/h",
-   "plays": 289,
-   "plays_fmt": "289",
+   "plays": 290,
+   "plays_fmt": "290",
    "img": "https://i.scdn.co/image/ab6761610000e5eb8ffe1b4304fc8e392b97c2b7"
   },
   {
@@ -773,6 +773,12 @@
    "img": "https://i.scdn.co/image/ab67616d0000b2739522d7fafd953bddbddea2c9"
   },
   {
+   "name": "Regal Lily",
+   "plays": 283,
+   "plays_fmt": "283",
+   "img": null
+  },
+  {
    "name": "BUDOU JUICE",
    "plays": 282,
    "plays_fmt": "282",
@@ -791,15 +797,9 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb55300c7fa7dffdc1abd1fd39"
   },
   {
-   "name": "Regal Lily",
-   "plays": 281,
-   "plays_fmt": "281",
-   "img": null
-  },
-  {
    "name": "tenbin O",
-   "plays": 280,
-   "plays_fmt": "280",
+   "plays": 282,
+   "plays_fmt": "282",
    "img": "https://i.scdn.co/image/ab6761610000e5ebb146cdd0b2be813c4b411eb2"
   },
   {
