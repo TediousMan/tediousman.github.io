@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "year_label": "2026",
  "all": {
-  "total": 231526,
-  "total_fmt": "231,526",
-  "uniq_art": 7574,
-  "uniq_art_fmt": "7,574",
-  "uniq_trk": 32192,
-  "uniq_trk_fmt": "32,192",
+  "total": 231548,
+  "total_fmt": "231,548",
+  "uniq_art": 7577,
+  "uniq_art_fmt": "7,577",
+  "uniq_trk": 32197,
+  "uniq_trk_fmt": "32,197",
   "start": "2018-03-06",
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "top_art": [
    {
     "artist": "chilldspot",
@@ -267,8 +267,8 @@
    },
    {
     "year": "2026",
-    "plays": 48439,
-    "plays_fmt": "48,439",
+    "plays": 48461,
+    "plays_fmt": "48,461",
     "pct": 90
    }
   ],
@@ -323,19 +323,19 @@
    },
    {
     "year": "2026",
-    "count": 1205,
-    "count_fmt": "1,205",
+    "count": 1208,
+    "count_fmt": "1,208",
     "pct": 50
    }
   ]
  },
  "year": {
-  "total": 48439,
-  "total_fmt": "48,439",
-  "uniq_art": 3110,
-  "uniq_art_fmt": "3,110",
-  "uniq_trk": 9434,
-  "uniq_trk_fmt": "9,434",
+  "total": 48461,
+  "total_fmt": "48,461",
+  "uniq_art": 3113,
+  "uniq_art_fmt": "3,113",
+  "uniq_trk": 9439,
+  "uniq_trk_fmt": "9,439",
   "top_art": [
    {
     "artist": "Ramblamp",
@@ -611,21 +611,21 @@
    },
    {
     "month": "12",
-    "plays": 3035,
-    "plays_fmt": "3,035",
+    "plays": 3057,
+    "plays_fmt": "3,057",
     "pct": 56
    }
   ]
  },
  "week": {
-  "total": 1107,
-  "total_fmt": "1,107",
-  "uniq_art": 432,
-  "uniq_art_fmt": "432",
-  "uniq_trk": 575,
-  "uniq_trk_fmt": "575",
-  "start": "12/16",
-  "end": "12/22",
+  "total": 1093,
+  "total_fmt": "1,093",
+  "uniq_art": 423,
+  "uniq_art_fmt": "423",
+  "uniq_trk": 564,
+  "uniq_trk_fmt": "564",
+  "start": "12/17",
+  "end": "12/23",
   "top_art": [
    {
     "artist": "regret records",
@@ -642,6 +642,13 @@
     "pct": 74
    },
    {
+    "artist": "Dolente",
+    "plays": 16,
+    "plays_fmt": "16",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb4cec423c493855dd8301e171",
+    "pct": 70
+   },
+   {
     "artist": "madokazura",
     "plays": 15,
     "plays_fmt": "15",
@@ -650,10 +657,10 @@
    },
    {
     "artist": "uyuu",
-    "plays": 13,
-    "plays_fmt": "13",
+    "plays": 11,
+    "plays_fmt": "11",
     "img": "https://i.scdn.co/image/ab67616d0000b27381582c0fb8f5908a6aee7f3e",
-    "pct": 57
+    "pct": 48
    },
    {
     "artist": "吉凶わからず、",
@@ -689,13 +696,6 @@
     "plays_fmt": "8",
     "img": "https://i.scdn.co/image/ab6761610000e5eb6134c46ac4a95bd56752d940",
     "pct": 35
-   },
-   {
-    "artist": "Vidro",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab67616d0000b273328baf62cd09c6038a9c4046",
-    "pct": 35
    }
   ],
   "top_alb": [
@@ -705,6 +705,13 @@
     "plays": 19,
     "plays_fmt": "19",
     "img": "https://i.scdn.co/image/ab67616d00001e023885d90620f5d9d7e86119f0"
+   },
+   {
+    "album": "aether",
+    "artist": "Dolente",
+    "plays": 16,
+    "plays_fmt": "16",
+    "img": "https://i.scdn.co/image/ab67616d00001e02b03b88d2dd637fc44634cef1"
    },
    {
     "album": "last year",
@@ -761,13 +768,6 @@
     "plays": 6,
     "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab67616d00001e02f18eb00cb94e550df1eaa95f"
-   },
-   {
-    "album": "On the Verge",
-    "artist": "Vidro",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e0276c4dee1cdd37bfeaabbe01d"
    }
   ],
   "top_trk": [
@@ -778,6 +778,18 @@
     "plays_fmt": "19"
    },
    {
+    "track": "Aether",
+    "artist": "Dolente",
+    "plays": 8,
+    "plays_fmt": "8"
+   },
+   {
+    "track": "aether",
+    "artist": "Dolente",
+    "plays": 8,
+    "plays_fmt": "8"
+   },
+   {
     "track": "煙のパラソル",
     "artist": "吉凶わからず、",
     "plays": 6,
@@ -786,12 +798,6 @@
    {
     "track": "Toumei Summer Bonus",
     "artist": "madokazura",
-    "plays": 5,
-    "plays_fmt": "5"
-   },
-   {
-    "track": "サンセット・クルージング",
-    "artist": "やさしいみらい",
     "plays": 5,
     "plays_fmt": "5"
    },
@@ -824,21 +830,9 @@
     "artist": "Appi",
     "plays": 4,
     "plays_fmt": "4"
-   },
-   {
-    "track": "Flower Shower",
-    "artist": "Youmentbay",
-    "plays": 4,
-    "plays_fmt": "4"
    }
   ],
   "by_day": [
-   {
-    "day": "12/16",
-    "plays": 36,
-    "plays_fmt": "36",
-    "pct": 11
-   },
    {
     "day": "12/17",
     "plays": 58,
@@ -874,6 +868,12 @@
     "plays": 253,
     "plays_fmt": "253",
     "pct": 79
+   },
+   {
+    "day": "12/23",
+    "plays": 22,
+    "plays_fmt": "22",
+    "pct": 7
    }
   ]
  }
