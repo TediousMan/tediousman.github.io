@@ -1,7 +1,7 @@
 {
  "count": 150,
- "total_artists": 7577,
- "total_artists_fmt": "7,577",
+ "total_artists": 7579,
+ "total_artists_fmt": "7,579",
  "missing_img": 9,
  "artists": [
   {
@@ -120,14 +120,14 @@
   },
   {
    "name": "にしな",
-   "plays": 623,
-   "plays_fmt": "623",
+   "plays": 625,
+   "plays_fmt": "625",
    "img": "https://i.scdn.co/image/ab6761610000e5eb9c703e5ffc35530b42a70a8e"
   },
   {
    "name": "reGretGirl",
-   "plays": 608,
-   "plays_fmt": "608",
+   "plays": 609,
+   "plays_fmt": "609",
    "img": "https://i.scdn.co/image/ab6761610000e5eb003605944411f68127e75169"
   },
   {
@@ -222,8 +222,8 @@
   },
   {
    "name": "She Her Her Hers",
-   "plays": 503,
-   "plays_fmt": "503",
+   "plays": 505,
+   "plays_fmt": "505",
    "img": "https://i.scdn.co/image/ab6761610000e5eb5fe5ee6bd8fd6210eb70004b"
   },
   {
@@ -239,16 +239,16 @@
    "img": "https://i.scdn.co/image/ab6761610000e5ebe30959e15d3719dc8d9ffe65"
   },
   {
+   "name": "レイラ",
+   "plays": 481,
+   "plays_fmt": "481",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb5a7ae7ae77a6230eb4107638"
+  },
+  {
    "name": "sayonarablue",
    "plays": 479,
    "plays_fmt": "479",
    "img": "https://i.scdn.co/image/ab6761610000e5ebfb23ff17a481e5acdf40b64d"
-  },
-  {
-   "name": "レイラ",
-   "plays": 479,
-   "plays_fmt": "479",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb5a7ae7ae77a6230eb4107638"
   },
   {
    "name": "Genie High",
@@ -282,8 +282,8 @@
   },
   {
    "name": "Home",
-   "plays": 456,
-   "plays_fmt": "456",
+   "plays": 458,
+   "plays_fmt": "458",
    "img": "https://i.scdn.co/image/ab6761610000e5ebcd501c1ff854e55bc7fbdf3d"
   },
   {
@@ -371,6 +371,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb7f8973aeb4176e61b0cec158"
   },
   {
+   "name": "miida",
+   "plays": 390,
+   "plays_fmt": "390",
+   "img": "https://i.scdn.co/image/ab67616d0000b273a10aefa900ad4a60773bd28e"
+  },
+  {
    "name": "sucola",
    "plays": 390,
    "plays_fmt": "390",
@@ -383,10 +389,10 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb3ac8e8114680356ca222ffa9"
   },
   {
-   "name": "miida",
-   "plays": 386,
-   "plays_fmt": "386",
-   "img": "https://i.scdn.co/image/ab67616d0000b273a10aefa900ad4a60773bd28e"
+   "name": "kiki vivi lily",
+   "plays": 382,
+   "plays_fmt": "382",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebfe3b6188abc328838969e7c5"
   },
   {
    "name": "vivid undress",
@@ -399,12 +405,6 @@
    "plays": 382,
    "plays_fmt": "382",
    "img": "https://i.scdn.co/image/ab6761610000e5eba388e0bb3eec78261dec8233"
-  },
-  {
-   "name": "kiki vivi lily",
-   "plays": 380,
-   "plays_fmt": "380",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebfe3b6188abc328838969e7c5"
   },
   {
    "name": "ego apartment",
@@ -504,8 +504,8 @@
   },
   {
    "name": "Luby Sparks",
-   "plays": 336,
-   "plays_fmt": "336",
+   "plays": 338,
+   "plays_fmt": "338",
    "img": "https://i.scdn.co/image/ab6761610000e5eb99833843219af1cdc66223fc"
   },
   {
@@ -587,6 +587,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb0cf9b730ba1e4da175a3485b"
   },
   {
+   "name": "Have a nice day!",
+   "plays": 319,
+   "plays_fmt": "319",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
+  },
+  {
    "name": "Pavilion",
    "plays": 319,
    "plays_fmt": "319",
@@ -599,22 +605,16 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb9ff08ad4abc242feaf105f11"
   },
   {
-   "name": "Have a nice day!",
-   "plays": 317,
-   "plays_fmt": "317",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
+   "name": "DurdN",
+   "plays": 318,
+   "plays_fmt": "318",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb999c4e64ec6180a0810393f3"
   },
   {
    "name": "Miu Mau",
    "plays": 317,
    "plays_fmt": "317",
    "img": "https://i.scdn.co/image/ab67616d0000b273f7450eb7f1ad638f0665d298"
-  },
-  {
-   "name": "DurdN",
-   "plays": 316,
-   "plays_fmt": "316",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb999c4e64ec6180a0810393f3"
   },
   {
    "name": "BAND-MAID",
@@ -653,6 +653,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5ebad1458fe213f198f7b11d1d4"
   },
   {
+   "name": "Ramblamp",
+   "plays": 308,
+   "plays_fmt": "308",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf"
+  },
+  {
    "name": "Stereogirl",
    "plays": 308,
    "plays_fmt": "308",
@@ -663,12 +669,6 @@
    "plays": 308,
    "plays_fmt": "308",
    "img": "https://i.scdn.co/image/ab6761610000e5eb3b770c187b6a716a2eb91f1b"
-  },
-  {
-   "name": "Ramblamp",
-   "plays": 306,
-   "plays_fmt": "306",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf"
   },
   {
    "name": "Haruy",
@@ -701,6 +701,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc"
   },
   {
+   "name": "Hammer Head Shark",
+   "plays": 302,
+   "plays_fmt": "302",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb48ae5ff8e0c12b6f29837851"
+  },
+  {
    "name": "YONA YONA WEEKENDERS",
    "plays": 302,
    "plays_fmt": "302",
@@ -711,12 +717,6 @@
    "plays": 301,
    "plays_fmt": "301",
    "img": "https://i.scdn.co/image/ab6761610000e5eb173cb515bfb6ca8f05dc2aca"
-  },
-  {
-   "name": "Hammer Head Shark",
-   "plays": 300,
-   "plays_fmt": "300",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb48ae5ff8e0c12b6f29837851"
   },
   {
    "name": "Haruno",
@@ -761,6 +761,18 @@
    "img": null
   },
   {
+   "name": "Regal Lily",
+   "plays": 285,
+   "plays_fmt": "285",
+   "img": null
+  },
+  {
+   "name": "BUDOU JUICE",
+   "plays": 284,
+   "plays_fmt": "284",
+   "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
+  },
+  {
    "name": "EASTOKLAB",
    "plays": 284,
    "plays_fmt": "284",
@@ -773,16 +785,10 @@
    "img": "https://i.scdn.co/image/ab67616d0000b2739522d7fafd953bddbddea2c9"
   },
   {
-   "name": "Regal Lily",
-   "plays": 283,
-   "plays_fmt": "283",
-   "img": null
-  },
-  {
-   "name": "BUDOU JUICE",
-   "plays": 282,
-   "plays_fmt": "282",
-   "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
+   "name": "tenbin O",
+   "plays": 284,
+   "plays_fmt": "284",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebb146cdd0b2be813c4b411eb2"
   },
   {
    "name": "Blumepopo",
@@ -795,12 +801,6 @@
    "plays": 282,
    "plays_fmt": "282",
    "img": "https://i.scdn.co/image/ab6761610000e5eb55300c7fa7dffdc1abd1fd39"
-  },
-  {
-   "name": "tenbin O",
-   "plays": 282,
-   "plays_fmt": "282",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebb146cdd0b2be813c4b411eb2"
   },
   {
    "name": "(yoru to)SAMPO",
@@ -875,6 +875,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5ebd88c7b32093b5add57bdfb97"
   },
   {
+   "name": "The Nuggets",
+   "plays": 264,
+   "plays_fmt": "264",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb936ea379edf0a260775ef03c"
+  },
+  {
    "name": "レルエ",
    "plays": 264,
    "plays_fmt": "264",
@@ -897,12 +903,6 @@
    "plays": 263,
    "plays_fmt": "263",
    "img": "https://i.scdn.co/image/ab6761610000e5ebd9ac40494bf7ddbcc5c2c692"
-  },
-  {
-   "name": "The Nuggets",
-   "plays": 263,
-   "plays_fmt": "263",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb936ea379edf0a260775ef03c"
   }
  ]
 }

@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "year_label": "2026",
  "all": {
-  "total": 231548,
-  "total_fmt": "231,548",
-  "uniq_art": 7577,
-  "uniq_art_fmt": "7,577",
-  "uniq_trk": 32197,
-  "uniq_trk_fmt": "32,197",
+  "total": 231816,
+  "total_fmt": "231,816",
+  "uniq_art": 7579,
+  "uniq_art_fmt": "7,579",
+  "uniq_trk": 32204,
+  "uniq_trk_fmt": "32,204",
   "start": "2018-03-06",
-  "end": "2026-12-23",
+  "end": "2026-12-24",
   "top_art": [
    {
     "artist": "chilldspot",
@@ -267,8 +267,8 @@
    },
    {
     "year": "2026",
-    "plays": 48461,
-    "plays_fmt": "48,461",
+    "plays": 48729,
+    "plays_fmt": "48,729",
     "pct": 90
    }
   ],
@@ -323,24 +323,24 @@
    },
    {
     "year": "2026",
-    "count": 1208,
-    "count_fmt": "1,208",
+    "count": 1210,
+    "count_fmt": "1,210",
     "pct": 50
    }
   ]
  },
  "year": {
-  "total": 48461,
-  "total_fmt": "48,461",
-  "uniq_art": 3113,
-  "uniq_art_fmt": "3,113",
-  "uniq_trk": 9439,
-  "uniq_trk_fmt": "9,439",
+  "total": 48729,
+  "total_fmt": "48,729",
+  "uniq_art": 3115,
+  "uniq_art_fmt": "3,115",
+  "uniq_trk": 9446,
+  "uniq_trk_fmt": "9,446",
   "top_art": [
    {
     "artist": "Ramblamp",
-    "plays": 306,
-    "plays_fmt": "306",
+    "plays": 308,
+    "plays_fmt": "308",
     "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf",
     "pct": 100
    },
@@ -349,19 +349,19 @@
     "plays": 291,
     "plays_fmt": "291",
     "img": "https://i.scdn.co/image/ab6761610000e5ebbf3b5b448f160ddf3cde6481",
-    "pct": 95
+    "pct": 94
    },
    {
     "artist": "BUDOU JUICE",
-    "plays": 282,
-    "plays_fmt": "282",
+    "plays": 284,
+    "plays_fmt": "284",
     "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f",
     "pct": 92
    },
    {
     "artist": "Home",
-    "plays": 260,
-    "plays_fmt": "260",
+    "plays": 262,
+    "plays_fmt": "262",
     "img": "https://i.scdn.co/image/ab6761610000e5ebcd501c1ff854e55bc7fbdf3d",
     "pct": 85
    },
@@ -370,7 +370,7 @@
     "plays": 259,
     "plays_fmt": "259",
     "img": "https://i.scdn.co/image/ab67616d0000b273d29467756d06ae5882d98238",
-    "pct": 85
+    "pct": 84
    },
    {
     "artist": "the Wulongs",
@@ -384,7 +384,7 @@
     "plays": 254,
     "plays_fmt": "254",
     "img": "https://i.scdn.co/image/ab67616d0000b27381582c0fb8f5908a6aee7f3e",
-    "pct": 83
+    "pct": 82
    },
    {
     "artist": "あたまたんさん",
@@ -395,8 +395,8 @@
    },
    {
     "artist": "リハビリたち",
-    "plays": 220,
-    "plays_fmt": "220",
+    "plays": 222,
+    "plays_fmt": "222",
     "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
     "pct": 72
    },
@@ -405,7 +405,7 @@
     "plays": 214,
     "plays_fmt": "214",
     "img": "https://i.scdn.co/image/ab6761610000e5eb015e59262813fcf812ddf659",
-    "pct": 70
+    "pct": 69
    }
   ],
   "top_alb": [
@@ -426,8 +426,8 @@
    {
     "album": "HOME COLLECTION",
     "artist": "Home",
-    "plays": 250,
-    "plays_fmt": "250",
+    "plays": 252,
+    "plays_fmt": "252",
     "img": "https://lastfm.freetls.fastly.net/i/u/300x300/fba348d61a84ffd1694bac70d1a897a4.jpg"
    },
    {
@@ -440,15 +440,15 @@
    {
     "album": "BUDOU JUICE",
     "artist": "BUDOU JUICE",
-    "plays": 212,
-    "plays_fmt": "212",
+    "plays": 214,
+    "plays_fmt": "214",
     "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
    },
    {
     "album": "Nichijogamatakodamasuru",
     "artist": "Ramblamp",
-    "plays": 205,
-    "plays_fmt": "205",
+    "plays": 207,
+    "plays_fmt": "207",
     "img": "https://i.scdn.co/image/ab6761610000e5eb78187d5d6f5152ad08bf7dbf"
    },
    {
@@ -475,8 +475,8 @@
    {
     "album": "Landscapes Entwined",
     "artist": "ue",
-    "plays": 187,
-    "plays_fmt": "187",
+    "plays": 189,
+    "plays_fmt": "189",
     "img": "https://lastfm.freetls.fastly.net/i/u/300x300/f2b935a3f4b57eaa918ebd81e5490650.jpg"
    }
   ],
@@ -611,107 +611,107 @@
    },
    {
     "month": "12",
-    "plays": 3057,
-    "plays_fmt": "3,057",
-    "pct": 56
+    "plays": 3325,
+    "plays_fmt": "3,325",
+    "pct": 61
    }
   ]
  },
  "week": {
-  "total": 1093,
-  "total_fmt": "1,093",
-  "uniq_art": 423,
-  "uniq_art_fmt": "423",
-  "uniq_trk": 564,
-  "uniq_trk_fmt": "564",
-  "start": "12/17",
-  "end": "12/23",
+  "total": 1303,
+  "total_fmt": "1,303",
+  "uniq_art": 477,
+  "uniq_art_fmt": "477",
+  "uniq_trk": 651,
+  "uniq_trk_fmt": "651",
+  "start": "12/18",
+  "end": "12/24",
   "top_art": [
    {
-    "artist": "regret records",
-    "plays": 23,
-    "plays_fmt": "23",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebaf78028b0cebd375700107a4",
+    "artist": "Dolente",
+    "plays": 20,
+    "plays_fmt": "20",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb4cec423c493855dd8301e171",
     "pct": 100
    },
    {
-    "artist": "niwa",
-    "plays": 17,
-    "plays_fmt": "17",
-    "img": "https://i.scdn.co/image/ab67616d0000b273170b7f6a835015fc75ddf6c9",
-    "pct": 74
-   },
-   {
-    "artist": "Dolente",
-    "plays": 16,
-    "plays_fmt": "16",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb4cec423c493855dd8301e171",
-    "pct": 70
+    "artist": "regret records",
+    "plays": 18,
+    "plays_fmt": "18",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebaf78028b0cebd375700107a4",
+    "pct": 90
    },
    {
     "artist": "madokazura",
     "plays": 15,
     "plays_fmt": "15",
     "img": "https://i.scdn.co/image/ab6761610000e5eb4d6d93b916da91f965116c37",
-    "pct": 65
+    "pct": 75
+   },
+   {
+    "artist": "Looisbos",
+    "plays": 12,
+    "plays_fmt": "12",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb0df7227b69a114852fd64f9a",
+    "pct": 60
    },
    {
     "artist": "uyuu",
     "plays": 11,
     "plays_fmt": "11",
     "img": "https://i.scdn.co/image/ab67616d0000b27381582c0fb8f5908a6aee7f3e",
-    "pct": 48
+    "pct": 55
+   },
+   {
+    "artist": "Ivy",
+    "plays": 10,
+    "plays_fmt": "10",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb0b53a4f54aca500c7de187e5",
+    "pct": 50
    },
    {
     "artist": "吉凶わからず、",
     "plays": 10,
     "plays_fmt": "10",
     "img": "https://i.scdn.co/image/ab6761610000e5eba56f1a7fa93d2ddfb43bebb4",
-    "pct": 43
+    "pct": 50
    },
    {
-    "artist": "EverBrighteller",
+    "artist": "Acle",
     "plays": 8,
     "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb503dcd9fd679892ccbc7fc71",
-    "pct": 35
+    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
+    "pct": 40
    },
    {
-    "artist": "Ivy",
+    "artist": "AoOo",
     "plays": 8,
     "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb0b53a4f54aca500c7de187e5",
-    "pct": 35
+    "img": "https://i.scdn.co/image/ab6761610000e5eb6b83976886f493f6789bb911",
+    "pct": 40
    },
    {
-    "artist": "Looisbos",
+    "artist": "Appi",
     "plays": 8,
     "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb0df7227b69a114852fd64f9a",
-    "pct": 35
-   },
-   {
-    "artist": "Rummy Nose Tetra",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb6134c46ac4a95bd56752d940",
-    "pct": 35
+    "img": "https://i.scdn.co/image/ab6761610000e5eb81c4c98ebe33b4d67a2497e3",
+    "pct": 40
    }
   ],
   "top_alb": [
    {
-    "album": "Landscape",
-    "artist": "regret records",
-    "plays": 19,
-    "plays_fmt": "19",
-    "img": "https://i.scdn.co/image/ab67616d00001e023885d90620f5d9d7e86119f0"
-   },
-   {
     "album": "aether",
     "artist": "Dolente",
+    "plays": 20,
+    "plays_fmt": "20",
+    "img": "https://i.scdn.co/image/ab67616d00001e02b03b88d2dd637fc44634cef1"
+   },
+   {
+    "album": "Landscape",
+    "artist": "regret records",
     "plays": 16,
     "plays_fmt": "16",
-    "img": "https://i.scdn.co/image/ab67616d00001e02b03b88d2dd637fc44634cef1"
+    "img": "https://i.scdn.co/image/ab67616d00001e023885d90620f5d9d7e86119f0"
    },
    {
     "album": "last year",
@@ -721,18 +721,46 @@
     "img": "https://i.scdn.co/image/ab67616d00001e02f24cb5e75d99250392184b5d"
    },
    {
-    "album": "Moonlight On Water, Fever in Bloom.",
-    "artist": "niwa",
-    "plays": 10,
-    "plays_fmt": "10",
-    "img": "https://i.scdn.co/image/ab67616d00001e022315fc76512557be5487c84f"
+    "album": "Groceries",
+    "artist": "Looisbos",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab67616d00001e02a71e8bbd1bbc184d92be0c60"
    },
    {
-    "album": "Moonlight on water, fever in bloom.",
-    "artist": "niwa",
+    "album": "Rooom",
+    "artist": "AoOo",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab67616d00001e021a7205e3bcfbe4aa80d87c7c"
+   },
+   {
+    "album": "reason for being",
+    "artist": "Ivy",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab67616d00001e0295ba8350bbe8fa84b7c0f768"
+   },
+   {
+    "album": "ko-en",
+    "artist": "砂場泥棒",
     "plays": 7,
     "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab67616d00001e022315fc76512557be5487c84f"
+    "img": "https://i.scdn.co/image/ab67616d00001e02959b507fecd61a57d63ab98b"
+   },
+   {
+    "album": "A CALL FROM BEYOND",
+    "artist": "miida",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://i.scdn.co/image/ab67616d00001e02bb17a6b9dd52137e9798c5cd"
+   },
+   {
+    "album": "All Live Under Some Sort of Curse",
+    "artist": "The Boring Tapes",
+    "plays": 6,
+    "plays_fmt": "6",
+    "img": "https://i.scdn.co/image/ab67616d00001e02ffd9b040c131d12e76488407"
    },
    {
     "album": "DEXTER",
@@ -740,54 +768,50 @@
     "plays": 6,
     "plays_fmt": "6",
     "img": "https://i.scdn.co/image/ab67616d00001e021e0d522ad463ecc66d7724e5"
-   },
-   {
-    "album": "GOLD",
-    "artist": "EverBrighteller",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e02647d0d3e1cb9a170fd9b0e00"
-   },
-   {
-    "album": "Groceries",
-    "artist": "Looisbos",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e02a71e8bbd1bbc184d92be0c60"
-   },
-   {
-    "album": "Missing",
-    "artist": "Kawabe Moto",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e027a49a42cc4457aa8b862a55a"
-   },
-   {
-    "album": "Neo Retro Pops",
-    "artist": "Rip van cats",
-    "plays": 6,
-    "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e02f18eb00cb94e550df1eaa95f"
    }
   ],
   "top_trk": [
    {
     "track": "Landscape",
     "artist": "regret records",
-    "plays": 19,
-    "plays_fmt": "19"
+    "plays": 16,
+    "plays_fmt": "16"
    },
    {
     "track": "Aether",
     "artist": "Dolente",
-    "plays": 8,
-    "plays_fmt": "8"
+    "plays": 10,
+    "plays_fmt": "10"
    },
    {
     "track": "aether",
     "artist": "Dolente",
-    "plays": 8,
-    "plays_fmt": "8"
+    "plays": 10,
+    "plays_fmt": "10"
+   },
+   {
+    "track": "Chocolate",
+    "artist": "Ramblamp",
+    "plays": 6,
+    "plays_fmt": "6"
+   },
+   {
+    "track": "Left In Me",
+    "artist": "Cindr",
+    "plays": 6,
+    "plays_fmt": "6"
+   },
+   {
+    "track": "TORYANSE",
+    "artist": "Yutaka Furukawa",
+    "plays": 6,
+    "plays_fmt": "6"
+   },
+   {
+    "track": "Teenage",
+    "artist": "Looisbos",
+    "plays": 6,
+    "plays_fmt": "6"
    },
    {
     "track": "煙のパラソル",
@@ -802,43 +826,13 @@
     "plays_fmt": "5"
    },
    {
-    "track": "Bloodflowers",
-    "artist": "norké",
-    "plays": 4,
-    "plays_fmt": "4"
-   },
-   {
-    "track": "Bone",
-    "artist": "砂場泥棒",
-    "plays": 4,
-    "plays_fmt": "4"
-   },
-   {
-    "track": "Calling",
-    "artist": "nikolaschka",
-    "plays": 4,
-    "plays_fmt": "4"
-   },
-   {
-    "track": "Chocolate",
-    "artist": "Ramblamp",
-    "plays": 4,
-    "plays_fmt": "4"
-   },
-   {
-    "track": "Fixer",
-    "artist": "Appi",
-    "plays": 4,
-    "plays_fmt": "4"
+    "track": "サンセット・クルージング",
+    "artist": "やさしいみらい",
+    "plays": 5,
+    "plays_fmt": "5"
    }
   ],
   "by_day": [
-   {
-    "day": "12/17",
-    "plays": 58,
-    "plays_fmt": "58",
-    "pct": 18
-   },
    {
     "day": "12/18",
     "plays": 62,
@@ -871,9 +865,15 @@
    },
    {
     "day": "12/23",
-    "plays": 22,
-    "plays_fmt": "22",
-    "pct": 7
+    "plays": 86,
+    "plays_fmt": "86",
+    "pct": 27
+   },
+   {
+    "day": "12/24",
+    "plays": 204,
+    "plays_fmt": "204",
+    "pct": 64
    }
   ]
  }
