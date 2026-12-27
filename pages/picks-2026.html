@@ -46,14 +46,14 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   #pkClear[hidden]{ display:none; }
 
   /* 封面牆 */
-  .pk-list{ display:grid; grid-template-columns:repeat(auto-fill,minmax(148px,1fr)); gap:28px 18px; padding:28px 0 40px; }
+  .pk-list{ display:grid; grid-template-columns:repeat(auto-fill,minmax(176px,1fr)); gap:30px 18px; padding:28px 0 40px; }
   .pk-r{ display:block; text-align:center; color:var(--pk-ink); font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans TC",sans-serif; line-height:1.45; border-radius:4px; }
   .pk-r img, .pk-ph{ display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:4px; background:#262626; transition:transform .2s; }
   .pk-ph{ display:grid; place-items:center; font-size:21px; color:var(--pk-blue2); background:linear-gradient(135deg,#2a2f36,#1e2126); }
   .pk-r:hover img, .pk-r:hover .pk-ph{ transform:translateY(-4px); }
   .pk-r p{ display:flex; flex-wrap:wrap; gap:0 8px; align-items:center; justify-content:center; margin:10px 0 4px; font-size:13.5px; color:var(--pk-dim); font-variant-numeric:tabular-nums; }
   .pk-r p b{ font-weight:500; color:var(--c); }
-  .pk-r strong, .pk-r > span{ display:block; overflow-wrap:anywhere; }
+  .pk-r strong, .pk-r > span{ display:block; overflow-wrap:anywhere; text-wrap:balance; word-break:auto-phrase; }
   .pk-r strong{ color:var(--pk-head); font-weight:700; }
   .pk-r > span{ font-size:15px; color:var(--pk-ink); }
   .pk-links{ display:flex; align-items:center; justify-content:center; gap:4px; margin-top:2px; font-size:13.5px; }
@@ -138,6 +138,18 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
       + (r.apple ? icon('am', '#fa5a6e', 'https://music.apple.com/tw/album/' + r.apple, name, 'Apple Music') : '')
       + `</div></div>`;
   }
+  // 名字太長排不進一行時，把那一行字稍微縮小（最小 13px）；還是放不下才換行
+  function fitText() {
+    var els = document.querySelectorAll('.pk-r strong, .pk-r > span');
+    els.forEach(function (e) { e.style.fontSize = ''; e.style.whiteSpace = 'nowrap'; });
+    var m = Array.from(els, function (e) { return [e.clientWidth, e.scrollWidth, parseFloat(getComputedStyle(e).fontSize)]; });
+    els.forEach(function (e, i) {
+      var need = Math.floor(m[i][2] * m[i][0] / m[i][1] * 10) / 10 - .1;
+      if (m[i][1] > m[i][0] && need >= 13) e.style.fontSize = need + 'px';
+      if (m[i][1] <= m[i][0] || need < 13) e.style.whiteSpace = '';
+    });
+  }
+
   function show(r) { return hit(r) && (!st.m || r.m === st.m); }
   function draw() {
     $('pkYear').innerHTML = months.map(function (m) {
@@ -156,6 +168,7 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
     if (st.desc) x.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
     x = x.filter(function (r) { return r.date; }).concat(x.filter(function (r) { return !r.date; }));
     $('pkList').innerHTML = x.map(card).join('') || '<p class="pk-none">沒有符合的作品，換個關鍵字、類型或月份試試。</p>';
+    fitText();
   }
   $('pkQ').addEventListener('input', function (e) { st.q = e.target.value; draw(); });
   $('pkTypes').addEventListener('click', function (e) {
@@ -168,7 +181,8 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
     st.m = st.m === +b.dataset.m ? 0 : +b.dataset.m; draw(); $('pkYear').querySelector('[data-m="' + b.dataset.m + '"]').focus({ preventScroll: true });
   });
   $('pkClear').addEventListener('click', function () { st.m = 0; draw(); $('pkSort').focus({ preventScroll: true }); });
-  addEventListener('resize', fit);
+  addEventListener('resize', function () { fit(); fitText(); });
+  if (document.fonts) document.fonts.ready.then(fitText);
   draw(); fit();
 })();
 </script>
