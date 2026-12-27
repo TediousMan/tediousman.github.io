@@ -15,9 +15,9 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   .pk :focus-visible{ outline:2px solid var(--pk-blue2); outline-offset:2px; }
 
   /* 頁首與年度封面條 */
-  .pk h1{ font-size:clamp(27px,6vw,46px); line-height:1.25; text-wrap:balance; margin:0; color:var(--pk-head); }
-  .pk-lede{ margin:12px 0 0; max-width:42em; }
-  .pk-up{ margin:4px 0 0; color:var(--pk-dim); font-size:14px; }
+  .pk h1{ font-size:clamp(27px,6vw,46px); line-height:1.25; text-wrap:balance; text-align:center; margin:0; color:var(--pk-head); }
+  .pk-lede{ margin:12px auto 0; max-width:42em; text-align:center; text-wrap:balance; }
+  .pk-up{ margin:4px 0 0; text-align:center; color:var(--pk-dim); font-size:14px; }
   .pk-year{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:clamp(4px,1vw,14px); margin-top:28px; border-bottom:1px solid var(--pk-line); }
   .pk-year button{ display:flex; flex-direction:column; justify-content:flex-end; gap:8px; background:none; border:0; padding:0 0 10px; cursor:pointer; border-radius:4px; }
   .pk-year button:disabled{ cursor:default; }
