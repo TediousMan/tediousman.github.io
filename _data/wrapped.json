@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "year_label": "2026",
  "all": {
-  "total": 232022,
-  "total_fmt": "232,022",
-  "uniq_art": 7580,
-  "uniq_art_fmt": "7,580",
-  "uniq_trk": 32214,
-  "uniq_trk_fmt": "32,214",
+  "total": 232081,
+  "total_fmt": "232,081",
+  "uniq_art": 7584,
+  "uniq_art_fmt": "7,584",
+  "uniq_trk": 32219,
+  "uniq_trk_fmt": "32,219",
   "start": "2018-03-06",
-  "end": "2026-12-26",
+  "end": "2026-12-27",
   "top_art": [
    {
     "artist": "chilldspot",
@@ -267,8 +267,8 @@
    },
    {
     "year": "2026",
-    "plays": 48935,
-    "plays_fmt": "48,935",
+    "plays": 48994,
+    "plays_fmt": "48,994",
     "pct": 91
    }
   ],
@@ -323,19 +323,19 @@
    },
    {
     "year": "2026",
-    "count": 1211,
-    "count_fmt": "1,211",
+    "count": 1215,
+    "count_fmt": "1,215",
     "pct": 50
    }
   ]
  },
  "year": {
-  "total": 48935,
-  "total_fmt": "48,935",
-  "uniq_art": 3116,
-  "uniq_art_fmt": "3,116",
-  "uniq_trk": 9456,
-  "uniq_trk_fmt": "9,456",
+  "total": 48994,
+  "total_fmt": "48,994",
+  "uniq_art": 3120,
+  "uniq_art_fmt": "3,120",
+  "uniq_trk": 9462,
+  "uniq_trk_fmt": "9,462",
   "top_art": [
    {
     "artist": "Ramblamp",
@@ -502,8 +502,8 @@
    {
     "track": "季節が",
     "artist": "夜標",
-    "plays": 86,
-    "plays_fmt": "86"
+    "plays": 87,
+    "plays_fmt": "87"
    },
    {
     "track": "Hibernating Summer",
@@ -611,26 +611,26 @@
    },
    {
     "month": "12",
-    "plays": 3531,
-    "plays_fmt": "3,531",
-    "pct": 65
+    "plays": 3590,
+    "plays_fmt": "3,590",
+    "pct": 66
    }
   ]
  },
  "week": {
-  "total": 1128,
-  "total_fmt": "1,128",
-  "uniq_art": 430,
-  "uniq_art_fmt": "430",
-  "uniq_trk": 575,
-  "uniq_trk_fmt": "575",
-  "start": "12/20",
-  "end": "12/26",
+  "total": 1089,
+  "total_fmt": "1,089",
+  "uniq_art": 418,
+  "uniq_art_fmt": "418",
+  "uniq_trk": 559,
+  "uniq_trk_fmt": "559",
+  "start": "12/21",
+  "end": "12/27",
   "top_art": [
    {
     "artist": "トトトト",
-    "plays": 28,
-    "plays_fmt": "28",
+    "plays": 36,
+    "plays_fmt": "36",
     "img": "https://i.scdn.co/image/ab67616d0000b273fb17309ccbb026b7da34872c",
     "pct": 100
    },
@@ -639,71 +639,71 @@
     "plays": 20,
     "plays_fmt": "20",
     "img": "https://i.scdn.co/image/ab6761610000e5eb4cec423c493855dd8301e171",
-    "pct": 71
-   },
-   {
-    "artist": "madokazura",
-    "plays": 15,
-    "plays_fmt": "15",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb4d6d93b916da91f965116c37",
-    "pct": 54
+    "pct": 56
    },
    {
     "artist": "sweet girl",
     "plays": 15,
     "plays_fmt": "15",
     "img": "https://i.scdn.co/image/ab6761610000e5ebabc5cc3be5d5bb9f642f0258",
-    "pct": 54
+    "pct": 42
    },
    {
     "artist": "BurnQue",
     "plays": 13,
     "plays_fmt": "13",
     "img": "https://i.scdn.co/image/ab6761610000e5ebfb9085515b81ecc06b05b158",
-    "pct": 46
+    "pct": 36
    },
    {
     "artist": "Looisbos",
     "plays": 12,
     "plays_fmt": "12",
     "img": "https://i.scdn.co/image/ab6761610000e5eb0df7227b69a114852fd64f9a",
-    "pct": 43
+    "pct": 33
+   },
+   {
+    "artist": "Acle",
+    "plays": 11,
+    "plays_fmt": "11",
+    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
+    "pct": 31
    },
    {
     "artist": "猫は液体",
     "plays": 10,
     "plays_fmt": "10",
     "img": "https://i.scdn.co/image/ab6761610000e5ebf235b7df0755fa3a976a2d3a",
-    "pct": 36
+    "pct": 28
    },
    {
     "artist": "Home",
     "plays": 9,
     "plays_fmt": "9",
     "img": "https://i.scdn.co/image/ab6761610000e5ebcd501c1ff854e55bc7fbdf3d",
-    "pct": 32
+    "pct": 25
    },
    {
-    "artist": "uyuu",
+    "artist": "Qurukuma",
     "plays": 9,
     "plays_fmt": "9",
-    "img": "https://i.scdn.co/image/ab67616d0000b27381582c0fb8f5908a6aee7f3e",
-    "pct": 32
+    "img": "https://i.scdn.co/image/ab67616d0000b27370a79d1537a9815379afaf3b",
+    "pct": 25
    },
    {
     "artist": "Ivy",
     "plays": 8,
     "plays_fmt": "8",
     "img": "https://i.scdn.co/image/ab6761610000e5eb0b53a4f54aca500c7de187e5",
-    "pct": 29
+    "pct": 22
    }
   ],
   "top_alb": [
    {
     "album": "to be",
     "artist": "トトトト",
-    "plays": 26,
-    "plays_fmt": "26",
+    "plays": 34,
+    "plays_fmt": "34",
     "img": "https://i.scdn.co/image/ab67616d00001e027e578d95b2fa69f820c5406b"
    },
    {
@@ -721,18 +721,25 @@
     "img": "https://i.scdn.co/image/ab67616d00001e023fe8401d7af425c1e0f27189"
    },
    {
-    "album": "last year",
-    "artist": "madokazura",
-    "plays": 15,
-    "plays_fmt": "15",
-    "img": "https://i.scdn.co/image/ab67616d00001e02f24cb5e75d99250392184b5d"
-   },
-   {
     "album": "世話がないね",
     "artist": "BurnQue",
     "plays": 11,
     "plays_fmt": "11",
     "img": "https://i.scdn.co/image/ab67616d00001e02f41ce3b4d4b965cbaf982e15"
+   },
+   {
+    "album": "Town in Mind",
+    "artist": "Acle",
+    "plays": 9,
+    "plays_fmt": "9",
+    "img": "https://i.scdn.co/image/ab67616d00001e0289a86246c81630665c9ef03c"
+   },
+   {
+    "album": "Uneri",
+    "artist": "Qurukuma",
+    "plays": 9,
+    "plays_fmt": "9",
+    "img": "https://i.scdn.co/image/ab67616d00001e02a3eb3f89ef48e6c669894fc0"
    },
    {
     "album": "Groceries",
@@ -749,25 +756,18 @@
     "img": "https://i.scdn.co/image/ab67616d00001e026784a8a7131d6a265b6e5392"
    },
    {
+    "album": "Overthere",
+    "artist": "エスキベル",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab67616d00001e020600ad327ce3f03327ffa7a3"
+   },
+   {
     "album": "reason for being",
     "artist": "Ivy",
     "plays": 8,
     "plays_fmt": "8",
     "img": "https://i.scdn.co/image/ab67616d00001e0295ba8350bbe8fa84b7c0f768"
-   },
-   {
-    "album": "DEXTER",
-    "artist": "Rummy Nose Tetra",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab67616d00001e021e0d522ad463ecc66d7724e5"
-   },
-   {
-    "album": "HOME COLLECTION",
-    "artist": "Home",
-    "plays": 7,
-    "plays_fmt": "7",
-    "img": "https://i.scdn.co/image/ab67616d00001e023cf6dec7bd71a40e0eb581b0"
    }
   ],
   "top_trk": [
@@ -808,37 +808,31 @@
     "plays_fmt": "6"
    },
    {
-    "track": "Toumei Summer Bonus",
-    "artist": "madokazura",
-    "plays": 5,
-    "plays_fmt": "5"
-   },
-   {
     "track": "bash",
     "artist": "トトトト",
     "plays": 5,
     "plays_fmt": "5"
    },
    {
-    "track": "BLUE HOLE",
-    "artist": "Pixie Monster",
-    "plays": 4,
-    "plays_fmt": "4"
+    "track": "me",
+    "artist": "トトトト",
+    "plays": 5,
+    "plays_fmt": "5"
    },
    {
-    "track": "Chocolate",
-    "artist": "Ramblamp",
-    "plays": 4,
-    "plays_fmt": "4"
+    "track": "チオビタ",
+    "artist": "トトトト",
+    "plays": 5,
+    "plays_fmt": "5"
+   },
+   {
+    "track": "ユートピア",
+    "artist": "トトトト",
+    "plays": 5,
+    "plays_fmt": "5"
    }
   ],
   "by_day": [
-   {
-    "day": "12/20",
-    "plays": 98,
-    "plays_fmt": "98",
-    "pct": 35
-   },
    {
     "day": "12/21",
     "plays": 281,
@@ -871,9 +865,15 @@
    },
    {
     "day": "12/26",
-    "plays": 23,
-    "plays_fmt": "23",
-    "pct": 8
+    "plays": 30,
+    "plays_fmt": "30",
+    "pct": 11
+   },
+   {
+    "day": "12/27",
+    "plays": 52,
+    "plays_fmt": "52",
+    "pct": 19
    }
   ]
  }
