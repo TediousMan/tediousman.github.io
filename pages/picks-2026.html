@@ -56,6 +56,9 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   .pk-r strong, .pk-r > span{ display:block; overflow-wrap:anywhere; }
   .pk-r strong{ color:var(--pk-head); font-weight:700; }
   .pk-r > span{ font-size:15px; color:var(--pk-ink); }
+  .pk-links{ display:flex; flex-wrap:wrap; gap:0 14px; margin-top:2px; font-size:13.5px; }
+  .pk-links a{ padding:6px 0; color:var(--pk-blue2); }
+  .pk-links a:hover{ color:var(--pk-head); text-decoration:underline; text-underline-offset:3px; }
   .pk-none{ grid-column:1/-1; margin:0; padding:56px 0; text-align:center; color:var(--pk-dim); }
   .pk-note{ margin:0; border-top:1px solid var(--pk-line); padding-top:14px; font-size:14px; color:var(--pk-dim); }
 
@@ -80,12 +83,12 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   </div>
 
   <div id="pkList" class="pk-list" aria-live="polite"></div>
-  <p class="pk-note">點封面會開啟 Spotify 或樂團的發行頁。封面版權屬於各樂團與廠牌。</p>
+  <p class="pk-note">點封面會開啟 Spotify 或樂團的發行頁，也可以從下方連結改用 Apple Music。沒有列出 Apple Music 的，是目前在上面找不到。封面版權屬於各樂團與廠牌。</p>
 </div>
 
 <script>
 (function () {
-  // 資料在 _data/picks_2026.json：date 空白＝待補；spotify 是專輯 ID；沒有 ID 時用 link，兩者都空白就開 Spotify 搜尋
+  // 資料在 _data/picks_2026.json：date 空白＝待補；spotify、apple 是專輯 ID（apple 空白＝Apple Music 上沒找到，不顯示）；沒有 spotify 時用 link，兩者都空白就開 Spotify 搜尋
   var D = {{ site.data.picks_2026.items | jsonify }};
   var K = { AL: '專輯', EP: 'EP', SG: '單曲' }, rank = Object.keys(K);
   var st = { q: '', k: '', m: 0, desc: true };
@@ -114,10 +117,13 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   // 年度封面條用 Spotify 的 64px 小圖，比較省流量
   function small(c) { return c.replace('ab67616d00001e02', 'ab67616d00004851'); }
   function card(r) {
-    return `<a class="pk-r" style="--c:var(--${r.fmt})" href="${esc(url(r))}" target="_blank" rel="noopener">`
+    var name = esc(r.artist + '《' + r.title + '》');
+    return `<div><a class="pk-r" style="--c:var(--${r.fmt})" href="${esc(url(r))}" target="_blank" rel="noopener">`
       + (r.cover ? `<img src="${esc(r.cover)}" alt="" loading="lazy">` : `<div class="pk-ph" lang="ja">${esc(r.artist)}</div>`)
       + `<p><b>${K[r.fmt]}</b>${r.date ? `<time datetime="${r.date}">${r.date.slice(5).replace('-', '.')}</time>` : '日期待補'}${r.note ? ' ' + esc(r.note) : ''}</p>`
-      + `<strong lang="ja">${esc(r.artist)}</strong><span lang="ja">${esc(r.title)}</span></a>`;
+      + `<strong lang="ja">${esc(r.artist)}</strong><span lang="ja">${esc(r.title)}</span></a>`
+      + `<div class="pk-links"><a href="${esc(url(r))}" target="_blank" rel="noopener" aria-label="${name}：${r.spotify ? 'Spotify' : r.link ? '發行頁' : '在 Spotify 搜尋'}">${r.spotify ? 'Spotify' : r.link ? '發行頁' : 'Spotify 搜尋'}</a>`
+      + (r.apple ? `<a href="https://music.apple.com/tw/album/${esc(r.apple)}" target="_blank" rel="noopener" aria-label="${name}：Apple Music">Apple Music</a>` : '') + `</div></div>`;
   }
   function show(r) { return hit(r) && (!st.m || r.m === st.m); }
   function draw() {
