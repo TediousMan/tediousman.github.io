@@ -25,29 +25,31 @@ description: 今年聽到、想推薦給你的專輯、EP 和單曲
   .pk-year button{ display:flex; flex-direction:column; justify-content:flex-end; gap:8px; background:none; border:0; padding:0 0 10px; cursor:pointer; border-radius:4px; }
   .pk-year button:disabled{ cursor:default; }
   .pk-sq{ display:flex; flex-wrap:wrap-reverse; gap:2px; }
-  .pk-sq img{ flex:0 0 calc(50% - 1px); width:calc(50% - 1px); aspect-ratio:1; object-fit:cover; border-radius:2px; display:block; background:#262626; transition:opacity .2s; }
+  .pk-sq img{ --w:calc((100% - (var(--n) - 1) * 2px) / var(--n) - .02px); flex:0 0 var(--w); width:var(--w); aspect-ratio:1; object-fit:cover; border-radius:2px; display:block; background:#262626; transition:opacity .2s; }
   .pk-sq .off{ opacity:.12; }
-  .pk-year b{ font-weight:500; font-size:14px; color:var(--pk-dim); line-height:1.2; }
+  .pk-year b{ text-align:left; font-weight:500; font-size:14px; color:var(--pk-dim); line-height:1.2; }
   .pk-year button:not(:disabled):hover b{ color:var(--pk-head); }
+  .pk-year [aria-pressed=true]{ box-shadow:inset 0 -3px var(--pk-blue2); border-radius:4px 4px 0 0; }
+  .pk-year [aria-pressed=true] b{ color:var(--pk-head); font-weight:700; }
 
   /* 搜尋與篩選 */
   .pk-ctl{ display:flex; flex-wrap:wrap; gap:10px 14px; align-items:center; padding-top:20px; }
   .pk-ctl input{ flex:1 1 220px; height:44px; border:1px solid var(--pk-line); background:#202020; border-radius:10px; padding:0 14px; color:var(--pk-head); }
   .pk-ctl input::placeholder{ color:var(--pk-dim); }
   .pk-chips{ display:flex; flex-wrap:wrap; gap:6px; }
-  .pk-chips button, #pkSort{ height:44px; padding:0 14px; border-radius:22px; border:1px solid var(--pk-line); background:none; cursor:pointer; font-size:15px; white-space:nowrap; }
+  .pk-chips button, #pkSort, #pkClear{ height:44px; padding:0 14px; border-radius:22px; border:1px solid var(--pk-line); background:none; cursor:pointer; font-size:15px; white-space:nowrap; }
   .pk-chips button::before{ content:""; display:inline-block; width:10px; height:10px; border-radius:2px; background:var(--c); margin-right:8px; }
   .pk-chips button:first-child::before{ display:none; }
-  .pk-chips button:hover, #pkSort:hover{ color:var(--pk-head); border-color:var(--pk-blue); }
+  .pk-chips button:hover, #pkSort:hover, #pkClear:hover{ color:var(--pk-head); border-color:var(--pk-blue); }
   .pk-chips [aria-pressed=true]{ background:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
   .pk-chips span{ color:var(--pk-dim); margin-left:6px; font-variant-numeric:tabular-nums; }
   .pk-chips [aria-pressed=true] span{ color:var(--pk-blue2); }
 
+  #pkClear{ background:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
+  #pkClear[hidden]{ display:none; }
+
   /* 封面牆 */
   .pk-list{ display:grid; grid-template-columns:repeat(auto-fill,minmax(148px,1fr)); gap:28px 18px; padding:28px 0 40px; }
-  .pk-list h2{ scroll-margin-top:130px; aspect-ratio:1; display:flex; flex-direction:column; justify-content:flex-end; margin:0; padding:14px; border-radius:4px; background:#2d3641; color:var(--pk-head); font-size:32px; line-height:1.2; }
-  .pk-list h2 small{ font:400 14px "Noto Sans TC",sans-serif; color:var(--pk-blue2); margin-top:8px; }
-  .pk-list h2.u{ font-size:21px; }
   .pk-r{ display:block; color:var(--pk-ink); font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans TC",sans-serif; line-height:1.45; border-radius:4px; }
   .pk-r img, .pk-ph{ display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:4px; background:#262626; transition:transform .2s; }
   .pk-ph{ display:grid; place-items:center; font-size:21px; color:var(--pk-blue2); background:linear-gradient(135deg,#2a2f36,#1e2126); }
@@ -61,7 +63,6 @@ description: 今年聽到、想推薦給你的專輯、EP 和單曲
   .pk-note{ margin:0; border-top:1px solid var(--pk-line); padding-top:14px; font-size:14px; color:var(--pk-dim); }
 
   @media (max-width:600px){
-    .pk-list h2{ scroll-margin-top:84px; }
     .pk-year b{ font-size:13px; } .pk-year b span{ display:none; }
     .pk-list{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 14px; }
   }
@@ -72,12 +73,13 @@ description: 今年聽到、想推薦給你的專輯、EP 和單曲
   <h1>2026 推薦</h1>
   <p class="pk-lede">今年聽到、想推薦給你的專輯、EP 和單曲。清單會持續增加。</p>
   <p class="pk-up">最後更新：{{ site.data.picks_2026.updated }}</p>
-  <div class="pk-year" id="pkYear" role="group" aria-label="每月作品，一格是一張，點月份跳到那個月"></div>
+  <div class="pk-year" id="pkYear" role="group" aria-label="每月作品，一格是一張，點月份只看那個月"></div>
 
   <div class="pk-ctl">
     <input id="pkQ" type="search" placeholder="搜尋藝人或作品" aria-label="搜尋藝人或作品" autocomplete="off">
     <div class="pk-chips" id="pkTypes" role="group" aria-label="類型"></div>
     <button id="pkSort" type="button"></button>
+    <button id="pkClear" type="button" hidden></button>
   </div>
 
   <div id="pkList" class="pk-list" aria-live="polite"></div>
@@ -89,7 +91,7 @@ description: 今年聽到、想推薦給你的專輯、EP 和單曲
   // 資料在 _data/picks_2026.json：date 空白＝待補；spotify 是專輯 ID；沒有 ID 時用 link，兩者都空白就開 Spotify 搜尋
   var D = {{ site.data.picks_2026.items | jsonify }};
   var K = { AL: '專輯', EP: 'EP', SG: '單曲' }, rank = Object.keys(K);
-  var st = { q: '', k: '', desc: true };
+  var st = { q: '', k: '', m: 0, desc: true };
   var $ = function (i) { return document.getElementById(i); };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); };
   var norm = function (s) { return s.normalize('NFKC').toLowerCase().trim(); };
@@ -98,6 +100,14 @@ description: 今年聽到、想推薦給你的專輯、EP 和單曲
   D.forEach(function (r) { r.m = r.date ? +r.date.slice(5, 7) : 0; });
   // 同一天：專輯 → EP → 單曲
   D.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : rank.indexOf(a.fmt) - rank.indexOf(b.fmt); });
+
+  // 年度封面條的高度固定上限：作品變多時，每排多放幾張、封面跟著縮小，不會一直往上長
+  var most = Math.max.apply(null, months.map(function (m) { return D.filter(function (r) { return r.m === m; }).length; }));
+  function fit() {
+    var y = $('pkYear'), w = y.querySelector('.pk-sq').clientWidth, max = innerWidth <= 600 ? 110 : 130, n = 2;
+    while (n < 12 && Math.ceil(most / n) * ((w + 2) / n) > max) n++;
+    y.style.setProperty('--n', n);
+  }
 
   function hit(r) { return (!st.k || r.fmt === st.k) && (!st.q || norm(r.artist + ' ' + r.title).includes(norm(st.q))); }
   function url(r) {
@@ -112,23 +122,24 @@ description: 今年聽到、想推薦給你的專輯、EP 和單曲
       + `<p><b>${K[r.fmt]}</b>${r.date ? `<time datetime="${r.date}">${r.date.slice(5).replace('-', '.')}</time>` : '日期待補'}${r.note ? ' ' + esc(r.note) : ''}</p>`
       + `<strong lang="ja">${esc(r.artist)}</strong><span lang="ja">${esc(r.title)}</span></a>`;
   }
+  function show(r) { return hit(r) && (!st.m || r.m === st.m); }
   function draw() {
     $('pkYear').innerHTML = months.map(function (m) {
       var x = D.filter(function (r) { return r.m === m; }), n = x.filter(hit).length;
-      return `<button type="button" data-m="${m}"${n ? '' : ' disabled'} aria-label="${m} 月，${n} 張"><span class="pk-sq">`
-        + x.map(function (r) { return `<img class="${hit(r) ? '' : 'off'}" src="${esc(small(r.cover))}" alt="" title="${esc(r.artist + '《' + r.title + '》')}">`; }).join('')
+      return `<button type="button" data-m="${m}"${n || st.m === m ? '' : ' disabled'} aria-pressed="${st.m === m}" aria-label="${m} 月，${n} 張"><span class="pk-sq">`
+        + x.map(function (r) { return `<img class="${show(r) ? '' : 'off'}" src="${esc(small(r.cover))}" alt="" title="${esc(r.artist + '《' + r.title + '》')}">`; }).join('')
         + `</span><b>${m}<span> 月</span></b></button>`;
     }).join('');
     $('pkTypes').innerHTML = [['', '全部']].concat(Object.entries(K)).map(function (e) {
       return `<button type="button" data-k="${e[0]}" style="--c:var(--${e[0] || 'AL'})" aria-pressed="${st.k === e[0]}">${e[1]}<span>${D.filter(function (r) { return !e[0] || r.fmt === e[0]; }).length}</span></button>`;
     }).join('');
     $('pkSort').textContent = st.desc ? '新到舊 ↓' : '舊到新 ↑';
-    var ms = months.slice(); if (st.desc) ms.reverse(); ms.push(0);
-    $('pkList').innerHTML = ms.map(function (m) {
-      var x = D.filter(function (r) { return r.m === m && hit(r); });
-      if (st.desc) x.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
-      return x.length ? `<h2 id="pk${m}"${m ? '' : ' class="u"'}>${m ? m + ' 月' : '發行日待補'}<small>${x.length} 張</small></h2>` + x.map(card).join('') : '';
-    }).join('') || '<p class="pk-none">沒有符合的作品，換個關鍵字或類型試試。</p>';
+    var c = $('pkClear'); c.hidden = !st.m; c.textContent = '只看 ' + st.m + ' 月 ✕'; c.setAttribute('aria-label', '取消只看 ' + st.m + ' 月，顯示全部月份');
+    // 日期待補的永遠排最後
+    var x = D.filter(show);
+    if (st.desc) x.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+    x = x.filter(function (r) { return r.date; }).concat(x.filter(function (r) { return !r.date; }));
+    $('pkList').innerHTML = x.map(card).join('') || '<p class="pk-none">沒有符合的作品，換個關鍵字、類型或月份試試。</p>';
   }
   $('pkQ').addEventListener('input', function (e) { st.q = e.target.value; draw(); });
   $('pkTypes').addEventListener('click', function (e) {
@@ -137,8 +148,11 @@ description: 今年聽到、想推薦給你的專輯、EP 和單曲
   });
   $('pkSort').addEventListener('click', function () { st.desc = !st.desc; draw(); });
   $('pkYear').addEventListener('click', function (e) {
-    var b = e.target.closest('button'), t = b && $('pk' + b.dataset.m); if (t) t.scrollIntoView();
+    var b = e.target.closest('button'); if (!b) return;
+    st.m = st.m === +b.dataset.m ? 0 : +b.dataset.m; draw(); $('pkYear').querySelector('[data-m="' + b.dataset.m + '"]').focus({ preventScroll: true });
   });
-  draw();
+  $('pkClear').addEventListener('click', function () { st.m = 0; draw(); $('pkSort').focus({ preventScroll: true }); });
+  addEventListener('resize', fit);
+  draw(); fit();
 })();
 </script>
