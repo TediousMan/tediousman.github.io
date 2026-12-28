@@ -136,7 +136,7 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
     var name = esc(r.artist + '《' + r.title + '》');
     return `<div><a class="pk-r" style="--c:var(--${r.fmt})" href="${esc(url(r))}" target="_blank" rel="noopener">`
       + (r.cover ? `<img src="${esc(r.cover)}" alt="" loading="lazy">` : `<div class="pk-ph" lang="ja">${esc(r.artist)}</div>`)
-      + `<p><b>${K[r.fmt]}</b>${r.date ? `<time datetime="${r.date}">${r.date.slice(5).replace('-', '.')}</time>` : '日期待補'}${r.note ? ' ' + esc(r.note) : ''}</p>`
+      + `<p><b>${K[r.fmt]}</b>${r.date ? `<time datetime="${r.date}">${r.m}月${+r.date.slice(8)}日</time>` : '日期待補'}${r.note ? ' ' + esc(r.note) : ''}</p>`
       + `<strong lang="ja">${esc(r.artist)}</strong><span lang="ja">${esc(r.title)}</span></a>`
       + '<div class="pk-links">'
       + (!r.spotify && r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener" aria-label="${name}：發行頁">發行頁</a>`
