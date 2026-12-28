@@ -34,14 +34,18 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   .pk-ctl input{ flex:1 1 220px; height:44px; border:1px solid var(--pk-line); background:#202020; border-radius:10px; padding:0 14px; color:var(--pk-head); }
   .pk-ctl input::placeholder{ color:var(--pk-dim); }
   .pk-chips{ display:flex; flex-wrap:wrap; gap:6px; }
-  .pk-chips button, #pkSort, #pkClear{ height:44px; padding:0 14px; border-radius:22px; border:1px solid var(--pk-line); background:none; cursor:pointer; font-size:15px; white-space:nowrap; }
+  .pk-chips button, #pkSort, #pkClear, #pkVo{ height:44px; padding:0 14px; border-radius:22px; border:1px solid var(--pk-line); background:none; cursor:pointer; font-size:15px; white-space:nowrap; }
   .pk-chips button::before{ content:""; display:inline-block; width:10px; height:10px; border-radius:2px; background:var(--c); margin-right:8px; }
   .pk-chips button:first-child::before{ display:none; }
-  .pk-chips button:hover, #pkSort:hover, #pkClear:hover{ color:var(--pk-head); border-color:var(--pk-blue); }
+  .pk-chips button:hover, #pkSort:hover, #pkClear:hover, #pkVo:hover{ color:var(--pk-head); border-color:var(--pk-blue); }
   .pk-chips [aria-pressed=true]{ background:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
   .pk-chips span{ color:var(--pk-dim); margin-left:6px; font-variant-numeric:tabular-nums; }
   .pk-chips [aria-pressed=true] span{ color:var(--pk-blue2); }
 
+  #pkVo{ appearance:none; font-family:inherit; color:inherit; padding-right:34px; color-scheme:dark;
+         background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2393939d' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center/11px; }
+  #pkVo option{ background:#202020; color:#f0f0f0; }
+  #pkVo.on{ background-color:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
   #pkClear{ background:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
   #pkClear[hidden]{ display:none; }
 
@@ -85,6 +89,7 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   <div class="pk-ctl">
     <input id="pkQ" type="search" placeholder="搜尋藝人或作品" aria-label="搜尋藝人或作品" autocomplete="off">
     <div class="pk-chips" id="pkTypes" role="group" aria-label="類型"></div>
+    <select id="pkVo" aria-label="主唱"></select>
     <button id="pkSort" type="button"></button>
     <button id="pkClear" type="button" hidden></button>
   </div>
@@ -95,10 +100,11 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
 
 <script>
 (function () {
-  // 資料在 _data/picks_2026.json：date 空白＝待補；spotify、apple 是專輯 ID（apple 空白＝Apple Music 上沒找到，不顯示）；沒有 spotify 時用 link，兩者都空白就開 Spotify 搜尋
+  // 資料在 _data/picks_2026.json：date 空白＝待補；spotify、apple 是專輯 ID（apple 空白＝Apple Music 上沒找到，不顯示）；沒有 spotify 時用 link，兩者都空白就開 Spotify 搜尋；vo 是主唱：F 女、M 男、FM 兩邊都算、I 純演奏，空白＝還不確定
   var D = {{ site.data.picks_2026.items | jsonify }};
   var K = { AL: '專輯', EP: 'EP', SG: '單曲' }, rank = Object.keys(K);
-  var st = { q: '', k: '', m: 0, desc: true };
+  var V = { F: '女主唱', M: '男主唱', I: '純演奏' };
+  var st = { q: '', k: '', v: '', m: 0, desc: true };
   var $ = function (i) { return document.getElementById(i); };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); };
   var norm = function (s) { return s.normalize('NFKC').toLowerCase().trim(); };
@@ -116,7 +122,7 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
     y.style.setProperty('--n', n);
   }
 
-  function hit(r) { return (!st.k || r.fmt === st.k) && (!st.q || norm(r.artist + ' ' + r.title).includes(norm(st.q))); }
+  function hit(r) { return (!st.k || r.fmt === st.k) && (!st.v || (r.vo || '').includes(st.v)) && (!st.q || norm(r.artist + ' ' + r.title).includes(norm(st.q))); }
   function url(r) {
     return r.spotify ? 'https://open.spotify.com/album/' + r.spotify
       : r.link || 'https://open.spotify.com/search/' + encodeURIComponent(r.artist + ' ' + r.title);
@@ -167,7 +173,7 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
     var x = D.filter(show);
     if (st.desc) x.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
     x = x.filter(function (r) { return r.date; }).concat(x.filter(function (r) { return !r.date; }));
-    $('pkList').innerHTML = x.map(card).join('') || '<p class="pk-none">沒有符合的作品，換個關鍵字、類型或月份試試。</p>';
+    $('pkList').innerHTML = x.map(card).join('') || '<p class="pk-none">沒有符合的作品，換個關鍵字、類型、主唱或月份試試。</p>';
     fitText();
   }
   $('pkQ').addEventListener('input', function (e) { st.q = e.target.value; draw(); });
@@ -175,6 +181,10 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
     var b = e.target.closest('button'); if (!b) return;
     st.k = b.dataset.k; draw(); $('pkTypes').querySelector('[data-k="' + st.k + '"]').focus();
   });
+  $('pkVo').innerHTML = '<option value="">主唱：全部</option>' + Object.entries(V).map(function (e) {
+    return `<option value="${e[0]}">${e[1]}（${D.filter(function (r) { return (r.vo || '').includes(e[0]); }).length}）</option>`;
+  }).join('');
+  $('pkVo').addEventListener('change', function (e) { st.v = e.target.value; e.target.className = st.v ? 'on' : ''; draw(); });
   $('pkSort').addEventListener('click', function () { st.desc = !st.desc; draw(); });
   $('pkYear').addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
