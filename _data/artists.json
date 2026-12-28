@@ -66,8 +66,8 @@
   },
   {
    "name": "Dannie May",
-   "plays": 732,
-   "plays_fmt": "732",
+   "plays": 734,
+   "plays_fmt": "734",
    "img": "https://i.scdn.co/image/ab6761610000e5eb9629e866cc65376368fe66a8"
   },
   {
@@ -78,8 +78,8 @@
   },
   {
    "name": "kobore",
-   "plays": 694,
-   "plays_fmt": "694",
+   "plays": 695,
+   "plays_fmt": "695",
    "img": "https://i.scdn.co/image/ab6761610000e5ebd069894bd124f8ffb27e9c24"
   },
   {
@@ -240,8 +240,8 @@
   },
   {
    "name": "レイラ",
-   "plays": 481,
-   "plays_fmt": "481",
+   "plays": 483,
+   "plays_fmt": "483",
    "img": "https://i.scdn.co/image/ab6761610000e5eb5a7ae7ae77a6230eb4107638"
   },
   {
@@ -264,8 +264,8 @@
   },
   {
    "name": "Sazanami",
-   "plays": 470,
-   "plays_fmt": "470",
+   "plays": 473,
+   "plays_fmt": "473",
    "img": "https://i.scdn.co/image/ab6761610000e5eba3f038b0d76a49de0bd33221"
   },
   {
@@ -300,8 +300,8 @@
   },
   {
    "name": "Tokimeki Records",
-   "plays": 442,
-   "plays_fmt": "442",
+   "plays": 444,
+   "plays_fmt": "444",
    "img": "https://i.scdn.co/image/ab6761610000e5eb42c23eeeaedfb6c466f8b3e9"
   },
   {
@@ -390,8 +390,8 @@
   },
   {
    "name": "kiki vivi lily",
-   "plays": 382,
-   "plays_fmt": "382",
+   "plays": 384,
+   "plays_fmt": "384",
    "img": "https://i.scdn.co/image/ab6761610000e5ebfe3b6188abc328838969e7c5"
   },
   {
@@ -504,8 +504,8 @@
   },
   {
    "name": "Luby Sparks",
-   "plays": 338,
-   "plays_fmt": "338",
+   "plays": 339,
+   "plays_fmt": "339",
    "img": "https://i.scdn.co/image/ab6761610000e5eb99833843219af1cdc66223fc"
   },
   {
@@ -569,6 +569,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eb400868142f0cb858d015c76d"
   },
   {
+   "name": "Have a nice day!",
+   "plays": 323,
+   "plays_fmt": "323",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
+  },
+  {
    "name": "Youmentbay",
    "plays": 323,
    "plays_fmt": "323",
@@ -585,12 +591,6 @@
    "plays": 321,
    "plays_fmt": "321",
    "img": "https://i.scdn.co/image/ab6761610000e5eb0cf9b730ba1e4da175a3485b"
-  },
-  {
-   "name": "Have a nice day!",
-   "plays": 321,
-   "plays_fmt": "321",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
   },
   {
    "name": "DurdN",
@@ -689,6 +689,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5eba1c51edef1575cb474ffdb9a"
   },
   {
+   "name": "Hammer Head Shark",
+   "plays": 303,
+   "plays_fmt": "303",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb48ae5ff8e0c12b6f29837851"
+  },
+  {
    "name": "hitorie",
    "plays": 303,
    "plays_fmt": "303",
@@ -699,12 +705,6 @@
    "plays": 303,
    "plays_fmt": "303",
    "img": "https://i.scdn.co/image/ab6761610000e5ebb0027436ad74e8fe6deb19cc"
-  },
-  {
-   "name": "Hammer Head Shark",
-   "plays": 302,
-   "plays_fmt": "302",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb48ae5ff8e0c12b6f29837851"
   },
   {
    "name": "YONA YONA WEEKENDERS",
@@ -720,8 +720,8 @@
   },
   {
    "name": "Haruno",
-   "plays": 298,
-   "plays_fmt": "298",
+   "plays": 299,
+   "plays_fmt": "299",
    "img": "https://i.scdn.co/image/ab67616d0000b2731494a1e1507f8dbfbce8f2df"
   },
   {
@@ -761,16 +761,22 @@
    "img": null
   },
   {
+   "name": "BUDOU JUICE",
+   "plays": 286,
+   "plays_fmt": "286",
+   "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
+  },
+  {
+   "name": "tenbin O",
+   "plays": 286,
+   "plays_fmt": "286",
+   "img": "https://i.scdn.co/image/ab6761610000e5ebb146cdd0b2be813c4b411eb2"
+  },
+  {
    "name": "Regal Lily",
    "plays": 285,
    "plays_fmt": "285",
    "img": null
-  },
-  {
-   "name": "BUDOU JUICE",
-   "plays": 284,
-   "plays_fmt": "284",
-   "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f"
   },
   {
    "name": "EASTOKLAB",
@@ -783,12 +789,6 @@
    "plays": 284,
    "plays_fmt": "284",
    "img": "https://i.scdn.co/image/ab67616d0000b2739522d7fafd953bddbddea2c9"
-  },
-  {
-   "name": "tenbin O",
-   "plays": 284,
-   "plays_fmt": "284",
-   "img": "https://i.scdn.co/image/ab6761610000e5ebb146cdd0b2be813c4b411eb2"
   },
   {
    "name": "Blumepopo",

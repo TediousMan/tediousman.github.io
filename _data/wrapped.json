@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "year_label": "2026",
  "all": {
-  "total": 232081,
-  "total_fmt": "232,081",
+  "total": 232295,
+  "total_fmt": "232,295",
   "uniq_art": 7584,
   "uniq_art_fmt": "7,584",
-  "uniq_trk": 32219,
-  "uniq_trk_fmt": "32,219",
+  "uniq_trk": 32223,
+  "uniq_trk_fmt": "32,223",
   "start": "2018-03-06",
-  "end": "2026-12-27",
+  "end": "2026-12-28",
   "top_art": [
    {
     "artist": "chilldspot",
@@ -267,8 +267,8 @@
    },
    {
     "year": "2026",
-    "plays": 48994,
-    "plays_fmt": "48,994",
+    "plays": 49208,
+    "plays_fmt": "49,208",
     "pct": 91
    }
   ],
@@ -330,12 +330,12 @@
   ]
  },
  "year": {
-  "total": 48994,
-  "total_fmt": "48,994",
+  "total": 49208,
+  "total_fmt": "49,208",
   "uniq_art": 3120,
   "uniq_art_fmt": "3,120",
-  "uniq_trk": 9462,
-  "uniq_trk_fmt": "9,462",
+  "uniq_trk": 9466,
+  "uniq_trk_fmt": "9,466",
   "top_art": [
    {
     "artist": "Ramblamp",
@@ -353,8 +353,8 @@
    },
    {
     "artist": "BUDOU JUICE",
-    "plays": 284,
-    "plays_fmt": "284",
+    "plays": 286,
+    "plays_fmt": "286",
     "img": "https://i.scdn.co/image/ab67616d0000b27341a52876ab432b89a638827f",
     "pct": 92
    },
@@ -367,10 +367,17 @@
    },
    {
     "artist": "bedgravity",
-    "plays": 259,
-    "plays_fmt": "259",
+    "plays": 261,
+    "plays_fmt": "261",
     "img": "https://i.scdn.co/image/ab67616d0000b273d29467756d06ae5882d98238",
     "pct": 84
+   },
+   {
+    "artist": "uyuu",
+    "plays": 258,
+    "plays_fmt": "258",
+    "img": "https://i.scdn.co/image/ab67616d0000b27381582c0fb8f5908a6aee7f3e",
+    "pct": 83
    },
    {
     "artist": "the Wulongs",
@@ -380,11 +387,11 @@
     "pct": 82
    },
    {
-    "artist": "uyuu",
-    "plays": 254,
-    "plays_fmt": "254",
-    "img": "https://i.scdn.co/image/ab67616d0000b27381582c0fb8f5908a6aee7f3e",
-    "pct": 82
+    "artist": "リハビリたち",
+    "plays": 234,
+    "plays_fmt": "234",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
+    "pct": 75
    },
    {
     "artist": "あたまたんさん",
@@ -392,13 +399,6 @@
     "plays_fmt": "233",
     "img": "https://i.scdn.co/image/ab6761610000e5ebd2f7c1ef036fa7aa58320f44",
     "pct": 75
-   },
-   {
-    "artist": "リハビリたち",
-    "plays": 222,
-    "plays_fmt": "222",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
-    "pct": 72
    },
    {
     "artist": "wanbed",
@@ -419,8 +419,8 @@
    {
     "album": "Unmet Needs",
     "artist": "bedgravity",
-    "plays": 259,
-    "plays_fmt": "259",
+    "plays": 261,
+    "plays_fmt": "261",
     "img": "https://lastfm.freetls.fastly.net/i/u/300x300/d49e1932df6d076c99051c1c7fe957a4.jpg"
    },
    {
@@ -454,8 +454,8 @@
    {
     "album": "bipolar",
     "artist": "Nankyokuten",
-    "plays": 202,
-    "plays_fmt": "202",
+    "plays": 203,
+    "plays_fmt": "203",
     "img": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e1329057e61539992783778432e3056a.jpg"
    },
    {
@@ -611,21 +611,21 @@
    },
    {
     "month": "12",
-    "plays": 3590,
-    "plays_fmt": "3,590",
-    "pct": 66
+    "plays": 3804,
+    "plays_fmt": "3,804",
+    "pct": 70
    }
   ]
  },
  "week": {
-  "total": 1089,
-  "total_fmt": "1,089",
-  "uniq_art": 418,
-  "uniq_art_fmt": "418",
-  "uniq_trk": 559,
-  "uniq_trk_fmt": "559",
-  "start": "12/21",
-  "end": "12/27",
+  "total": 1022,
+  "total_fmt": "1,022",
+  "uniq_art": 387,
+  "uniq_art_fmt": "387",
+  "uniq_trk": 529,
+  "uniq_trk_fmt": "529",
+  "start": "12/22",
+  "end": "12/28",
   "top_art": [
    {
     "artist": "トトトト",
@@ -642,11 +642,25 @@
     "pct": 56
    },
    {
+    "artist": "リハビリたち",
+    "plays": 16,
+    "plays_fmt": "16",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
+    "pct": 44
+   },
+   {
     "artist": "sweet girl",
     "plays": 15,
     "plays_fmt": "15",
     "img": "https://i.scdn.co/image/ab6761610000e5ebabc5cc3be5d5bb9f642f0258",
     "pct": 42
+   },
+   {
+    "artist": "googoosuu",
+    "plays": 14,
+    "plays_fmt": "14",
+    "img": "https://i.scdn.co/image/ab67616d0000b273e177ddcb11179fb14e76b90d",
+    "pct": 39
    },
    {
     "artist": "BurnQue",
@@ -656,31 +670,24 @@
     "pct": 36
    },
    {
-    "artist": "Looisbos",
+    "artist": "Vidro",
     "plays": 12,
     "plays_fmt": "12",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb0df7227b69a114852fd64f9a",
+    "img": "https://i.scdn.co/image/ab67616d0000b273328baf62cd09c6038a9c4046",
     "pct": 33
    },
    {
-    "artist": "Acle",
-    "plays": 11,
-    "plays_fmt": "11",
-    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
-    "pct": 31
-   },
-   {
-    "artist": "猫は液体",
+    "artist": "Looisbos",
     "plays": 10,
     "plays_fmt": "10",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebf235b7df0755fa3a976a2d3a",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb0df7227b69a114852fd64f9a",
     "pct": 28
    },
    {
-    "artist": "Home",
+    "artist": "Acle",
     "plays": 9,
     "plays_fmt": "9",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebcd501c1ff854e55bc7fbdf3d",
+    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
     "pct": 25
    },
    {
@@ -689,21 +696,14 @@
     "plays_fmt": "9",
     "img": "https://i.scdn.co/image/ab67616d0000b27370a79d1537a9815379afaf3b",
     "pct": 25
-   },
-   {
-    "artist": "Ivy",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb0b53a4f54aca500c7de187e5",
-    "pct": 22
    }
   ],
   "top_alb": [
    {
     "album": "to be",
     "artist": "トトトト",
-    "plays": 34,
-    "plays_fmt": "34",
+    "plays": 36,
+    "plays_fmt": "36",
     "img": "https://i.scdn.co/image/ab67616d00001e027e578d95b2fa69f820c5406b"
    },
    {
@@ -714,11 +714,25 @@
     "img": "https://i.scdn.co/image/ab67616d00001e02b03b88d2dd637fc44634cef1"
    },
    {
+    "album": "自殺衝動の天使",
+    "artist": "リハビリたち",
+    "plays": 16,
+    "plays_fmt": "16",
+    "img": "https://i.scdn.co/image/ab67616d00001e02d7726d9f3d641488ce6d1493"
+   },
+   {
     "album": "KIDS LIKE US",
     "artist": "sweet girl",
     "plays": 15,
     "plays_fmt": "15",
     "img": "https://i.scdn.co/image/ab67616d00001e023fe8401d7af425c1e0f27189"
+   },
+   {
+    "album": "taiongaagaru",
+    "artist": "googoosuu",
+    "plays": 13,
+    "plays_fmt": "13",
+    "img": "https://i.scdn.co/image/ab67616d00001e0222fbcf2ae1780e47b30af4d3"
    },
    {
     "album": "世話がないね",
@@ -742,32 +756,18 @@
     "img": "https://i.scdn.co/image/ab67616d00001e02a3eb3f89ef48e6c669894fc0"
    },
    {
-    "album": "Groceries",
-    "artist": "Looisbos",
+    "album": "On the Verge",
+    "artist": "Vidro",
     "plays": 8,
     "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab67616d00001e02a71e8bbd1bbc184d92be0c60"
+    "img": "https://i.scdn.co/image/ab67616d00001e0276c4dee1cdd37bfeaabbe01d"
    },
    {
-    "album": "Nekowaekitai",
-    "artist": "猫は液体",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab67616d00001e026784a8a7131d6a265b6e5392"
-   },
-   {
-    "album": "Overthere",
-    "artist": "エスキベル",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab67616d00001e020600ad327ce3f03327ffa7a3"
-   },
-   {
-    "album": "reason for being",
-    "artist": "Ivy",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab67616d00001e0295ba8350bbe8fa84b7c0f768"
+    "album": "ko-en",
+    "artist": "砂場泥棒",
+    "plays": 7,
+    "plays_fmt": "7",
+    "img": "https://i.scdn.co/image/ab67616d00001e02959b507fecd61a57d63ab98b"
    }
   ],
   "top_trk": [
@@ -790,20 +790,14 @@
     "plays_fmt": "10"
    },
    {
-    "track": "人間紀行",
-    "artist": "トトトト",
-    "plays": 7,
-    "plays_fmt": "7"
-   },
-   {
-    "track": "TORYANSE",
-    "artist": "Yutaka Furukawa",
+    "track": "Summer was My Enemy",
+    "artist": "Vidro",
     "plays": 6,
     "plays_fmt": "6"
    },
    {
-    "track": "Teenage",
-    "artist": "Looisbos",
+    "track": "艮",
+    "artist": "トトトト",
     "plays": 6,
     "plays_fmt": "6"
    },
@@ -830,20 +824,20 @@
     "artist": "トトトト",
     "plays": 5,
     "plays_fmt": "5"
+   },
+   {
+    "track": "人間紀行",
+    "artist": "トトトト",
+    "plays": 5,
+    "plays_fmt": "5"
    }
   ],
   "by_day": [
    {
-    "day": "12/21",
-    "plays": 281,
-    "plays_fmt": "281",
-    "pct": 100
-   },
-   {
     "day": "12/22",
     "plays": 253,
     "plays_fmt": "253",
-    "pct": 90
+    "pct": 91
    },
    {
     "day": "12/23",
@@ -855,13 +849,13 @@
     "day": "12/24",
     "plays": 279,
     "plays_fmt": "279",
-    "pct": 99
+    "pct": 100
    },
    {
     "day": "12/25",
     "plays": 108,
     "plays_fmt": "108",
-    "pct": 38
+    "pct": 39
    },
    {
     "day": "12/26",
@@ -874,6 +868,12 @@
     "plays": 52,
     "plays_fmt": "52",
     "pct": 19
+   },
+   {
+    "day": "12/28",
+    "plays": 214,
+    "plays_fmt": "214",
+    "pct": 77
    }
   ]
  }
