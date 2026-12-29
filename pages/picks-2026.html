@@ -67,6 +67,43 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   .pk-none{ grid-column:1/-1; margin:0; padding:56px 0; text-align:center; color:var(--pk-dim); }
   .pk-note{ margin:0; border-top:1px solid var(--pk-line); padding-top:14px; font-size:14px; color:var(--pk-dim); }
 
+  /* 點封面跳出的視窗：左邊封面和資訊，右邊播放器（Spotify、Apple Music 可切換） */
+  .pk-dlg{ width:min(860px,calc(100vw - 24px)); max-width:none; max-height:calc(100dvh - 24px); margin:auto; padding:0; border:0; background:none; color:var(--pk-ink); overflow:auto; overscroll-behavior:contain; }
+  .pk-dlg::backdrop{ background:rgb(8 9 12 / .78); }
+  .pk-box{ position:relative; display:grid; grid-template-columns:320px minmax(0,1fr); gap:24px; padding:24px; margin-top:52px; border:1px solid #3a3a3e; border-radius:16px; background:#1d1d1f; }
+  .pk-info{ display:flex; flex-direction:column; }
+  .pk-info img{ width:100%; aspect-ratio:1; object-fit:cover; border-radius:8px; background:#262626; display:block; }
+  .pk-tx{ margin:auto 0; padding-top:16px; overflow-wrap:anywhere; word-break:auto-phrase; }
+  .pk-tx h2{ margin:0; padding:0; border:0; font-size:22px; line-height:1.35; color:var(--pk-head); }
+  .pk-tx div{ margin-top:2px; font-size:17px; line-height:1.45; }
+  .pk-tx p{ margin:10px 0 0; font-size:14px; line-height:1.4; color:var(--pk-dim); }
+  .pk-tx p b{ font-weight:500; color:var(--c); margin-right:8px; }
+  .pk-go{ display:flex; flex-wrap:wrap; gap:8px; padding-top:16px; }
+  .pk-go a, .pk-go button, .pk-nav button{ display:inline-flex; align-items:center; justify-content:center; gap:8px; height:48px; padding:0 14px; border:1px solid var(--pk-line); border-radius:24px; background:none; color:var(--pk-ink); font-size:14px; white-space:nowrap; cursor:pointer; text-decoration:none; }
+  .pk-go a:hover, .pk-go button:hover, .pk-nav button:hover:not(:disabled){ color:var(--pk-head); border-color:var(--pk-blue); }
+  .pk-go [aria-pressed=true]{ background:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
+  .pk-go svg{ width:18px; height:18px; fill:var(--b); }
+  .pk-play{ display:flex; flex-direction:column; gap:14px; }
+  .pk-frame{ position:relative; flex:1 0 auto; height:450px; border-radius:12px; background:#282828; display:grid; place-items:center; text-align:center; color:var(--pk-dim); font-size:15px; }
+  .pk-frame span{ padding:24px; }
+  .pk .pk-frame iframe{ position:absolute; inset:0; margin:0; width:100%; max-width:none; height:100%; min-height:0; aspect-ratio:auto; border:0; border-radius:12px; }
+  .pk-nav{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+  .pk .pk-nav button{ justify-content:flex-start; gap:10px; padding:0 10px 0 6px; border-radius:12px; text-align:left; }
+  .pk .pk-nav button + button{ flex-direction:row-reverse; padding:0 6px 0 10px; text-align:right; }
+  .pk-nav button:disabled{ visibility:hidden; }
+  .pk-nav img{ flex:none; width:36px; height:36px; object-fit:cover; border-radius:7px; background:#262626; }
+  .pk-nav span{ flex:1; line-height:1.3; } .pk-nav small{ display:block; font-size:12px; color:var(--pk-dim); }
+  .pk-nav b{ display:block; font-size:14px; font-weight:500; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .pk .pk-go .pk-out{ width:48px; padding:0; } .pk-go [hidden]{ display:none !important; }
+  .pk-x{ position:absolute; top:-51px; right:0; width:44px; height:44px; border:0; border-radius:50%; background:#2a2a2d; color:var(--pk-head); font-size:18px; line-height:1; cursor:pointer; z-index:1; }
+  .pk-x:hover{ background:#3a3a3f; }
+
+  @media (max-width:700px){
+    .pk-box{ grid-template-columns:minmax(0,1fr); gap:16px; padding:16px; }
+    .pk-info{ display:grid; grid-template-columns:104px minmax(0,1fr); column-gap:14px; align-content:start; }
+    .pk-tx{ padding:0; align-self:center; } .pk-tx h2{ font-size:18px; } .pk-tx div{ font-size:15px; } .pk-tx p{ margin-top:6px; font-size:13.5px; }
+    .pk-go{ grid-column:1/-1; padding-top:14px; } .pk-frame[data-v=sp]{ height:380px; }
+  }
   @media (max-width:600px){
     .pk-year b{ font-size:13px; } .pk-year b span{ display:none; }
     .pk-list{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 14px; }
@@ -95,7 +132,8 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   </div>
 
   <div id="pkList" class="pk-list" aria-live="polite"></div>
-  <p class="pk-note">點封面會開啟 Spotify 或樂團的發行頁，也可以按下方圖示改用 Apple Music。沒有 Apple Music 圖示的，是目前在上面找不到。封面版權屬於各樂團與廠牌。</p>
+  <dialog id="pkDlg" class="pk-dlg" aria-labelledby="pkDlgT"></dialog>
+  <p class="pk-note">點封面可以直接在這裡試聽，沒有登入 Spotify 時可能只能聽片段；按下方圖示會開啟 Spotify 或 Apple Music。沒有 Apple Music 圖示的，是目前在上面找不到。封面版權屬於各樂團與廠牌。</p>
 </div>
 
 <script>
@@ -134,7 +172,7 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   }
   function card(r) {
     var name = esc(r.artist + '《' + r.title + '》');
-    return `<div><a class="pk-r" style="--c:var(--${r.fmt})" href="${esc(url(r))}" target="_blank" rel="noopener">`
+    return `<div><a class="pk-r" data-i="${D.indexOf(r)}" style="--c:var(--${r.fmt})" href="${esc(url(r))}" target="_blank" rel="noopener">`
       + (r.cover ? `<img src="${esc(r.cover)}" alt="" loading="lazy">` : `<div class="pk-ph" lang="ja">${esc(r.artist)}</div>`)
       + `<p><b>${K[r.fmt]}</b>${r.date ? `<time datetime="${r.date}">${r.m}月${+r.date.slice(8)}日</time>` : '日期待補'}${r.note ? ' ' + esc(r.note) : ''}</p>`
       + `<strong lang="ja">${esc(r.artist)}</strong><span lang="ja">${esc(r.title)}</span></a>`
@@ -176,6 +214,70 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
     $('pkList').innerHTML = x.map(card).join('') || '<p class="pk-none">沒有符合的作品，換個關鍵字、類型、主唱或月份試試。</p>';
     fitText();
   }
+  // 點封面開視窗。播放器打開才載入，關掉就移除，音樂跟著停
+  var dlg = $('pkDlg'), now = -1, from = null;
+  var S = [
+    { id: 'sp', key: 'spotify', name: 'Spotify', color: '#1ed760', src: function (i) { return 'https://open.spotify.com/embed/album/' + i + '?theme=0'; }, to: function (i) { return 'https://open.spotify.com/album/' + i; } },
+    { id: 'am', key: 'apple', name: 'Apple Music', color: '#fa5a6e', src: function (i) { return 'https://embed.music.apple.com/tw/album/' + i + '?theme=dark'; }, to: function (i) { return 'https://music.apple.com/tw/album/' + i; } }
+  ], pick = 'sp';
+  // 換播放器：記住上次選的平台，這張沒有的話就用另一個
+  function play() {
+    var r = D[now], has = S.filter(function (v) { return r[v.key]; }), v = has.find(function (v) { return v.id === pick; }) || has[0];
+    var box = dlg.querySelector('.pk-frame'), a = dlg.querySelector('.pk-out');
+    dlg.querySelectorAll('[data-s]').forEach(function (b) { b.setAttribute('aria-pressed', !!v && b.dataset.s === v.id); });
+    a.hidden = !v; box.dataset.v = v ? v.id : '';
+    if (!v) { box.innerHTML = '<span>這張目前在 Spotify 和 Apple Music 都沒有，<br>請按「發行頁」收聽。</span>'; return; }
+    a.href = v.to(r[v.key]); a.title = '在 ' + v.name + ' 開啟'; a.setAttribute('aria-label', a.title);
+    box.innerHTML = `<span>播放器載入中…</span><iframe title="${v.name} 播放器：${esc(r.artist + ' ' + r.title)}" src="${esc(v.src(r[v.key]))}" allow="autoplay *; clipboard-write; encrypted-media *; fullscreen *; picture-in-picture"></iframe>`;
+  }
+  function order() { return Array.from(document.querySelectorAll('.pk-r'), function (a) { return +a.dataset.i; }); }
+  // 上一張、下一張：先看得到是哪一張
+  function near(i, n) {
+    var r = D[i], t = n < 0 ? '上一張' : '下一張';
+    if (!r) return `<button type="button" data-a="${n}" disabled></button>`;
+    var name = esc(t + '：' + r.artist + '《' + r.title + '》');
+    return `<button type="button" data-a="${n}" title="${name}" aria-label="${name}"><img src="${esc(small(r.cover))}" alt=""><span><small>${n < 0 ? '← ' + t : t + ' →'}</small><b lang="ja">${esc(r.artist)}</b></span></button>`;
+  }
+  function open(i) {
+    var r = D[i], o = order(), at = o.indexOf(i); now = i;
+    dlg.innerHTML = `<div class="pk-box" style="--c:var(--${r.fmt})"><button type="button" class="pk-x" data-a="x" aria-label="關閉">✕</button>`
+      + `<div class="pk-info"><img src="${esc(r.cover.replace('ab67616d00001e02', 'ab67616d0000b273'))}" alt="">`
+      + `<div class="pk-tx"><h2 id="pkDlgT" lang="ja">${esc(r.artist)}</h2><div lang="ja">${esc(r.title)}</div>`
+      + `<p><b>${K[r.fmt]}</b>${r.date ? r.date.slice(0, 4) + '年' + r.m + '月' + +r.date.slice(8) + '日' : '日期待補'}</p></div><div class="pk-go">`
+      + S.map(function (v) { return r[v.key] ? `<button type="button" data-s="${v.id}" style="--b:${v.color}"><svg aria-hidden="true"><use href="#pk-${v.id}"/></svg>${v.name}</button>` : ''; }).join('')
+      + (r.spotify ? '' : `<a href="${esc(url(r))}" target="_blank" rel="noopener">${r.link ? '發行頁' : '在 Spotify 搜尋'}</a>`)
+      + '<a class="pk-out" target="_blank" rel="noopener" hidden>↗</a>'
+      + `</div></div><div class="pk-play"><div class="pk-frame"></div>`
+      + `<div class="pk-nav">${near(o[at - 1], -1)}${near(o[at + 1], 1)}</div></div></div>`;
+    dlg.scrollTop = 0; play();
+    if (!dlg.open) {
+      var h = document.documentElement, bar = innerWidth - h.clientWidth;
+      h.style.overflow = 'hidden'; document.body.style.paddingRight = bar + 'px';
+      dlg.showModal(); history.pushState({ pk: 1 }, '');
+    }
+  }
+  function step(n) {
+    var o = order(), i = o[o.indexOf(now) + n]; if (i === undefined) return;
+    open(i); var b = dlg.querySelector('[data-a="' + n + '"]'); (b.disabled ? dlg.querySelector('.pk-x') : b).focus();
+  }
+  $('pkList').addEventListener('click', function (e) {
+    var a = e.target.closest('.pk-r'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey || !dlg.showModal) return;
+    e.preventDefault(); from = a; open(+a.dataset.i);
+  });
+  dlg.addEventListener('click', function (e) {
+    var p = e.target.closest('[data-s]'), b = e.target.closest('[data-a]');
+    if (p) { if (p.getAttribute('aria-pressed') !== 'true') { pick = p.dataset.s; play(); } return; }
+    if (e.target === dlg || (b && b.dataset.a === 'x')) dlg.close(); else if (b) step(+b.dataset.a);
+  });
+  dlg.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+  dlg.addEventListener('close', function () {
+    dlg.innerHTML = ''; document.documentElement.style.overflow = ''; document.body.style.paddingRight = '';
+    if (history.state && history.state.pk) history.back();
+    if (from) from.focus({ preventScroll: true });
+  });
+  // 手機按「返回」是關掉視窗，不是離開網頁
+  addEventListener('popstate', function () { if (dlg.open) dlg.close(); });
+
   $('pkQ').addEventListener('input', function (e) { st.q = e.target.value; draw(); });
   $('pkTypes').addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
