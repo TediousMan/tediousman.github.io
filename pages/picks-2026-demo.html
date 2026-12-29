@@ -81,7 +81,7 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   .pk-tx p{ margin:10px 0 0; font-size:14px; line-height:1.4; color:var(--pk-dim); }
   .pk-tx p b{ font-weight:500; color:var(--c); margin-right:8px; }
   .pk-go{ display:flex; flex-wrap:wrap; gap:8px; padding-top:16px; }
-  .pk-go a, .pk-go button, .pk-nav button{ display:inline-flex; align-items:center; justify-content:center; gap:8px; height:44px; padding:0 14px; border:1px solid var(--pk-line); border-radius:22px; background:none; color:var(--pk-ink); font-size:14px; white-space:nowrap; cursor:pointer; text-decoration:none; }
+  .pk-go a, .pk-go button, .pk-nav button{ display:inline-flex; align-items:center; justify-content:center; gap:8px; height:48px; padding:0 14px; border:1px solid var(--pk-line); border-radius:24px; background:none; color:var(--pk-ink); font-size:14px; white-space:nowrap; cursor:pointer; text-decoration:none; }
   .pk-go a:hover, .pk-go button:hover, .pk-nav button:hover:not(:disabled){ color:var(--pk-head); border-color:var(--pk-blue); }
   .pk-go [aria-pressed=true]{ background:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
   .pk-go svg{ width:18px; height:18px; fill:var(--b); }
@@ -89,16 +89,22 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   .pk-frame{ position:relative; flex:1 0 auto; height:450px; border-radius:12px; background:#282828; display:grid; place-items:center; text-align:center; color:var(--pk-dim); font-size:15px; }
   .pk-frame span{ padding:24px; }
   .pk .pk-frame iframe{ position:absolute; inset:0; margin:0; width:100%; max-width:none; height:100%; min-height:0; aspect-ratio:auto; border:0; border-radius:12px; }
-  .pk-nav{ display:flex; justify-content:space-between; align-items:center; gap:8px; } .pk-nav a{ font-size:14px; color:var(--pk-dim); text-align:center; padding:10px 0; } .pk-nav a:hover{ color:var(--pk-head); } .pk-nav button:disabled{ opacity:.35; cursor:default; }
+  .pk-nav{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+  .pk .pk-nav button{ justify-content:flex-start; gap:10px; padding:0 10px 0 6px; border-radius:12px; text-align:left; }
+  .pk .pk-nav button + button{ flex-direction:row-reverse; padding:0 6px 0 10px; text-align:right; }
+  .pk-nav button:disabled{ visibility:hidden; }
+  .pk-nav img{ flex:none; width:36px; height:36px; object-fit:cover; border-radius:7px; background:#262626; }
+  .pk-nav span{ flex:1; line-height:1.3; } .pk-nav small{ display:block; font-size:12px; color:var(--pk-dim); }
+  .pk-nav b{ display:block; font-size:14px; font-weight:500; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .pk .pk-go .pk-out{ width:48px; padding:0; } .pk-go [hidden]{ display:none !important; }
   .pk-x{ position:absolute; top:-51px; right:0; width:44px; height:44px; border:0; border-radius:50%; background:#2a2a2d; color:var(--pk-head); font-size:18px; line-height:1; cursor:pointer; z-index:1; }
   .pk-x:hover{ background:#3a3a3f; }
 
   @media (max-width:700px){
     .pk-box{ grid-template-columns:minmax(0,1fr); gap:16px; padding:16px; }
-    .pk-nav button{ padding:0 11px; } .pk-nav a{ font-size:13px; }
     .pk-info{ display:grid; grid-template-columns:104px minmax(0,1fr); column-gap:14px; align-content:start; }
     .pk-tx{ padding:0; align-self:center; } .pk-tx h2{ font-size:18px; } .pk-tx div{ font-size:15px; } .pk-tx p{ margin-top:6px; font-size:13.5px; }
-    .pk-go{ grid-column:1/-1; padding-top:14px; }
+    .pk-go{ grid-column:1/-1; padding-top:14px; } .pk-frame[data-v=sp]{ height:380px; }
   }
   @media (max-width:600px){
     .pk-year b{ font-size:13px; } .pk-year b span{ display:none; }
@@ -220,14 +226,21 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   // 換播放器：記住上次選的平台，這張沒有的話就用另一個
   function play() {
     var r = D[now], has = S.filter(function (v) { return r[v.key]; }), v = has.find(function (v) { return v.id === pick; }) || has[0];
-    var box = dlg.querySelector('.pk-frame'), a = dlg.querySelector('.pk-nav a');
+    var box = dlg.querySelector('.pk-frame'), a = dlg.querySelector('.pk-out');
     dlg.querySelectorAll('[data-s]').forEach(function (b) { b.setAttribute('aria-pressed', !!v && b.dataset.s === v.id); });
-    a.hidden = !v;
+    a.hidden = !v; box.dataset.v = v ? v.id : '';
     if (!v) { box.innerHTML = '<span>這張目前在 Spotify 和 Apple Music 都沒有，<br>請按「發行頁」收聽。</span>'; return; }
-    a.href = v.to(r[v.key]); a.textContent = '開啟 ' + v.name + ' ↗';
+    a.href = v.to(r[v.key]); a.title = '在 ' + v.name + ' 開啟'; a.setAttribute('aria-label', a.title);
     box.innerHTML = `<span>播放器載入中…</span><iframe title="${v.name} 播放器：${esc(r.artist + ' ' + r.title)}" src="${esc(v.src(r[v.key]))}" allow="autoplay *; clipboard-write; encrypted-media *; fullscreen *; picture-in-picture"></iframe>`;
   }
   function order() { return Array.from(document.querySelectorAll('.pk-r'), function (a) { return +a.dataset.i; }); }
+  // 上一張、下一張：先看得到是哪一張
+  function near(i, n) {
+    var r = D[i], t = n < 0 ? '上一張' : '下一張';
+    if (!r) return `<button type="button" data-a="${n}" disabled></button>`;
+    var name = esc(t + '：' + r.artist + '《' + r.title + '》');
+    return `<button type="button" data-a="${n}" title="${name}" aria-label="${name}"><img src="${esc(small(r.cover))}" alt=""><span><small>${n < 0 ? '← ' + t : t + ' →'}</small><b lang="ja">${esc(r.artist)}</b></span></button>`;
+  }
   function open(i) {
     var r = D[i], o = order(), at = o.indexOf(i); now = i;
     dlg.innerHTML = `<div class="pk-box" style="--c:var(--${r.fmt})"><button type="button" class="pk-x" data-a="x" aria-label="關閉">✕</button>`
@@ -236,8 +249,9 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
       + `<p><b>${K[r.fmt]}</b>${r.date ? r.date.slice(0, 4) + '年' + r.m + '月' + +r.date.slice(8) + '日' : '日期待補'}</p></div><div class="pk-go">`
       + S.map(function (v) { return r[v.key] ? `<button type="button" data-s="${v.id}" style="--b:${v.color}"><svg aria-hidden="true"><use href="#pk-${v.id}"/></svg>${v.name}</button>` : ''; }).join('')
       + (r.spotify ? '' : `<a href="${esc(url(r))}" target="_blank" rel="noopener">${r.link ? '發行頁' : '在 Spotify 搜尋'}</a>`)
+      + '<a class="pk-out" target="_blank" rel="noopener" hidden>↗</a>'
       + `</div></div><div class="pk-play"><div class="pk-frame"></div>`
-      + `<div class="pk-nav"><button type="button" data-a="-1"${at > 0 ? '' : ' disabled'}>← 上一張</button><a target="_blank" rel="noopener" hidden></a><button type="button" data-a="1"${at < o.length - 1 ? '' : ' disabled'}>下一張 →</button></div></div></div>`;
+      + `<div class="pk-nav">${near(o[at - 1], -1)}${near(o[at + 1], 1)}</div></div></div>`;
     dlg.scrollTop = 0; play();
     if (!dlg.open) {
       var h = document.documentElement, bar = innerWidth - h.clientWidth;
