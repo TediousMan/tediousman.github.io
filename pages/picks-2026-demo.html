@@ -72,7 +72,7 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   /* 點封面跳出的視窗：左邊封面和資訊，右邊播放器（Spotify、Apple Music 可切換） */
   .pk-dlg{ width:min(860px,calc(100vw - 24px)); max-width:none; max-height:calc(100dvh - 24px); margin:auto; padding:0; border:0; background:none; color:var(--pk-ink); overflow:auto; overscroll-behavior:contain; }
   .pk-dlg::backdrop{ background:rgb(8 9 12 / .78); }
-  .pk-box{ position:relative; display:grid; grid-template-columns:280px minmax(0,1fr); gap:24px; padding:24px; margin-top:52px; border:1px solid #3a3a3e; border-radius:16px; background:#1d1d1f; }
+  .pk-box{ position:relative; display:grid; grid-template-columns:320px minmax(0,1fr); gap:24px; padding:24px; margin-top:52px; border:1px solid #3a3a3e; border-radius:16px; background:#1d1d1f; }
   .pk-info{ display:flex; flex-direction:column; }
   .pk-info img{ width:100%; aspect-ratio:1; object-fit:cover; border-radius:8px; background:#262626; display:block; }
   .pk-info p{ margin:14px 0 4px; font-size:14px; color:var(--pk-dim); }
@@ -85,9 +85,9 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   .pk-go [aria-pressed=true]{ background:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
   .pk-go svg{ width:18px; height:18px; fill:var(--b); }
   .pk-play{ display:flex; flex-direction:column; gap:14px; }
-  .pk-frame{ flex:1; min-height:400px; border-radius:12px; background:#282828; display:grid; place-items:center; text-align:center; color:var(--pk-dim); font-size:15px; }
+  .pk-frame{ flex:1 0 auto; height:450px; border-radius:12px; background:#282828; display:grid; place-items:center; text-align:center; color:var(--pk-dim); font-size:15px; }
   .pk-frame > *{ grid-area:1/1; } .pk-frame span{ padding:24px; }
-  .pk-frame iframe{ width:100%; height:100%; border:0; border-radius:12px; display:block; position:relative; }
+  .pk-frame iframe{ width:100%; height:100%; min-height:450px; border:0; border-radius:12px; display:block; position:relative; }
   .pk-nav{ display:flex; justify-content:space-between; align-items:center; gap:8px; } .pk-nav a{ font-size:14px; color:var(--pk-dim); text-align:center; padding:10px 0; } .pk-nav a:hover{ color:var(--pk-head); } .pk-nav button:disabled{ opacity:.35; cursor:default; }
   .pk-x{ position:absolute; top:-51px; right:0; width:44px; height:44px; border:0; border-radius:50%; background:#2a2a2d; color:var(--pk-head); font-size:18px; line-height:1; cursor:pointer; z-index:1; }
   .pk-x:hover{ background:#3a3a3f; }
@@ -98,7 +98,6 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
     .pk-info{ display:grid; grid-template-columns:104px minmax(0,1fr); column-gap:14px; align-content:start; }
     .pk-info img{ grid-row:1/4; } .pk-info p{ margin:0; } .pk-info h2{ font-size:17px; } .pk-info h2 + div{ font-size:14px; }
     .pk-info{ grid-template-rows:auto auto 1fr auto; } .pk-go{ grid-column:1/-1; margin-top:0; padding-top:14px; }
-    .pk-frame{ min-height:380px; }
   }
   @media (max-width:600px){
     .pk-year b{ font-size:13px; } .pk-year b span{ display:none; }
