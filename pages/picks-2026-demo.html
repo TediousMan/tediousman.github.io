@@ -75,11 +75,12 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   .pk-box{ position:relative; display:grid; grid-template-columns:320px minmax(0,1fr); gap:24px; padding:24px; margin-top:52px; border:1px solid #3a3a3e; border-radius:16px; background:#1d1d1f; }
   .pk-info{ display:flex; flex-direction:column; }
   .pk-info img{ width:100%; aspect-ratio:1; object-fit:cover; border-radius:8px; background:#262626; display:block; }
-  .pk-info p{ margin:14px 0 4px; font-size:14px; color:var(--pk-dim); }
-  .pk-info p b{ font-weight:500; color:var(--c); margin-right:8px; }
-  .pk-info h2{ margin:0; padding:0; border:0; font-size:21px; line-height:1.4; color:var(--pk-head); overflow-wrap:anywhere; word-break:auto-phrase; }
-  .pk-info h2 + div{ line-height:1.5; overflow-wrap:anywhere; word-break:auto-phrase; }
-  .pk-go{ display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; padding-top:16px; }
+  .pk-tx{ margin:auto 0; padding-top:16px; overflow-wrap:anywhere; word-break:auto-phrase; }
+  .pk-tx h2{ margin:0; padding:0; border:0; font-size:22px; line-height:1.35; color:var(--pk-head); }
+  .pk-tx div{ margin-top:2px; font-size:17px; line-height:1.45; }
+  .pk-tx p{ margin:10px 0 0; font-size:14px; line-height:1.4; color:var(--pk-dim); }
+  .pk-tx p b{ font-weight:500; color:var(--c); margin-right:8px; }
+  .pk-go{ display:flex; flex-wrap:wrap; gap:8px; padding-top:16px; }
   .pk-go a, .pk-go button, .pk-nav button{ display:inline-flex; align-items:center; justify-content:center; gap:8px; height:44px; padding:0 14px; border:1px solid var(--pk-line); border-radius:22px; background:none; color:var(--pk-ink); font-size:14px; white-space:nowrap; cursor:pointer; text-decoration:none; }
   .pk-go a:hover, .pk-go button:hover, .pk-nav button:hover:not(:disabled){ color:var(--pk-head); border-color:var(--pk-blue); }
   .pk-go [aria-pressed=true]{ background:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
@@ -87,7 +88,7 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   .pk-play{ display:flex; flex-direction:column; gap:14px; }
   .pk-frame{ position:relative; flex:1 0 auto; height:450px; border-radius:12px; background:#282828; display:grid; place-items:center; text-align:center; color:var(--pk-dim); font-size:15px; }
   .pk-frame span{ padding:24px; }
-  .pk-frame iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; border-radius:12px; }
+  .pk .pk-frame iframe{ position:absolute; inset:0; margin:0; width:100%; max-width:none; height:100%; min-height:0; aspect-ratio:auto; border:0; border-radius:12px; }
   .pk-nav{ display:flex; justify-content:space-between; align-items:center; gap:8px; } .pk-nav a{ font-size:14px; color:var(--pk-dim); text-align:center; padding:10px 0; } .pk-nav a:hover{ color:var(--pk-head); } .pk-nav button:disabled{ opacity:.35; cursor:default; }
   .pk-x{ position:absolute; top:-51px; right:0; width:44px; height:44px; border:0; border-radius:50%; background:#2a2a2d; color:var(--pk-head); font-size:18px; line-height:1; cursor:pointer; z-index:1; }
   .pk-x:hover{ background:#3a3a3f; }
@@ -96,8 +97,8 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
     .pk-box{ grid-template-columns:minmax(0,1fr); gap:16px; padding:16px; }
     .pk-nav button{ padding:0 11px; } .pk-nav a{ font-size:13px; }
     .pk-info{ display:grid; grid-template-columns:104px minmax(0,1fr); column-gap:14px; align-content:start; }
-    .pk-info img{ grid-row:1/4; } .pk-info p{ margin:0; } .pk-info h2{ font-size:17px; } .pk-info h2 + div{ font-size:14px; }
-    .pk-info{ grid-template-rows:auto auto 1fr auto; } .pk-go{ grid-column:1/-1; margin-top:0; padding-top:14px; }
+    .pk-tx{ padding:0; align-self:center; } .pk-tx h2{ font-size:18px; } .pk-tx div{ font-size:15px; } .pk-tx p{ margin-top:6px; font-size:13.5px; }
+    .pk-go{ grid-column:1/-1; padding-top:14px; }
   }
   @media (max-width:600px){
     .pk-year b{ font-size:13px; } .pk-year b span{ display:none; }
@@ -231,8 +232,8 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
     var r = D[i], o = order(), at = o.indexOf(i); now = i;
     dlg.innerHTML = `<div class="pk-box" style="--c:var(--${r.fmt})"><button type="button" class="pk-x" data-a="x" aria-label="關閉">✕</button>`
       + `<div class="pk-info"><img src="${esc(r.cover.replace('ab67616d00001e02', 'ab67616d0000b273'))}" alt="">`
-      + `<p><b>${K[r.fmt]}</b>${r.date ? r.date.slice(0, 4) + '年' + r.m + '月' + +r.date.slice(8) + '日' : '日期待補'}</p>`
-      + `<h2 id="pkDlgT" lang="ja">${esc(r.artist)}</h2><div lang="ja">${esc(r.title)}</div><div class="pk-go">`
+      + `<div class="pk-tx"><h2 id="pkDlgT" lang="ja">${esc(r.artist)}</h2><div lang="ja">${esc(r.title)}</div>`
+      + `<p><b>${K[r.fmt]}</b>${r.date ? r.date.slice(0, 4) + '年' + r.m + '月' + +r.date.slice(8) + '日' : '日期待補'}</p></div><div class="pk-go">`
       + S.map(function (v) { return r[v.key] ? `<button type="button" data-s="${v.id}" style="--b:${v.color}"><svg aria-hidden="true"><use href="#pk-${v.id}"/></svg>${v.name}</button>` : ''; }).join('')
       + (r.spotify ? '' : `<a href="${esc(url(r))}" target="_blank" rel="noopener">${r.link ? '發行頁' : '在 Spotify 搜尋'}</a>`)
       + `</div></div><div class="pk-play"><div class="pk-frame"></div>`
