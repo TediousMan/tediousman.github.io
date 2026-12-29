@@ -1,0 +1,275 @@
+---
+layout: default
+title: 示範：2026 日本獨立音樂推薦
+permalink: /picks/2026-demo/
+sitemap: false
+wide: true
+description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、EP 和單曲
+---
+
+<meta name="robots" content="noindex">
+<style>
+  .wide-content { max-width: 1040px; margin: 0 auto; width: 100%; }
+  .pk { --AL:#7c93b0; --EP:#8fb3a2; --SG:#cf9f87; --pk-head:#f0f0f0; --pk-ink:#c8c8c8; --pk-dim:#93939d;
+        --pk-line:#333; --pk-blue:#7c93b0; --pk-blue2:#9db2cc; font-size:16px; line-height:1.7; }
+  .pk *{ box-sizing:border-box; min-width:0; }
+  .pk button, .pk input{ font:inherit; color:inherit; }
+  .pk :focus-visible{ outline:2px solid var(--pk-blue2); outline-offset:2px; }
+
+  /* 頁首與年度封面條 */
+  .pk h1{ font-size:clamp(27px,6vw,46px); line-height:1.25; text-wrap:balance; text-align:center; margin:0; color:var(--pk-head); }
+  .pk-lede{ margin:12px auto 0; max-width:42em; text-align:center; text-wrap:balance; }
+  .pk-up{ margin:4px 0 0; text-align:center; color:var(--pk-dim); font-size:14px; }
+  .pk-year{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:clamp(4px,1vw,14px); margin-top:28px; border-bottom:1px solid var(--pk-line); }
+  .pk-year button{ display:flex; flex-direction:column; justify-content:flex-end; gap:8px; background:none; border:0; padding:0 0 10px; cursor:pointer; border-radius:4px; }
+  .pk-year button:disabled{ cursor:default; }
+  .pk-sq{ display:flex; flex-wrap:wrap-reverse; justify-content:center; gap:2px; }
+  .pk-sq img{ --w:calc((100% - (var(--n) - 1) * 2px) / var(--n) - .02px); flex:0 0 var(--w); width:var(--w); aspect-ratio:1; object-fit:cover; border-radius:2px; display:block; background:#262626; transition:opacity .2s; }
+  .pk-sq .off{ opacity:.12; }
+  .pk-year b{ text-align:center; font-weight:500; font-size:14px; color:var(--pk-dim); line-height:1.2; }
+  .pk-year button:not(:disabled):hover b{ color:var(--pk-head); }
+  .pk-year [aria-pressed=true]{ box-shadow:inset 0 -3px var(--pk-blue2); border-radius:4px 4px 0 0; }
+  .pk-year [aria-pressed=true] b{ color:var(--pk-head); font-weight:700; }
+
+  /* 搜尋與篩選 */
+  .pk-ctl{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding-top:20px; }
+  .pk-ctl input{ flex:1 1 220px; height:44px; border:1px solid var(--pk-line); background:#202020; border-radius:10px; padding:0 14px; color:var(--pk-head); }
+  .pk-ctl input::placeholder{ color:var(--pk-dim); }
+  .pk-chips{ display:flex; flex-wrap:wrap; gap:8px; }
+  .pk-chips button, #pkSort, #pkClear, #pkVo{ height:44px; padding:0 14px; border-radius:22px; border:1px solid var(--pk-line); background:none; cursor:pointer; font-size:15px; white-space:nowrap; }
+  .pk-chips button::before{ content:""; display:inline-block; width:10px; height:10px; border-radius:2px; background:var(--c); margin-right:8px; }
+  .pk-chips button:first-child::before{ display:none; }
+  .pk-chips button:hover, #pkSort:hover, #pkClear:hover, #pkVo:hover{ color:var(--pk-head); border-color:var(--pk-blue); }
+  .pk-chips [aria-pressed=true]{ background:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
+  .pk-chips span{ color:var(--pk-dim); margin-left:6px; font-variant-numeric:tabular-nums; }
+  .pk-chips [aria-pressed=true] span{ color:var(--pk-blue2); }
+
+  #pkVo{ appearance:none; font-family:inherit; color:inherit; padding-right:34px; color-scheme:dark;
+         background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2393939d' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center/11px; }
+  #pkVo option{ background:#202020; color:#f0f0f0; }
+  #pkVo.on{ background-color:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
+  #pkClear{ background:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
+  #pkClear[hidden]{ display:none; }
+
+  /* 封面牆 */
+  .pk-list{ display:grid; grid-template-columns:repeat(auto-fill,minmax(176px,1fr)); gap:30px 18px; padding:28px 0 40px; }
+  .pk-r{ display:block; text-align:center; color:var(--pk-ink); font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans TC",sans-serif; line-height:1.45; border-radius:4px; }
+  .pk-r img, .pk-ph{ display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:4px; background:#262626; transition:transform .2s; }
+  .pk-ph{ display:grid; place-items:center; font-size:21px; color:var(--pk-blue2); background:linear-gradient(135deg,#2a2f36,#1e2126); }
+  .pk-r:hover img, .pk-r:hover .pk-ph{ transform:translateY(-4px); }
+  .pk-r p{ display:flex; flex-wrap:wrap; gap:0 8px; align-items:center; justify-content:center; margin:10px 0 4px; font-size:13.5px; color:var(--pk-dim); font-variant-numeric:tabular-nums; }
+  .pk-r p b{ font-weight:500; color:var(--c); }
+  .pk-r strong, .pk-r > span{ display:block; overflow-wrap:anywhere; text-wrap:balance; word-break:auto-phrase; }
+  .pk-r strong{ color:var(--pk-head); font-weight:700; }
+  .pk-r > span{ font-size:15px; color:var(--pk-ink); }
+  .pk-links{ display:flex; align-items:center; justify-content:center; gap:4px; margin-top:2px; font-size:13.5px; }
+  .pk-links a{ display:flex; align-items:center; justify-content:center; min-width:38px; height:38px; padding:0 8px; border-radius:8px; color:#b4b4bc; transition:color .15s, background .15s; }
+  .pk-links a:hover{ background:#262a30; color:var(--b,var(--pk-head)); }
+  .pk-links svg{ width:21px; height:21px; fill:currentColor; display:block; }
+  .pk-none{ grid-column:1/-1; margin:0; padding:56px 0; text-align:center; color:var(--pk-dim); }
+  .pk-note{ margin:0; border-top:1px solid var(--pk-line); padding-top:14px; font-size:14px; color:var(--pk-dim); }
+
+  /* 點封面跳出的視窗：左邊封面和資訊，右邊 Spotify 播放器 */
+  .pk-dlg{ width:min(860px,calc(100vw - 24px)); max-width:none; max-height:calc(100dvh - 24px); margin:auto; padding:0; border:1px solid #3a3a3e; border-radius:16px; background:#1d1d1f; color:var(--pk-ink); overflow:auto; overscroll-behavior:contain; }
+  .pk-dlg::backdrop{ background:rgb(8 9 12 / .78); }
+  .pk-box{ position:relative; display:grid; grid-template-columns:280px minmax(0,1fr); gap:24px; padding:24px; }
+  .pk-info{ display:flex; flex-direction:column; }
+  .pk-info img{ width:100%; aspect-ratio:1; object-fit:cover; border-radius:8px; background:#262626; display:block; }
+  .pk-info p{ margin:14px 0 4px; font-size:14px; color:var(--pk-dim); }
+  .pk-info p b{ font-weight:500; color:var(--c); margin-right:8px; }
+  .pk-info h2{ margin:0; padding:0; border:0; font-size:21px; line-height:1.4; color:var(--pk-head); overflow-wrap:anywhere; word-break:auto-phrase; }
+  .pk-info h2 + div{ line-height:1.5; overflow-wrap:anywhere; word-break:auto-phrase; }
+  .pk-go{ display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+  .pk-go a, .pk-nav button{ display:inline-flex; align-items:center; justify-content:center; gap:8px; height:44px; padding:0 14px; border:1px solid var(--pk-line); border-radius:22px; background:none; color:var(--pk-ink); font-size:14px; white-space:nowrap; cursor:pointer; text-decoration:none; }
+  .pk-go a:hover, .pk-nav button:hover:not(:disabled){ color:var(--pk-head); border-color:var(--pk-blue); }
+  .pk-go svg{ width:18px; height:18px; fill:var(--b); }
+  .pk-play{ display:flex; flex-direction:column; gap:14px; padding-top:44px; }
+  .pk-frame{ flex:1; min-height:400px; border-radius:12px; background:#282828; display:grid; place-items:center; text-align:center; color:var(--pk-dim); font-size:15px; }
+  .pk-frame > *{ grid-area:1/1; } .pk-frame span{ padding:24px; }
+  .pk-frame iframe{ width:100%; height:100%; border:0; border-radius:12px; display:block; position:relative; }
+  .pk-nav{ display:flex; justify-content:space-between; gap:8px; } .pk-nav button:disabled{ opacity:.35; cursor:default; }
+  .pk-x{ position:absolute; top:14px; right:14px; width:44px; height:44px; border:0; border-radius:50%; background:none; color:var(--pk-ink); font-size:20px; line-height:1; cursor:pointer; z-index:1; }
+  .pk-x:hover{ background:#2f2f33; color:var(--pk-head); }
+
+  @media (max-width:700px){
+    .pk-box{ grid-template-columns:minmax(0,1fr); gap:16px; padding:16px; }
+    .pk-info{ display:grid; grid-template-columns:104px minmax(0,1fr); column-gap:14px; align-content:start; padding-right:36px; }
+    .pk-info img{ grid-row:1/4; } .pk-info p{ margin:0; } .pk-info h2{ font-size:17px; } .pk-info h2 + div{ font-size:14px; }
+    .pk-info{ grid-template-rows:auto auto 1fr auto; } .pk-go{ grid-column:1/-1; margin-top:14px; margin-right:-36px; }
+    .pk-play{ padding-top:0; } .pk-frame{ min-height:352px; }
+    .pk-x{ top:6px; right:6px; }
+  }
+  @media (max-width:600px){
+    .pk-year b{ font-size:13px; } .pk-year b span{ display:none; }
+    .pk-list{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 14px; }
+  }
+  @media (prefers-reduced-motion:reduce){ .pk *{ transition:none !important; } .pk-r:hover img, .pk-r:hover .pk-ph{ transform:none; } }
+</style>
+
+<!-- 圖示來自 Simple Icons（CC0） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pk-sp" viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></symbol>
+  <symbol id="pk-am" viewBox="0 0 24 24"><path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></symbol>
+</svg>
+
+<div class="pk">
+  <p style="margin:0 0 20px;padding:10px 14px;border-radius:10px;background:#2d3641;color:#f0f0f0;text-align:center;font-size:15px">這是示範頁：點封面看看跳出的視窗。</p>
+  <h1>2026 日本獨立音樂推薦</h1>
+  <p class="pk-lede">今年聽到、想推薦給你的日本獨立音樂，有專輯、EP 和單曲。清單會持續增加。</p>
+  <p class="pk-up">最後更新：{{ site.data.picks_2026.updated }}</p>
+  <div class="pk-year" id="pkYear" role="group" aria-label="每月作品，一格是一張，點月份只看那個月"></div>
+
+  <div class="pk-ctl">
+    <input id="pkQ" type="search" placeholder="搜尋藝人或作品" aria-label="搜尋藝人或作品" autocomplete="off">
+    <div class="pk-chips" id="pkTypes" role="group" aria-label="類型"></div>
+    <select id="pkVo" aria-label="主唱"></select>
+    <button id="pkSort" type="button"></button>
+    <button id="pkClear" type="button" hidden></button>
+  </div>
+
+  <div id="pkList" class="pk-list" aria-live="polite"></div>
+  <dialog id="pkDlg" class="pk-dlg" aria-labelledby="pkDlgT"></dialog>
+  <p class="pk-note">點封面可以直接在這裡試聽，沒有登入 Spotify 時可能只能聽片段；按下方圖示會開啟 Spotify 或 Apple Music。沒有 Apple Music 圖示的，是目前在上面找不到。封面版權屬於各樂團與廠牌。</p>
+</div>
+
+<script>
+(function () {
+  // 資料在 _data/picks_2026.json：date 空白＝待補；spotify、apple 是專輯 ID（apple 空白＝Apple Music 上沒找到，不顯示）；沒有 spotify 時用 link，兩者都空白就開 Spotify 搜尋；vo 是主唱：F 女、M 男、FM 兩邊都算、I 純演奏，空白＝還不確定
+  var D = {{ site.data.picks_2026.items | jsonify }};
+  var K = { AL: '專輯', EP: 'EP', SG: '單曲' }, rank = Object.keys(K);
+  var V = { F: '女主唱', M: '男主唱', I: '純演奏' };
+  var st = { q: '', k: '', v: '', m: 0, desc: true };
+  var $ = function (i) { return document.getElementById(i); };
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); };
+  var norm = function (s) { return s.normalize('NFKC').toLowerCase().trim(); };
+  var months = Array.from({ length: 12 }, function (_, i) { return i + 1; });
+
+  D.forEach(function (r) { r.m = r.date ? +r.date.slice(5, 7) : 0; });
+  // 同一天：專輯 → EP → 單曲
+  D.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : rank.indexOf(a.fmt) - rank.indexOf(b.fmt); });
+
+  // 年度封面條的高度固定上限：作品變多時，每排多放幾張、封面跟著縮小，不會一直往上長
+  var most = Math.max.apply(null, months.map(function (m) { return D.filter(function (r) { return r.m === m; }).length; }));
+  function fit() {
+    var y = $('pkYear'), w = y.querySelector('.pk-sq').clientWidth, max = innerWidth <= 600 ? 110 : 140, n = 2;
+    while (n < 12 && Math.ceil(most / n) * ((w + 2) / n) > max) n++;
+    y.style.setProperty('--n', n);
+  }
+
+  function hit(r) { return (!st.k || r.fmt === st.k) && (!st.v || (r.vo || '').includes(st.v)) && (!st.q || norm(r.artist + ' ' + r.title).includes(norm(st.q))); }
+  function url(r) {
+    return r.spotify ? 'https://open.spotify.com/album/' + r.spotify
+      : r.link || 'https://open.spotify.com/search/' + encodeURIComponent(r.artist + ' ' + r.title);
+  }
+  // 年度封面條用 Spotify 的 64px 小圖，比較省流量
+  function small(c) { return c.replace('ab67616d00001e02', 'ab67616d00004851'); }
+  function icon(id, color, href, name, label) {
+    return `<a style="--b:${color}" href="${esc(href)}" target="_blank" rel="noopener" title="${label}" aria-label="${name}：${label}"><svg aria-hidden="true"><use href="#pk-${id}"/></svg></a>`;
+  }
+  function card(r) {
+    var name = esc(r.artist + '《' + r.title + '》');
+    return `<div><a class="pk-r" data-i="${D.indexOf(r)}" style="--c:var(--${r.fmt})" href="${esc(url(r))}" target="_blank" rel="noopener">`
+      + (r.cover ? `<img src="${esc(r.cover)}" alt="" loading="lazy">` : `<div class="pk-ph" lang="ja">${esc(r.artist)}</div>`)
+      + `<p><b>${K[r.fmt]}</b>${r.date ? `<time datetime="${r.date}">${r.m}月${+r.date.slice(8)}日</time>` : '日期待補'}${r.note ? ' ' + esc(r.note) : ''}</p>`
+      + `<strong lang="ja">${esc(r.artist)}</strong><span lang="ja">${esc(r.title)}</span></a>`
+      + '<div class="pk-links">'
+      + (!r.spotify && r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener" aria-label="${name}：發行頁">發行頁</a>`
+        : icon('sp', '#1ed760', url(r), name, r.spotify ? 'Spotify' : '在 Spotify 搜尋'))
+      + (r.apple ? icon('am', '#fa5a6e', 'https://music.apple.com/tw/album/' + r.apple, name, 'Apple Music') : '')
+      + `</div></div>`;
+  }
+  // 名字太長排不進一行時，把那一行字稍微縮小（最小 13px）；還是放不下才換行
+  function fitText() {
+    var els = document.querySelectorAll('.pk-r strong, .pk-r > span');
+    els.forEach(function (e) { e.style.fontSize = ''; e.style.whiteSpace = 'nowrap'; });
+    var m = Array.from(els, function (e) { return [e.clientWidth, e.scrollWidth, parseFloat(getComputedStyle(e).fontSize)]; });
+    els.forEach(function (e, i) {
+      var need = Math.floor(m[i][2] * m[i][0] / m[i][1] * 10) / 10 - .1;
+      if (m[i][1] > m[i][0] && need >= 13) e.style.fontSize = need + 'px';
+      if (m[i][1] <= m[i][0] || need < 13) e.style.whiteSpace = '';
+    });
+  }
+
+  function show(r) { return hit(r) && (!st.m || r.m === st.m); }
+  function draw() {
+    $('pkYear').innerHTML = months.map(function (m) {
+      var x = D.filter(function (r) { return r.m === m; }), n = x.filter(hit).length;
+      return `<button type="button" data-m="${m}"${n || st.m === m ? '' : ' disabled'} aria-pressed="${st.m === m}" aria-label="${m} 月，${n} 張"><span class="pk-sq">`
+        + x.map(function (r) { return `<img class="${show(r) ? '' : 'off'}" src="${esc(small(r.cover))}" alt="" title="${esc(r.artist + '《' + r.title + '》')}">`; }).join('')
+        + `</span><b>${m}<span> 月</span></b></button>`;
+    }).join('');
+    $('pkTypes').innerHTML = [['', '全部']].concat(Object.entries(K)).map(function (e) {
+      return `<button type="button" data-k="${e[0]}" style="--c:var(--${e[0] || 'AL'})" aria-pressed="${st.k === e[0]}">${e[1]}<span>${D.filter(function (r) { return !e[0] || r.fmt === e[0]; }).length}</span></button>`;
+    }).join('');
+    $('pkSort').textContent = st.desc ? '新到舊 ↓' : '舊到新 ↑';
+    var c = $('pkClear'); c.hidden = !st.m; c.textContent = '只看 ' + st.m + ' 月 ✕'; c.setAttribute('aria-label', '取消只看 ' + st.m + ' 月，顯示全部月份');
+    // 日期待補的永遠排最後
+    var x = D.filter(show);
+    if (st.desc) x.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+    x = x.filter(function (r) { return r.date; }).concat(x.filter(function (r) { return !r.date; }));
+    $('pkList').innerHTML = x.map(card).join('') || '<p class="pk-none">沒有符合的作品，換個關鍵字、類型、主唱或月份試試。</p>';
+    fitText();
+  }
+  // 點封面開視窗。播放器打開才載入，關掉就移除，音樂跟著停
+  var dlg = $('pkDlg'), now = -1, from = null;
+  function order() { return Array.from(document.querySelectorAll('.pk-r'), function (a) { return +a.dataset.i; }); }
+  function open(i) {
+    var r = D[i], o = order(), at = o.indexOf(i); now = i;
+    dlg.innerHTML = `<div class="pk-box" style="--c:var(--${r.fmt})"><button type="button" class="pk-x" data-a="x" aria-label="關閉">✕</button>`
+      + `<div class="pk-info"><img src="${esc(r.cover.replace('ab67616d00001e02', 'ab67616d0000b273'))}" alt="">`
+      + `<p><b>${K[r.fmt]}</b>${r.date ? r.date.slice(0, 4) + '年' + r.m + '月' + +r.date.slice(8) + '日' : '日期待補'}</p>`
+      + `<h2 id="pkDlgT" lang="ja">${esc(r.artist)}</h2><div lang="ja">${esc(r.title)}</div><div class="pk-go">`
+      + (r.spotify || !r.link ? `<a style="--b:#1ed760" href="${esc(url(r))}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pk-sp"/></svg>Spotify</a>` : `<a href="${esc(r.link)}" target="_blank" rel="noopener">發行頁</a>`)
+      + (r.apple ? `<a style="--b:#fa5a6e" href="https://music.apple.com/tw/album/${esc(r.apple)}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pk-am"/></svg>Apple Music</a>` : '')
+      + `</div></div><div class="pk-play"><div class="pk-frame">`
+      + (r.spotify ? `<span>播放器載入中…</span><iframe title="Spotify 播放器：${esc(r.artist + ' ' + r.title)}" src="https://open.spotify.com/embed/album/${esc(r.spotify)}?theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>`
+        : '<span>這張目前不在 Spotify 上，<br>請按「發行頁」收聽。</span>')
+      + `</div><div class="pk-nav"><button type="button" data-a="-1"${at > 0 ? '' : ' disabled'}>← 上一張</button><button type="button" data-a="1"${at < o.length - 1 ? '' : ' disabled'}>下一張 →</button></div></div></div>`;
+    dlg.scrollTop = 0;
+    if (!dlg.open) {
+      var h = document.documentElement, bar = innerWidth - h.clientWidth;
+      h.style.overflow = 'hidden'; document.body.style.paddingRight = bar + 'px';
+      dlg.showModal(); history.pushState({ pk: 1 }, '');
+    }
+  }
+  function step(n) {
+    var o = order(), i = o[o.indexOf(now) + n]; if (i === undefined) return;
+    open(i); var b = dlg.querySelector('[data-a="' + n + '"]'); (b.disabled ? dlg.querySelector('.pk-x') : b).focus();
+  }
+  $('pkList').addEventListener('click', function (e) {
+    var a = e.target.closest('.pk-r'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey || !dlg.showModal) return;
+    e.preventDefault(); from = a; open(+a.dataset.i);
+  });
+  dlg.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-a]');
+    if (e.target === dlg || (b && b.dataset.a === 'x')) dlg.close(); else if (b) step(+b.dataset.a);
+  });
+  dlg.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+  dlg.addEventListener('close', function () {
+    dlg.innerHTML = ''; document.documentElement.style.overflow = ''; document.body.style.paddingRight = '';
+    if (history.state && history.state.pk) history.back();
+    if (from) from.focus({ preventScroll: true });
+  });
+  // 手機按「返回」是關掉視窗，不是離開網頁
+  addEventListener('popstate', function () { if (dlg.open) dlg.close(); });
+
+  $('pkQ').addEventListener('input', function (e) { st.q = e.target.value; draw(); });
+  $('pkTypes').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    st.k = b.dataset.k; draw(); $('pkTypes').querySelector('[data-k="' + st.k + '"]').focus();
+  });
+  $('pkVo').innerHTML = '<option value="">主唱：全部</option>' + Object.entries(V).map(function (e) {
+    return `<option value="${e[0]}">${e[1]}（${D.filter(function (r) { return (r.vo || '').includes(e[0]); }).length}）</option>`;
+  }).join('');
+  $('pkVo').addEventListener('change', function (e) { st.v = e.target.value; e.target.className = st.v ? 'on' : ''; draw(); });
+  $('pkSort').addEventListener('click', function () { st.desc = !st.desc; draw(); });
+  $('pkYear').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    st.m = st.m === +b.dataset.m ? 0 : +b.dataset.m; draw(); $('pkYear').querySelector('[data-m="' + b.dataset.m + '"]').focus({ preventScroll: true });
+  });
+  $('pkClear').addEventListener('click', function () { st.m = 0; draw(); $('pkSort').focus({ preventScroll: true }); });
+  addEventListener('resize', function () { fit(); fitText(); });
+  if (document.fonts) document.fonts.ready.then(fitText);
+  draw(); fit();
+})();
+</script>
