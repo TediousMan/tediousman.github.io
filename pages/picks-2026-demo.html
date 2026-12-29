@@ -85,9 +85,9 @@ description: 今年聽到、想推薦給你的日本獨立音樂，有專輯、E
   .pk-go [aria-pressed=true]{ background:#2d3641; border-color:var(--pk-blue); color:var(--pk-head); }
   .pk-go svg{ width:18px; height:18px; fill:var(--b); }
   .pk-play{ display:flex; flex-direction:column; gap:14px; }
-  .pk-frame{ flex:1 0 auto; height:450px; border-radius:12px; background:#282828; display:grid; place-items:center; text-align:center; color:var(--pk-dim); font-size:15px; }
-  .pk-frame > *{ grid-area:1/1; } .pk-frame span{ padding:24px; }
-  .pk-frame iframe{ width:100%; height:100%; min-height:450px; border:0; border-radius:12px; display:block; position:relative; }
+  .pk-frame{ position:relative; flex:1 0 auto; height:450px; border-radius:12px; background:#282828; display:grid; place-items:center; text-align:center; color:var(--pk-dim); font-size:15px; }
+  .pk-frame span{ padding:24px; }
+  .pk-frame iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; border-radius:12px; }
   .pk-nav{ display:flex; justify-content:space-between; align-items:center; gap:8px; } .pk-nav a{ font-size:14px; color:var(--pk-dim); text-align:center; padding:10px 0; } .pk-nav a:hover{ color:var(--pk-head); } .pk-nav button:disabled{ opacity:.35; cursor:default; }
   .pk-x{ position:absolute; top:-51px; right:0; width:44px; height:44px; border:0; border-radius:50%; background:#2a2a2d; color:var(--pk-head); font-size:18px; line-height:1; cursor:pointer; z-index:1; }
   .pk-x:hover{ background:#3a3a3f; }
