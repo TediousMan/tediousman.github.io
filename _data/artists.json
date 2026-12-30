@@ -1,7 +1,7 @@
 {
  "count": 150,
- "total_artists": 7587,
- "total_artists_fmt": "7,587",
+ "total_artists": 7589,
+ "total_artists_fmt": "7,589",
  "missing_img": 9,
  "artists": [
   {
@@ -563,6 +563,12 @@
    "img": "https://i.scdn.co/image/ab6761610000e5ebeadedb0cf2a489ca33090611"
   },
   {
+   "name": "Youmentbay",
+   "plays": 324,
+   "plays_fmt": "324",
+   "img": "https://i.scdn.co/image/ab6761610000e5eb51d099e01631361e50ce714d"
+  },
+  {
    "name": "sawamay",
    "plays": 324,
    "plays_fmt": "324",
@@ -573,12 +579,6 @@
    "plays": 323,
    "plays_fmt": "323",
    "img": "https://i.scdn.co/image/ab6761610000e5ebd8a1293f8edac32b65eee4fe"
-  },
-  {
-   "name": "Youmentbay",
-   "plays": 323,
-   "plays_fmt": "323",
-   "img": "https://i.scdn.co/image/ab6761610000e5eb51d099e01631361e50ce714d"
   },
   {
    "name": "Chisa",
