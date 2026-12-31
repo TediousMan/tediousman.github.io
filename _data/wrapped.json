@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "year_label": "2026",
  "all": {
-  "total": 232365,
-  "total_fmt": "232,365",
-  "uniq_art": 7589,
-  "uniq_art_fmt": "7,589",
-  "uniq_trk": 32237,
-  "uniq_trk_fmt": "32,237",
+  "total": 232453,
+  "total_fmt": "232,453",
+  "uniq_art": 7596,
+  "uniq_art_fmt": "7,596",
+  "uniq_trk": 32275,
+  "uniq_trk_fmt": "32,275",
   "start": "2018-03-06",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "top_art": [
    {
     "artist": "chilldspot",
@@ -267,8 +267,8 @@
    },
    {
     "year": "2026",
-    "plays": 49278,
-    "plays_fmt": "49,278",
+    "plays": 49366,
+    "plays_fmt": "49,366",
     "pct": 91
    }
   ],
@@ -323,19 +323,19 @@
    },
    {
     "year": "2026",
-    "count": 1220,
-    "count_fmt": "1,220",
-    "pct": 50
+    "count": 1227,
+    "count_fmt": "1,227",
+    "pct": 51
    }
   ]
  },
  "year": {
-  "total": 49278,
-  "total_fmt": "49,278",
-  "uniq_art": 3125,
-  "uniq_art_fmt": "3,125",
-  "uniq_trk": 9480,
-  "uniq_trk_fmt": "9,480",
+  "total": 49366,
+  "total_fmt": "49,366",
+  "uniq_art": 3136,
+  "uniq_art_fmt": "3,136",
+  "uniq_trk": 9518,
+  "uniq_trk_fmt": "9,518",
   "top_art": [
    {
     "artist": "Ramblamp",
@@ -611,135 +611,114 @@
    },
    {
     "month": "12",
-    "plays": 3874,
-    "plays_fmt": "3,874",
-    "pct": 71
+    "plays": 3962,
+    "plays_fmt": "3,962",
+    "pct": 73
    }
   ]
  },
  "week": {
-  "total": 753,
-  "total_fmt": "753",
-  "uniq_art": 302,
-  "uniq_art_fmt": "302",
-  "uniq_trk": 423,
-  "uniq_trk_fmt": "423",
-  "start": "12/24",
-  "end": "12/30",
+  "total": 562,
+  "total_fmt": "562",
+  "uniq_art": 222,
+  "uniq_art_fmt": "222",
+  "uniq_trk": 332,
+  "uniq_trk_fmt": "332",
+  "start": "12/25",
+  "end": "12/31",
   "top_art": [
    {
-    "artist": "リハビリたち",
-    "plays": 42,
-    "plays_fmt": "42",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
+    "artist": "トトトト",
+    "plays": 41,
+    "plays_fmt": "41",
+    "img": "https://i.scdn.co/image/ab67616d0000b273fb17309ccbb026b7da34872c",
     "pct": 100
    },
    {
-    "artist": "トトトト",
-    "plays": 38,
-    "plays_fmt": "38",
-    "img": "https://i.scdn.co/image/ab67616d0000b273fb17309ccbb026b7da34872c",
-    "pct": 90
+    "artist": "リハビリたち",
+    "plays": 40,
+    "plays_fmt": "40",
+    "img": "https://i.scdn.co/image/ab6761610000e5ebfd541a37fd956fce07c6583a",
+    "pct": 98
    },
    {
-    "artist": "sweet girl",
-    "plays": 15,
-    "plays_fmt": "15",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebabc5cc3be5d5bb9f642f0258",
-    "pct": 36
-   },
-   {
-    "artist": "BurnQue",
-    "plays": 11,
-    "plays_fmt": "11",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebfb9085515b81ecc06b05b158",
-    "pct": 26
-   },
-   {
-    "artist": "Trooper Salute",
-    "plays": 11,
-    "plays_fmt": "11",
-    "img": "https://i.scdn.co/image/ab6761610000e5eb97cd03d0a41316350c7679ae",
-    "pct": 26
-   },
-   {
-    "artist": "Acle",
-    "plays": 10,
-    "plays_fmt": "10",
-    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
-    "pct": 24
-   },
-   {
-    "artist": "googoosuu",
-    "plays": 10,
-    "plays_fmt": "10",
-    "img": "https://i.scdn.co/image/ab67616d0000b273e177ddcb11179fb14e76b90d",
-    "pct": 24
+    "artist": "Nuit",
+    "plays": 14,
+    "plays_fmt": "14",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb002c26d85d3779cbf249e767",
+    "pct": 34
    },
    {
     "artist": "Qurukuma",
     "plays": 9,
     "plays_fmt": "9",
     "img": "https://i.scdn.co/image/ab67616d0000b27370a79d1537a9815379afaf3b",
-    "pct": 21
+    "pct": 22
    },
    {
-    "artist": "Vidro",
-    "plays": 8,
-    "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab67616d0000b273328baf62cd09c6038a9c4046",
-    "pct": 19
+    "artist": "googoosuu",
+    "plays": 9,
+    "plays_fmt": "9",
+    "img": "https://i.scdn.co/image/ab67616d0000b273e177ddcb11179fb14e76b90d",
+    "pct": 22
    },
    {
-    "artist": "in sea hole",
+    "artist": "Acle",
     "plays": 8,
     "plays_fmt": "8",
-    "img": "https://i.scdn.co/image/ab6761610000e5ebd6d58faa716384dc1ffeaf90",
-    "pct": 19
+    "img": "https://i.scdn.co/image/ab67616d0000b273da3b2891301695c345c56bb8",
+    "pct": 20
+   },
+   {
+    "artist": "Congratulations",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb363782f0d4abc83d06bf6c62",
+    "pct": 20
+   },
+   {
+    "artist": "2beef",
+    "plays": 7,
+    "plays_fmt": "7",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb21b3836f8b1b7a6d0c5fc171",
+    "pct": 17
+   },
+   {
+    "artist": "LUCY IN THE ROOM",
+    "plays": 7,
+    "plays_fmt": "7",
+    "img": "https://i.scdn.co/image/ab6761610000e5eb909648fc5831e39b9c6f6f87",
+    "pct": 17
+   },
+   {
+    "artist": "uyuu",
+    "plays": 7,
+    "plays_fmt": "7",
+    "img": "https://i.scdn.co/image/ab67616d0000b27381582c0fb8f5908a6aee7f3e",
+    "pct": 17
    }
   ],
   "top_alb": [
    {
-    "album": "自殺衝動の天使",
-    "artist": "リハビリたち",
-    "plays": 42,
-    "plays_fmt": "42",
-    "img": "https://i.scdn.co/image/ab67616d00001e02d7726d9f3d641488ce6d1493"
-   },
-   {
     "album": "to be",
     "artist": "トトトト",
-    "plays": 38,
-    "plays_fmt": "38",
+    "plays": 41,
+    "plays_fmt": "41",
     "img": "https://i.scdn.co/image/ab67616d00001e027e578d95b2fa69f820c5406b"
    },
    {
-    "album": "KIDS LIKE US",
-    "artist": "sweet girl",
-    "plays": 15,
-    "plays_fmt": "15",
-    "img": "https://i.scdn.co/image/ab67616d00001e023fe8401d7af425c1e0f27189"
+    "album": "自殺衝動の天使",
+    "artist": "リハビリたち",
+    "plays": 40,
+    "plays_fmt": "40",
+    "img": "https://i.scdn.co/image/ab67616d00001e02d7726d9f3d641488ce6d1493"
    },
    {
-    "album": "世話がないね",
-    "artist": "BurnQue",
-    "plays": 11,
-    "plays_fmt": "11",
-    "img": "https://i.scdn.co/image/ab67616d00001e02f41ce3b4d4b965cbaf982e15"
-   },
-   {
-    "album": "Town in Mind",
-    "artist": "Acle",
-    "plays": 10,
-    "plays_fmt": "10",
-    "img": "https://i.scdn.co/image/ab67616d00001e0289a86246c81630665c9ef03c"
-   },
-   {
-    "album": "友達がいました",
-    "artist": "Trooper Salute",
-    "plays": 10,
-    "plays_fmt": "10",
-    "img": "https://i.scdn.co/image/ab67616d00001e0216435e84669c2c22816662eb"
+    "album": "impossible dream",
+    "artist": "Nuit",
+    "plays": 14,
+    "plays_fmt": "14",
+    "img": "https://i.scdn.co/image/ab67616d00001e02c78a9147689ecade58d85a61"
    },
    {
     "album": "Uneri",
@@ -749,11 +728,32 @@
     "img": "https://i.scdn.co/image/ab67616d00001e02a3eb3f89ef48e6c669894fc0"
    },
    {
+    "album": "2",
+    "artist": "Congratulations",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab67616d00001e024a5d8a4578561a27f2fe88b2"
+   },
+   {
+    "album": "Town in Mind",
+    "artist": "Acle",
+    "plays": 8,
+    "plays_fmt": "8",
+    "img": "https://i.scdn.co/image/ab67616d00001e0289a86246c81630665c9ef03c"
+   },
+   {
     "album": "taiongaagaru",
     "artist": "googoosuu",
-    "plays": 9,
-    "plays_fmt": "9",
+    "plays": 8,
+    "plays_fmt": "8",
     "img": "https://i.scdn.co/image/ab67616d00001e0222fbcf2ae1780e47b30af4d3"
+   },
+   {
+    "album": "Overthere",
+    "artist": "エスキベル",
+    "plays": 7,
+    "plays_fmt": "7",
+    "img": "https://i.scdn.co/image/ab67616d00001e020600ad327ce3f03327ffa7a3"
    },
    {
     "album": "Token",
@@ -763,19 +763,19 @@
     "img": "https://i.scdn.co/image/ab67616d00001e02e5b3b2f492bab5379521be9f"
    },
    {
-    "album": "CLOUD NINE",
-    "artist": "Have a nice day!",
+    "album": "structure of the cocoon",
+    "artist": "Ende",
     "plays": 6,
     "plays_fmt": "6",
-    "img": "https://i.scdn.co/image/ab67616d00001e029a4401e57b851a4accb0acd9"
+    "img": "https://i.scdn.co/image/ab67616d00001e02ac0c2bb52919222ddd0f63b7"
    }
   ],
   "top_trk": [
    {
-    "track": "世話がないね",
-    "artist": "BurnQue",
-    "plays": 11,
-    "plays_fmt": "11"
+    "track": "艮",
+    "artist": "トトトト",
+    "plays": 10,
+    "plays_fmt": "10"
    },
    {
     "track": "拠り所を奪われた子供たち",
@@ -784,16 +784,10 @@
     "plays_fmt": "8"
    },
    {
-    "track": "艮",
-    "artist": "トトトト",
-    "plays": 8,
-    "plays_fmt": "8"
-   },
-   {
     "track": "bash",
     "artist": "トトトト",
-    "plays": 5,
-    "plays_fmt": "5"
+    "plays": 6,
+    "plays_fmt": "6"
    },
    {
     "track": "me",
@@ -830,50 +824,56 @@
     "artist": "リハビリたち",
     "plays": 5,
     "plays_fmt": "5"
+   },
+   {
+    "track": "Aikyo",
+    "artist": "in sea hole",
+    "plays": 4,
+    "plays_fmt": "4"
    }
   ],
   "by_day": [
    {
-    "day": "12/24",
-    "plays": 279,
-    "plays_fmt": "279",
-    "pct": 100
-   },
-   {
     "day": "12/25",
     "plays": 108,
     "plays_fmt": "108",
-    "pct": 39
+    "pct": 50
    },
    {
     "day": "12/26",
     "plays": 30,
     "plays_fmt": "30",
-    "pct": 11
+    "pct": 14
    },
    {
     "day": "12/27",
     "plays": 52,
     "plays_fmt": "52",
-    "pct": 19
+    "pct": 24
    },
    {
     "day": "12/28",
     "plays": 216,
     "plays_fmt": "216",
-    "pct": 77
+    "pct": 100
    },
    {
     "day": "12/29",
     "plays": 17,
     "plays_fmt": "17",
-    "pct": 6
+    "pct": 8
    },
    {
     "day": "12/30",
-    "plays": 51,
-    "plays_fmt": "51",
-    "pct": 18
+    "plays": 73,
+    "plays_fmt": "73",
+    "pct": 34
+   },
+   {
+    "day": "12/31",
+    "plays": 66,
+    "plays_fmt": "66",
+    "pct": 31
    }
   ]
  }
